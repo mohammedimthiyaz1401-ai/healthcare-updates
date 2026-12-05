@@ -1,17 +1,5 @@
 [
   {
-    "id": "80689cc26c27",
-    "title": "NMC moves to allow for-profit medical colleges; MCI had made similar proposal in 2017 - The Times of India",
-    "description": "Source: The Times of India",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZWJ4cndJYVJDWnFiYWQ1X3NuVmIzRFh6dmUyUU9TMV9pVzNuUTRHSFREWklSMGtoNk9WM2hhV1ZJU2RLcno4YTRJYTVRbzBac1ZGNVRHV0NMMEFfZk1sdjhHekpabWNLQ3ZPSHpvSTdxRW80YklSZEIzcER6NkdGNVZvbllMS2RqTkt6SWhxY21KekZWdFNnWlpiNG51SWsyRllJcGFSd21lcmV1M0lXRWR1RDhxLUpNdS1LTGxwaTMtdmNwWDByRGVhMNIB0AFBVV95cUxNTnFSM1B1OTFBT1QzZVZMdjhwcGYtT29yaW40V1R0VnYydDVWNzBSOEFvVl9CWHpVQnNJdEdKbEs4WEUzblBBVi1iZ3hkVWhkWXhIRmFZUFY1a1NpcjhtbkdEcEpOckZGdm9UdzFCNFl6S2Jxekd6ZHFkejJiTFJNWHRwQUIzMVJlUE00eVllTW1GWmVlOV9yTUFRY1JKWklVLWJPMUp2T256OHhVWFZQOEtOc0xuSGhFR1ZMem9SdzZ5Tks2VmllSGtWN3pPSE40?oc=5",
-    "source": "The Times of India",
-    "date": "2026-12-05",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "high"
-  },
-  {
     "id": "c8dc24c2fcc3",
     "title": "No more ‘half-baked doctors’: NMC scraps 2-year PG medical diplomas; seats will go to MD, MS - Careers360",
     "description": "Source: Careers360",
@@ -60,6 +48,18 @@
     "priority": "high"
   },
   {
+    "id": "80689cc26c27",
+    "title": "NMC moves to allow for-profit medical colleges; MCI had made similar proposal in 2017 - The Times of India",
+    "description": "Source: The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZWJ4cndJYVJDWnFiYWQ1X3NuVmIzRFh6dmUyUU9TMV9pVzNuUTRHSFREWklSMGtoNk9WM2hhV1ZJU2RLcno4YTRJYTVRbzBac1ZGNVRHV0NMMEFfZk1sdjhHekpabWNLQ3ZPSHpvSTdxRW80YklSZEIzcER6NkdGNVZvbllMS2RqTkt6SWhxY21KekZWdFNnWlpiNG51SWsyRllJcGFSd21lcmV1M0lXRWR1RDhxLUpNdS1LTGxwaTMtdmNwWDByRGVhMNIB0AFBVV95cUxNTnFSM1B1OTFBT1QzZVZMdjhwcGYtT29yaW40V1R0VnYydDVWNzBSOEFvVl9CWHpVQnNJdEdKbEs4WEUzblBBVi1iZ3hkVWhkWXhIRmFZUFY1a1NpcjhtbkdEcEpOckZGdm9UdzFCNFl6S2Jxekd6ZHFkejJiTFJNWHRwQUIzMVJlUE00eVllTW1GWmVlOV9yTUFRY1JKWklVLWJPMUp2T256OHhVWFZQOEtOc0xuSGhFR1ZMem9SdzZ5Tks2VmllSGtWN3pPSE40?oc=5",
+    "source": "The Times of India",
+    "date": "2026-12-05",
+    "category": "mci",
+    "tag": "mci",
+    "tag_label": "NMC",
+    "priority": "high"
+  },
+  {
     "id": "15d3e62676c3",
     "title": "NMC takes up issue of appeals against state medical council decisions - Medical Dialogues",
     "description": "Source: Medical Dialogues",
@@ -89,18 +89,6 @@
     "description": "Source: Express Healthcare",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPU3BmOERXRUZzTGpnT3FPbWltYmhDODRFT21QUnNSc2NXTVdZTGh2OFlzOXVmRzRKblVUZ2tEeFdid1p4VHkyRkVqeC1hNzNxVzdPcDBwNHlkbEJwRmg3eTFmZ1oyMGNCWlF1TzBuMmZpQ0FiSUlMNU5Va0lDaVBTSzcydzgxaDNZaTJQUW1PQW9zUGVDNHNz?oc=5",
     "source": "Express Healthcare",
-    "date": "2026-12-05",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "high"
-  },
-  {
-    "id": "c144b45fc220",
-    "title": "NMC bans self-promotional ads by doctors and hospitals; rolls out strict rules - The New Indian Express",
-    "description": "Source: The New Indian Express",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWmJ0TGtNRlhrWEt2MmREeklTRXFjWEwzam0yeVZmX1I5S3BkOFJMcDZuV0IxdEl6aUdBZndxT2JvdExsWTZqczJ2NTdnSlp4R3dfN0N1bzJnT2JKOFRMckRlZ1E3aDBJdHhsS3V4SjVtRVdFTE9PcjZmNDcxNUdMNnRzaUNDYlVmMHYzMTlPektvUm9ia2UzaUk4QnhxVlVPODFUcnRlcnlZMWFxWWRpXzhXTW8wRFpiakV0aGs5SVVHMWV6Z3Zz0gHUAUFVX3lxTE5qTDlUejl6eF9OY2ozZE9RTVJEanZHV0NJZmxLZHFIRnpFV3dfNjZBMEFJa0l3SVJvcHBRcGpmaktqWmdrQzhDelBiR2FjbWFrWTRpS2tURDN0VmdRbUJ1WXo3ZGxFbHVhdVd4cDd1VXpRV3JNREpoQzJTcV9oVjhtRnBSR1FsS2lUTUtOOTloekFkY1ZQWW9rUU9jV0thckJGVENTU0VZYVZrOUdKaWQ0VkY4aHZKQUNCR1pRQmpkeVljUzhrb0sxaGhiazQ1RDF6bUlN?oc=5",
-    "source": "The New Indian Express",
     "date": "2026-12-05",
     "category": "mci",
     "tag": "mci",
@@ -168,34 +156,10 @@
     "priority": "medium"
   },
   {
-    "id": "3ddeae6ca6ff",
-    "title": "National Medical Commission Tightens Advertising Rules, Bans Misleading Claims, AI-Manipulated Patient Promos - ETV Bharat",
-    "description": "Source: ETV Bharat",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNVB2Tm1FWXV0bjlVOXZNckxaYU50T0o2d1pfeld5b01oNTA4LUltakxuSXlvR1pDTVV6bDA4ZERhSnVqQjNmUldwTEdnZG5VRjBXXzJRQnZUZ1MtNk5zaFlFUzJQakxhc2lPdUJ6RTdaX0NHSGxmaUZFSWJqRU02NmtuaERKWWtaRkExNkJweEx4SEozckI3VTkzWExxT2VGZHRqMEVBMGpNa05FdGE1ak5IXzFvc3dRVEd4cGhEbFhHUS1zTndQcnFpTzh4ZVBqV2tyVlZNR0hTWDVmTnFtNU9qT3FTV18y0gHuAUFVX3lxTE53b01lUFVWQjJWaEZMMjBIeVNpMmZDUU5udFlCV1Y5RUEyVlM1eGIyU0E5MzZqY1JxTG1PYTN2cEgtVzRmVXJEZHlqdkRqNndxVEhpUnhPQjBlRHlMMzNDOFBETmRncWd0Y3BfM2FkQVhCa1ZYLXVudmV6M2tpc3JwUmxNTDF6aW5BVnRVTVJBRmtjSjdMQnVnaDF3OVVMVk53S3ZPVm1Ha09WUnJzeE51RXZtZHJOUGM3Mzl2S2EyeXFjcjdiUXdtbm9kYmRIQ1hvb1NHRDRXSlQzY0dCS2pvS0pUbzQ3dkxUbWR2SFE?oc=5",
-    "source": "ETV Bharat",
-    "date": "2026-12-05",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "medium"
-  },
-  {
-    "id": "4e0a3429e4e2",
-    "title": "NEO MBBS Students Clinical Boot Camp at GSL Medical Hospital By NEO | RTV\n\n#NEOMedical #MBBSStudents #ClinicalBootCamp #GSLMedicalHospital #GSLHospital #MedicalEducation #FutureDoctors #MBBSLife #MedicalTraining #HealthcareNews #RTV - Facebook",
+    "id": "6c7736beedaf",
+    "title": "NEO MBBS Students Clinical Boot Camp at GSL Medical Hospital By NEO | RTV #NEOMedical #MBBSStudents #ClinicalBootCamp #GSLMedicalHospital #GSLHospital #MedicalEducation #FutureDoctors #MBBSLife #MedicalTraining #HealthcareNews #RT - Facebook",
     "description": "Source: Facebook",
     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR1E5aGlKU0haWjNfSFhLSXh0Ul9wd1ZSbUlfNXBVb1JZeFJ2cjZVa0M5ckx2U05ySG5jQXpMVk94Z1NFTG9RNTU3MVpYaWNTcWtMRk1JcEtCNHBnQ25yM3ctLUNJUXdRcFNaV09obXdwU1JDN1FvQnJBbW54amxPVV9oWEtuZkdrMTYwRnd4cHpkb1FNcXFxbEtwUXZmVktXYzdDc01Rd1JzcDg0SGtueWd0V3p1bE1BQkd1cDZiT0NVRkxpdlZwanE2amJ2Q0NkZ1ZQNWhyREhDVEUxMUEwSnB3?oc=5",
-    "source": "Facebook",
-    "date": "2026-12-05",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "medium"
-  },
-  {
-    "id": "217b696d44f8",
-    "title": "NEO MBBS Students Clinical Boot Camp at GSL Medical Hospital By NEO | RTV - Facebook",
-    "description": "Source: Facebook",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVDZxRlRlNzZkdlBlcVR3R3R2RFhZNXZwR0phMllna3lGcmZqVVctLTdWUkVFUHcwalV1OC1sOXpXQ0dzczJZVXZ4aUxpZXdyRFJwSzVaclI1MXhoRFE5elV3dV8xM0loMzItRzJRaElsTDlOLUxRdTVKNHpUSm9uNDlYTDRkMmxTYlVjU3ZPN1B6NUpBbFJadGR1VXcyeDJ3WFhSX2gxZG5xdmtDQmZVUHdQd2FBZmhBRjJISXpaMF9KbDVmdXcxaGJ0ZzNOeS0yWC1RMQ?oc=5",
     "source": "Facebook",
     "date": "2026-12-05",
     "category": "mci",
@@ -216,11 +180,11 @@
     "priority": "medium"
   },
   {
-    "id": "7897edc43a43",
-    "title": "Baroda Medical College, Baroda Cutoff 2026: Check NEET PG Cutoff Ranks & Trends - Shiksha.com",
-    "description": "Source: Shiksha.com",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjlYSzMyVUFRbm5IRC1VYnc3dUxKNjNkRG00SmRTVXlwbVp0MnhlMUVMdVNlNHdEaTFLR01WTmFWRXFSMUxMRzQyU2w4bUp6Nkl6SXNFeDBjSnVBOVh6YUo3aWd6STEzQTBqX19JQ0tpMElLSEdoRF9ZNlV3Wl9wNkFKWnVtdWRVZk5B?oc=5",
-    "source": "Shiksha.com",
+    "id": "217b696d44f8",
+    "title": "NEO MBBS Students Clinical Boot Camp at GSL Medical Hospital By NEO | RTV - Facebook",
+    "description": "Source: Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVDZxRlRlNzZkdlBlcVR3R3R2RFhZNXZwR0phMllna3lGcmZqVVctLTdWUkVFUHcwalV1OC1sOXpXQ0dzczJZVXZ4aUxpZXdyRFJwSzVaclI1MXhoRFE5elV3dV8xM0loMzItRzJRaElsTDlOLUxRdTVKNHpUSm9uNDlYTDRkMmxTYlVjU3ZPN1B6NUpBbFJadGR1VXcyeDJ3WFhSX2gxZG5xdmtDQmZVUHdQd2FBZmhBRjJISXpaMF9KbDVmdXcxaGJ0ZzNOeS0yWC1RMQ?oc=5",
+    "source": "Facebook",
     "date": "2026-12-05",
     "category": "mci",
     "tag": "mci",
@@ -228,11 +192,11 @@
     "priority": "medium"
   },
   {
-    "id": "b2f483376101",
-    "title": "NEET PG counselling 2026 guidelines: MCC changes allotment, reporting, upgradation, resignation rules,... - Medical Dialogues",
-    "description": "Source: Medical Dialogues",
-    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOOFFFLVhWbmV3ckJEaGk3M1JBMHVJX0tzUDZrazN4MDBUeW5YOGtVQm5ad3kxNWlqMUM2SXczYVdlUW9qaDJhNFJXS0wxV1JqbDZrNFp2VlVxNzRHRzAyRXh2WkFPS0plU3dTRW4yNjY0LVF6TWw1V0pMd1phR1hGbXZUTzZrWHZhaGpjZW1vYU5GQ3ZEaGVBeDlXMlNiU0ZzR3BVdDExcFEyd1h3YTFnLWUzeW1ZNDRXM2l2UU1xZXZRVUx1YXJ3SE5UUFRZTC00cFZHbUM0WGk1b3FPNjBEclQ5LUpxRHVnZ3l4U1Bnc0hTWE5TT0txdXpBNE5GMW5taUFRSUotT1Jfc1JWTEdGaHk0Skp5NHVXVWlpZWtCYWV0bFRS0gGqAkFVX3lxTE1NcVNXdTNkMFZuN3BGMFMxc1hCWTljMXJUdlZNaTh2WTZSUUpDVkFDaWNiS0FQQVN4YVBpZnZGSXJ3NkdKemh6QzRoaWR0bmhuanRsbk1fSXFrb3ZoZnZiazlydUdXU3NrcXM3UkRRNm5ETlViN296emxQUkxOeXRvalhrRFI1Z0lmb0JHQVdIbEhEczVncnpLRUdXSy1VejVSVVl5V2gtTmo5eks2bFB5ekhKd2ViOUwzbFFHV2NSS011Q1lJNGlVR2EwMnd2U1lPUGx4Y0g5b1hTVmxnOGM4alhIRXl2NEt6OVNlTFBsU0hfd0VNQUl5elU1eWhnb0JsbnZQZ0l1bmVKYUhjb1dEcEVTQ2Y4X2VaTjJmZXNCRUJVTGRUWXF0T3c?oc=5",
-    "source": "Medical Dialogues",
+    "id": "7897edc43a43",
+    "title": "Baroda Medical College, Baroda Cutoff 2026: Check NEET PG Cutoff Ranks & Trends - Shiksha.com",
+    "description": "Source: Shiksha.com",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdjlYSzMyVUFRbm5IRC1VYnc3dUxKNjNkRG00SmRTVXlwbVp0MnhlMUVMdVNlNHdEaTFLR01WTmFWRXFSMUxMRzQyU2w4bUp6Nkl6SXNFeDBjSnVBOVh6YUo3aWd6STEzQTBqX19JQ0tpMElLSEdoRF9ZNlV3Wl9wNkFKWnVtdWRVZk5B?oc=5",
+    "source": "Shiksha.com",
     "date": "2026-12-05",
     "category": "mci",
     "tag": "mci",
@@ -252,11 +216,11 @@
     "priority": "medium"
   },
   {
-    "id": "025fe8510bd6",
-    "title": "Assam NEET PG counselling 2026 round 1 registration starts on October 21; seat allotment on November 2 - Careers360",
-    "description": "Source: Careers360",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNN01kUGhFX0V5R0ozVVZ4TWZ3NzI2Wm1hOTVNTnBEN0p2a2ZZUDJiczVWYnZkck5QbXZJNEpGeDV0NHRoeWlrNDRSN3kwQ0Z1eHpSUnJxWUNnU0RaTlZ0d0N5cjJtQWVVQVc1eS1lZF9sWVNfT2hta3F4REpXVHlwRjlJcWZQTHNBdnFXcGFkY3A0ZnkyWDgzd0NQaEFuWUEzQUhHU21KOGlCRDJydnBpWE1NS3hVQ05xQjBSWDVhaFFvMG90YVVUX2RUZ2ZVcVlfb2FxNkwxVXpWRkFk0gHiAUFVX3lxTFBJLXhMTklCNm9GU2JjOERKNGhid2h1YjIwRWh0TThPRkc1bHJpZjZoTjNRVEtkaWYtUm91R2tSN0VYellHUU9pVlVub0ZWcWp5V1RkRXpZQlZkUnFndTlCWnlaR2JQb0NvdTctMnhNSDFnaTNwTlA3RkZUV3MzRVpjQ2JmWUpiOVh3OXJNQlVpd1RKdUhCbnBQRTBoTGlQbDZtc0dLOVFPZzQ3YWtZQ3BEaFpnUk5SZnpXcnZOZl9HWkJQd1NOLW82NFVfR0szTG9yVlVRVjYxYmZLcHVWOC1nRWc?oc=5",
-    "source": "Careers360",
+    "id": "b2f483376101",
+    "title": "NEET PG counselling 2026 guidelines: MCC changes allotment, reporting, upgradation, resignation rules,... - Medical Dialogues",
+    "description": "Source: Medical Dialogues",
+    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOOFFFLVhWbmV3ckJEaGk3M1JBMHVJX0tzUDZrazN4MDBUeW5YOGtVQm5ad3kxNWlqMUM2SXczYVdlUW9qaDJhNFJXS0wxV1JqbDZrNFp2VlVxNzRHRzAyRXh2WkFPS0plU3dTRW4yNjY0LVF6TWw1V0pMd1phR1hGbXZUTzZrWHZhaGpjZW1vYU5GQ3ZEaGVBeDlXMlNiU0ZzR3BVdDExcFEyd1h3YTFnLWUzeW1ZNDRXM2l2UU1xZXZRVUx1YXJ3SE5UUFRZTC00cFZHbUM0WGk1b3FPNjBEclQ5LUpxRHVnZ3l4U1Bnc0hTWE5TT0txdXpBNE5GMW5taUFRSUotT1Jfc1JWTEdGaHk0Skp5NHVXVWlpZWtCYWV0bFRS0gGqAkFVX3lxTE1NcVNXdTNkMFZuN3BGMFMxc1hCWTljMXJUdlZNaTh2WTZSUUpDVkFDaWNiS0FQQVN4YVBpZnZGSXJ3NkdKemh6QzRoaWR0bmhuanRsbk1fSXFrb3ZoZnZiazlydUdXU3NrcXM3UkRRNm5ETlViN296emxQUkxOeXRvalhrRFI1Z0lmb0JHQVdIbEhEczVncnpLRUdXSy1VejVSVVl5V2gtTmo5eks2bFB5ekhKd2ViOUwzbFFHV2NSS011Q1lJNGlVR2EwMnd2U1lPUGx4Y0g5b1hTVmxnOGM4alhIRXl2NEt6OVNlTFBsU0hfd0VNQUl5elU1eWhnb0JsbnZQZ0l1bmVKYUhjb1dEcEVTQ2Y4X2VaTjJmZXNCRUJVTGRUWXF0T3c?oc=5",
+    "source": "Medical Dialogues",
     "date": "2026-12-05",
     "category": "mci",
     "tag": "mci",
