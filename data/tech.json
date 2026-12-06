@@ -52,19 +52,6 @@
     "subcategory": "ai"
   },
   {
-    "id": "468ea3aba2a5",
-    "title": "Introducing roadmap for action on AI in health in the WHO European Region 2026–2033 - World Health Organization (WHO)",
-    "description": "Source: World Health Organization (WHO)",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcHRFSzRIeUd1S1o3NjVTcmNEOVpSWGVfZDVSdkQwWUpYbmtmOUNiUUVqTlVYbW55SmNFWWVKNU43TjlaQ09YMHJlY1ZQTnB6RFktWldKZzZLWm03UTl5Tk5WZDZKVjBOVVFHRWRhUkxXb3h2RjNjRzBDQVQtM1lVV3AzVURrelczeTZXWTdnZ04xZGdjMjJCSS1PM1QzNm9PWlpqcmJYWW5fby1QWVJRaE9VQkYzS3pnMzdYQmJOOGFQZzJRcldiUXlrb0JIaVhVOTJZOXQ2bGMzM2NNNEtqR1U4bFVBbDhCTGFnSTdlTVM5QQ?oc=5",
-    "source": "World Health Organization (WHO)",
-    "date": "2026-12-06",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "AI / ML",
-    "priority": "medium",
-    "subcategory": "ai"
-  },
-  {
     "id": "768738ea4280",
     "title": "Union Minister J P Nadda releases Knowledge Paper on ‘AI in MedTech: Revolutionizing Healthcare Through Artificial Intelligence’ - www.pib.gov.in",
     "description": "Source: www.pib.gov.in",
@@ -76,6 +63,19 @@
     "tag_label": "MedTech",
     "priority": "medium",
     "subcategory": "medtech"
+  },
+  {
+    "id": "be00d44f2f76",
+    "title": "Governments across Europe and Central Asia unanimously adopt new vision for AI in health care - World Health Organization (WHO)",
+    "description": "Source: World Health Organization (WHO)",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWVhFNGpJT200ZUhIWFllNDI2WXp6dnZYMWxBSzdhUU54T2ZXeENLa1RLOWtGTjBUNlZoWS1fWER5S3M2NC1YVlAwczYwLVNnSGNWdC1MVGFDYTVZYnNqSElqN0Z5aU94R3BYSS05eVJZV1NWcmhvVG5KVmcwN2JiWklZV1BORnNjN3UtbE5MYWFlRHNRMVhMN1BCUUY5SWlrWUdVczFSMmp1Q29BRHA3MVhQdGJVcXhIX3Q1ODFWWDl5c1lMclFIeU4tVHFreWFsZ1JtV0Jjdkk?oc=5",
+    "source": "World Health Organization (WHO)",
+    "date": "2026-12-06",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "AI / ML",
+    "priority": "medium",
+    "subcategory": "ai"
   },
   {
     "id": "70a81f4bd5b0",
@@ -403,32 +403,6 @@
     "subcategory": "genomics"
   },
   {
-    "id": "9e4081285c13",
-    "title": "India Entering Era of Personalised and Precision Medicine Driven by Genomics, AI, and Biotechnology: Dr. Jitendra Singh - www.pib.gov.in",
-    "description": "Source: www.pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PbkUwRTJVSU9wV3Y5VVFhTFlMTG1tN3VXeEFTLWl1SWJHS1BLOGVnaWExbEJVX2tKNk5RZWp3Q0lTVlRlVG5kN2FfalRReFF4NXc4aEJiTXozelltcmVyZkNxeUpvb3FF?oc=5",
-    "source": "www.pib.gov.in",
-    "date": "2026-12-06",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Genomics",
-    "priority": "medium",
-    "subcategory": "genomics"
-  },
-  {
-    "id": "fb406307364f",
-    "title": "The expanding role of artificial intelligence in personalised medicine: from innovation to individualized care - Frontiers",
-    "description": "Source: Frontiers",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOM1FOUlREeHZsa0dYeG5iMl94ZEJXZWE2SzV3RHdUQjJQcE9lRG9kbzRXeFpEeDBQWGlZY1EzRHNXMndYZWk4SXpiSEtzOTY4aGVpd25STDVvd1c2UFMwU1ltUExyeEhQV0Q1bGdfV0c3LVRPMUNMUXFUNnVoN2xXUWxtY24wZEJkVDJtY1pB?oc=5",
-    "source": "Frontiers",
-    "date": "2026-12-06",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "AI / ML",
-    "priority": "medium",
-    "subcategory": "ai"
-  },
-  {
     "id": "12f507511ea9",
     "title": "Govt Advances Personalised Medicine Through Genomics and Precision Therapies - The Indian Practitioner",
     "description": "Source: The Indian Practitioner",
@@ -453,6 +427,19 @@
     "tag_label": "AI / ML",
     "priority": "medium",
     "subcategory": "ai"
+  },
+  {
+    "id": "911a14371074",
+    "title": "Precision medicine | The cure is in your genes - India Today",
+    "description": "Source: India Today",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSk45aHJ1dDhld2lFZTdTU2EzWVdUM1RfTVBSS2xPTlk1cUlPMXlQOENXVnJ0Y2hrZW1ERGRHNnBxOEw2Y0dmaDNTV01oVTlRQm51SXR2Z3Z1WEU4RlNGcVFHejU5SFI5LVpkYWVkclpJUDFsWEVlTDNUUGZjZ1dxN2N1aVE2S0Q4RG9IbkJXRUZxN0dVTS0wRVdBMXE3S0JQcXVlUFB1QWdZYWJYQnNkU0FrQnE4Qk1Lb2owUk1TTnZJR3pwRHhQRkpfRFMtZ29sbGfSAdcBQVVfeXFMT2t2a3M3YzJXV0xrNTNwck91MjhzWDBoQVBuUGlvNHhURzRab3hTd05zVk9RaEgxaFJSakZJZjN0Wk5OaXZBak41Q3ZKSWtKOFZLNFJIbGo1QzhHdTFwVHZfeXZuNUw4NHQ4NTNHTjN3VzlWRGZuX2FjN1hubVJkVXZfNW1YT1o4QnR6bnBRMi1PVFRUWHRpWE5rMjlFLVo3TEdEZFRNMGhxSkJqbWdqWkhiS2tjTi04SVdwV3d3eG9oZElLT3RBeWV3ZVNnYWdaUUpMRkRXRUE?oc=5",
+    "source": "India Today",
+    "date": "2026-12-06",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Genomics",
+    "priority": "medium",
+    "subcategory": "genomics"
   },
   {
     "id": "607b8f7e2029",
@@ -546,6 +533,19 @@
     "subcategory": "startup"
   },
   {
+    "id": "52b5190ffc48",
+    "title": "Top 30 Funded Healthtech Startups In Bengaluru (2026) - Inc42",
+    "description": "Source: Inc42",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWNGcm00UnJDS2xqbktFWXg4YldUQVQzS0Zfc0RyTE1JYUQ2VGpYMHJObDRLNEljbks3aXpnb0cxYnM3Snh2NWVLOW9HbUljWFhFNG52RFJvZmNaSDFHeHBRUWQzZU05NEEwVUJvSm1CNFRPWXlGVzBRc3diTW1VeWhn?oc=5",
+    "source": "Inc42",
+    "date": "2026-12-06",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Startup",
+    "priority": "medium",
+    "subcategory": "startup"
+  },
+  {
     "id": "efd2bf4e5a34",
     "title": "Between September 21 and September 26, 2026, as many as 19 Indian startups from diverse sectors raised over $397 million in funding from investors. These sectors include EV, Foodtech, Cleantech, Healthtech, Defencetech, Footwear, Fintech, AI, Cleantec - Instagram",
     "description": "Source: Instagram",
@@ -572,11 +572,11 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "52b5190ffc48",
-    "title": "Top 30 Funded Healthtech Startups In Bengaluru (2026) - Inc42",
-    "description": "Source: Inc42",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWNGcm00UnJDS2xqbktFWXg4YldUQVQzS0Zfc0RyTE1JYUQ2VGpYMHJObDRLNEljbks3aXpnb0cxYnM3Snh2NWVLOW9HbUljWFhFNG52RFJvZmNaSDFHeHBRUWQzZU05NEEwVUJvSm1CNFRPWXlGVzBRc3diTW1VeWhn?oc=5",
-    "source": "Inc42",
+    "id": "b0e01c3f36fa",
+    "title": "Healthtech startup Confido Health raises $12.5 million in funding led by Z47 - The Economic Times",
+    "description": "Source: The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTW00UnI0X0VpdzNtcmw3X1B2ZGx5UURqSThGMkFfSGE3OGpwdjFmNE1qSnZXWlhkTTdZSDN5ZlVlRk5RWDN0V1pyTTZZdjE4RXloWjRxWmRtNkFVdVp4TUN0MS1QTnZWT1Q5VjV4b3M4UGxzeExQek9pMUctNUJ1cWVjU3R3ODQtWG40Ujh3SjA4LW82bEJzTDRPZ2Y5bUc1UVcyeEtMUlZyTGphNzNhXzVCMXluVklNYXhYbFkxLVVyc3JFV0NBempyWGhGaERNNnlrTWlpOFVkc1HSAeABQVVfeXFMTW80Q052MlpjQ3lLWjNudS1ESFlyeE14UXRnQ1RYNnYxb1JkYlpSWDFuM1VMNG5WYzFsdGpsYXRWOUVGMExoY01Na21wOEpKUGwzVXJIN3BHbVlfNUdDN3UyVFk0MWdacTNtOTdIQkMxUUozRDljYzhiaWNUXzNwaGRKejNRQXE0NkRQVVRuOWxCR1VpYy1kRnV0Y2piTmE0T0drUmVvc1dMWGtEZW1mUXUwMVViWU5JUmd6OU5QMksxUDVodUV4dWFtMzV1c2hjcW15WkZWS1V4OEFnYmlvWXU?oc=5",
+    "source": "The Economic Times",
     "date": "2026-12-06",
     "category": "tech",
     "tag": "tech",
@@ -596,19 +596,6 @@
     "tag_label": "MedTech",
     "priority": "medium",
     "subcategory": "medtech"
-  },
-  {
-    "id": "3a92cceaaee3",
-    "title": "US-based Healthtech startup Confido Health Raises $12.5 Mn in Funding led by Z47 - Digital Health News",
-    "description": "Source: Digital Health News",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbjAwX1JnS0NoQXBIRGhKSkRqcUJEeU40NXRETXNVS3NqZkViRTlybTRYUXA4dTU5MWVPR1p3aEVHRmJ3eDhmSDVNV2xHVkxkb09mRHRCWDU3NENXYVBadzRET0dubktYR1VrNlZzeFVtM1N2dU5ZTGpqVHBNRUN1ZmtZOUk1WlRsUGdWR0ZxMUllTG5WLUloMk9mY2ROWVZZRmprN2tmZFphbEVwVUFWZHd5QQ?oc=5",
-    "source": "Digital Health News",
-    "date": "2026-12-06",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Telehealth",
-    "priority": "medium",
-    "subcategory": "telehealth"
   },
   {
     "id": "d38d0e24f973",
@@ -655,19 +642,6 @@
     "description": "Source: TheWire.in",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWx5LXZlTlZsb3dZWWlYX2w4emdiSFJxSnhqbXROSU5NQzZqM1duOEU0bjVxTmlfRXNWRXBzenFJNzYtWVJMWEoxNy1rUTRIRUZVTTV5djBBZnBQYUxkcWhLVzY5eEN4N0NORkFLMFB6VmhUSWRpRktIOERGU0JrMEN2ejFXQW00NDBVaU8td25QQjZNVEZQQUtB0gGfAUFVX3lxTE9QR0VpMm9BeHEtZGhHbU1GX1c3NVRTampuMWd1MTV2dG42Z05hM0MwTDEwa3pVVkNDQjNHQVNLWlFzUm9zZlRpSUhVU1Jrbk5TVkpKUHA2eGhmZVdBZGprN2s1OUVrMEpyNDIxUWdrSVJkTzA5M2RmbGFLSVM3VWNNVmNHcmItRFI1a3pjakVVYU5KdFk0aENvUVc1YjZiaw?oc=5",
     "source": "TheWire.in",
-    "date": "2026-12-06",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
-    "id": "198de43ae616",
-    "title": "Wearable Medical Devices Market Size | Forecast Report [2034] - Fortune Business Insights",
-    "description": "Source: Fortune Business Insights",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaEhNbHB6ekJLbUlYbkNoRmlIZmtwMjZNRU1QMGFXYVd0NVNZYVFRcHpmcWM3RmJ0WUZoeDNiZzNOMkFXcHJoLTVnYXRSYzU3Z2hkNVNZRUVCT296M01leVo4c0RBQWYtYVNjMUlCWWw2NWZoMDFzcXR1WWt2TGN1STcwcFNvN1RzY0RwcEVScTRMd2tTMkx2UWpzOA?oc=5",
-    "source": "Fortune Business Insights",
     "date": "2026-12-06",
     "category": "tech",
     "tag": "tech",
