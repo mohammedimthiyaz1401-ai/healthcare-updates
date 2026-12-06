@@ -52,37 +52,11 @@
     "subcategory": "ai"
   },
   {
-    "id": "3dd3fcc157f9",
-    "title": "Global AI/ML Medical Device Market Opportunities and Strategies to 2035 Featuring Siemens Healthineers, GE HealthCare, Philips and Tempus AI - Supply Chain Digital",
-    "description": "Source: Supply Chain Digital",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XSmxKeXhPbmVuRVNtN1MtcW8yQnpubTBXV2JPWkJ5VTFIMVJ2MmY3TC1MeE15dDJKSmJoYzg1dkhVeDNFTk52bXpMaURUYXZPNmpuVUhBWFhZVENLRHc5OWx3?oc=5",
-    "source": "Supply Chain Digital",
-    "date": "2026-12-06",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
     "id": "468ea3aba2a5",
     "title": "Introducing roadmap for action on AI in health in the WHO European Region 2026–2033 - World Health Organization (WHO)",
     "description": "Source: World Health Organization (WHO)",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcHRFSzRIeUd1S1o3NjVTcmNEOVpSWGVfZDVSdkQwWUpYbmtmOUNiUUVqTlVYbW55SmNFWWVKNU43TjlaQ09YMHJlY1ZQTnB6RFktWldKZzZLWm03UTl5Tk5WZDZKVjBOVVFHRWRhUkxXb3h2RjNjRzBDQVQtM1lVV3AzVURrelczeTZXWTdnZ04xZGdjMjJCSS1PM1QzNm9PWlpqcmJYWW5fby1QWVJRaE9VQkYzS3pnMzdYQmJOOGFQZzJRcldiUXlrb0JIaVhVOTJZOXQ2bGMzM2NNNEtqR1U4bFVBbDhCTGFnSTdlTVM5QQ?oc=5",
     "source": "World Health Organization (WHO)",
-    "date": "2026-12-06",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "AI / ML",
-    "priority": "medium",
-    "subcategory": "ai"
-  },
-  {
-    "id": "70a81f4bd5b0",
-    "title": "Beyond the algorithm: addressing accountability gaps in clinical artificial intelligence - Frontiers",
-    "description": "Source: Frontiers",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWFscElpOWg1bmtJcnlUM2dNbnFndnVPcGlwSzNXRFFiWHFIX0lDSkRMU2xEZTFFclg0SjJ1SGxMc05lR3Y2Z0Q5SEpJMDJYQXhCOXZwNHJEUGE1V2c5N1N6cklqWG1aYnZTcC1qSEZSZWtWcXhtZzc3dXNiUC1GSVlGRVJpbE1Nek1GQWJqMk9WUkJfcFpN?oc=5",
-    "source": "Frontiers",
     "date": "2026-12-06",
     "category": "tech",
     "tag": "tech",
@@ -104,6 +78,32 @@
     "subcategory": "medtech"
   },
   {
+    "id": "70a81f4bd5b0",
+    "title": "Beyond the algorithm: addressing accountability gaps in clinical artificial intelligence - Frontiers",
+    "description": "Source: Frontiers",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWFscElpOWg1bmtJcnlUM2dNbnFndnVPcGlwSzNXRFFiWHFIX0lDSkRMU2xEZTFFclg0SjJ1SGxMc05lR3Y2Z0Q5SEpJMDJYQXhCOXZwNHJEUGE1V2c5N1N6cklqWG1aYnZTcC1qSEZSZWtWcXhtZzc3dXNiUC1GSVlGRVJpbE1Nek1GQWJqMk9WUkJfcFpN?oc=5",
+    "source": "Frontiers",
+    "date": "2026-12-06",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "AI / ML",
+    "priority": "medium",
+    "subcategory": "ai"
+  },
+  {
+    "id": "6495c939d558",
+    "title": "Multimodal artificial intelligence agents in healthcare: a scoping review - Nature",
+    "description": "Source: Nature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hdUV4NkJ0aGxYWnBLS285TzBqTkJUcU5zTmdDTzVVOTZIODR2ak1FRTJEc1JCNW9DbF83bHpnZ0swLXAxc2l2a1VDSUk0dXBabm1xajA4SjV4TUpmX3lF?oc=5",
+    "source": "Nature",
+    "date": "2026-12-06",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "AI / ML",
+    "priority": "medium",
+    "subcategory": "ai"
+  },
+  {
     "id": "fe9ee7dd723c",
     "title": "Mass Surveillance with Artificial Intelligence — A New Determinant of Health? - NEJM",
     "description": "Source: NEJM",
@@ -117,11 +117,24 @@
     "subcategory": "ai"
   },
   {
-    "id": "580de742576f",
-    "title": "India Medical Device 2026 to spotlight self-reliance, innovation and global partnerships in MedTech sector - DD News",
-    "description": "Source: DD News",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLV9xZ0JfLU13YXBzTTVqX2l6TlBQbklsdjhpY3VFMXYyTjRYLXBwSkFEYUZVdHdtVWxlcFFpRWVIc1l0aVZlY2swNUJqX183Z2RHMkg3T3lsQXZKYlVESHR1M1pqQWJXT2tYV1B3UEJXWjdhUzAwSHNXOUFia3NsUjNWQmJxTWRKeVVNTVRPNG5rOFl3UVNwWE0xcEtfZ2FES2VUUlBCdDRnVlBJZi1NbHBZc2hFR0tQYm9GVllDTjBoeEwteXh4Z2FoVQ?oc=5",
-    "source": "DD News",
+    "id": "46f20df6b4fa",
+    "title": "The clinician–artificial intelligence scientist: a proposed career pathway in medicine - The Lancet",
+    "description": "Source: The Lancet",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFhhTUhPeU5iSFlPS1otQlhjRFhpNE5vUlZVcnF2eHRoOGRzeGhiRU40d3g3Z00wVVpTTTlURlVhNHFfS2c5UllRSXRBYnlBZUZ4anlIX2dhZklFWDJ6T21BNTU5UEJ1R3VXR3VOWWlNWjU4emdWYmdHWkY4Z2xnV2NkeDI1bVZMQ1E0?oc=5",
+    "source": "The Lancet",
+    "date": "2026-12-06",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "AI / ML",
+    "priority": "medium",
+    "subcategory": "ai"
+  },
+  {
+    "id": "6e1d3ef15b63",
+    "title": "Department of Pharmaceuticals Showcases Indian Pharma and MedTech Innovations at IITF 2026 - www.pib.gov.in",
+    "description": "Source: www.pib.gov.in",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLV2NRdDlFQ2ZKTmtrNTFWc0ZDRzJpM2QtRWYzclV2VldwUWMxN291TmxtY1dDVngzamFnU3RlRVJNUWtHdUIxY1RuVW96LVl3eWRvbEMyZThvYlJrVElDZU9UcnZtZEEz?oc=5",
+    "source": "www.pib.gov.in",
     "date": "2026-12-06",
     "category": "tech",
     "tag": "tech",
@@ -130,11 +143,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "cb0e304eaf0e",
-    "title": "9th India Medical Device 2026 Kicks Off in New Delhi; Focus on Building India as a Global MedTech Hub - www.pib.gov.in",
-    "description": "Source: www.pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xQ2xEbEI4OHRlMHhDUE1HT2xsNmxLWTNGWnVORzBpWEdfbVFZN3lxWVBUVndmdmJRd1B1Z05TRFQ0UjFDRGNDN0RUSDhzX1JGWm5RTE5mcUlZOVRZQXB6cEp4S1Q3YWRmTGQ4bGtNQUh2clJKOUd4NlVqTQ?oc=5",
-    "source": "www.pib.gov.in",
+    "id": "580de742576f",
+    "title": "India Medical Device 2026 to spotlight self-reliance, innovation and global partnerships in MedTech sector - DD News",
+    "description": "Source: DD News",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLV9xZ0JfLU13YXBzTTVqX2l6TlBQbklsdjhpY3VFMXYyTjRYLXBwSkFEYUZVdHdtVWxlcFFpRWVIc1l0aVZlY2swNUJqX183Z2RHMkg3T3lsQXZKYlVESHR1M1pqQWJXT2tYV1B3UEJXWjdhUzAwSHNXOUFia3NsUjNWQmJxTWRKeVVNTVRPNG5rOFl3UVNwWE0xcEtfZ2FES2VUUlBCdDRnVlBJZi1NbHBZc2hFR0tQYm9GVllDTjBoeEwteXh4Z2FoVQ?oc=5",
+    "source": "DD News",
     "date": "2026-12-06",
     "category": "tech",
     "tag": "tech",
@@ -156,10 +169,10 @@
     "subcategory": "medtech"
   },
   {
-    "id": "6e1d3ef15b63",
-    "title": "Department of Pharmaceuticals Showcases Indian Pharma and MedTech Innovations at IITF 2026 - www.pib.gov.in",
+    "id": "cb0e304eaf0e",
+    "title": "9th India Medical Device 2026 Kicks Off in New Delhi; Focus on Building India as a Global MedTech Hub - www.pib.gov.in",
     "description": "Source: www.pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLV2NRdDlFQ2ZKTmtrNTFWc0ZDRzJpM2QtRWYzclV2VldwUWMxN291TmxtY1dDVngzamFnU3RlRVJNUWtHdUIxY1RuVW96LVl3eWRvbEMyZThvYlJrVElDZU9UcnZtZEEz?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xQ2xEbEI4OHRlMHhDUE1HT2xsNmxLWTNGWnVORzBpWEdfbVFZN3lxWVBUVndmdmJRd1B1Z05TRFQ0UjFDRGNDN0RUSDhzX1JGWm5RTE5mcUlZOVRZQXB6cEp4S1Q3YWRmTGQ4bGtNQUh2clJKOUd4NlVqTQ?oc=5",
     "source": "www.pib.gov.in",
     "date": "2026-12-06",
     "category": "tech",
@@ -312,11 +325,11 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "5e5060e5d8d8",
-    "title": "Digital Health Market Size, Growth Forecasts 2035 - Research Nester",
-    "description": "Source: Research Nester",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nRzluWkxnZHpTMFVKOTh2dDhrVkh6eDV0T2llSWhWVkcwSUVDS1dObloxZ1FXRWhZYXljQnlnNDNoLU02bjhCNG0tQWc1T05WTmR3RGZRNW1DOWJXVU93QkJMdjEzUktjbmNHaUZVdW5xdw?oc=5",
-    "source": "Research Nester",
+    "id": "1803d0286055",
+    "title": "India’s Healthcare Revolution Through Telemedicine - IBEF",
+    "description": "Source: IBEF",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWmM4Z0dETXg1WkhfSFhmTVNOMXA1Zk83U2pUaUZSdXNmZFViTm9wT2dZeVRNVW1FaFdYUDRsLXBQSnBBbUYyMndnY1dDZjRIOU45azBQdXB2bW9mUVRXUzh1WTdUbWZ6Z19zaEw4QkFaY1NGTzVvM19vNXo5SnRkeDZLb2ZvMG5tVmpxS1lFQld1SGhUMV95S253aWJhaHB0eUxSSkJVRFBHMnFhZ25RYzNTNm9yNGN4Skg4YkpfZE0?oc=5",
+    "source": "IBEF",
     "date": "2026-12-06",
     "category": "tech",
     "tag": "tech",
@@ -325,11 +338,11 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "1803d0286055",
-    "title": "India’s Healthcare Revolution Through Telemedicine - IBEF",
-    "description": "Source: IBEF",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWmM4Z0dETXg1WkhfSFhmTVNOMXA1Zk83U2pUaUZSdXNmZFViTm9wT2dZeVRNVW1FaFdYUDRsLXBQSnBBbUYyMndnY1dDZjRIOU45azBQdXB2bW9mUVRXUzh1WTdUbWZ6Z19zaEw4QkFaY1NGTzVvM19vNXo5SnRkeDZLb2ZvMG5tVmpxS1lFQld1SGhUMV95S253aWJhaHB0eUxSSkJVRFBHMnFhZ25RYzNTNm9yNGN4Skg4YkpfZE0?oc=5",
-    "source": "IBEF",
+    "id": "94324e9ad449",
+    "title": "Telemedicine Wins High Marks From Tribal Patients in Rural Rajasthan, Study Finds - Bioengineer.org",
+    "description": "Source: Bioengineer.org",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2diSmVsOU5kMlhJVTVrTHlfZ1pRNnV2UnB0U1ZyY01Pb1NJcEd6Rk1jc0VuazRZMEVoTDNGMDlJT3JJODN2U01iaUw1OVZjcnN1Z0dsbVBjaHV3OHZIRThxM01ZQ1dNM3BCd1NDY0FDSkU3THhsOF9GQ1h1eDBPeC0zTFZWOUZiWGs3OGQ0S2tOS1BDT3NtUmlITmJMQXJjNkdBUl9wQmY?oc=5",
+    "source": "Bioengineer.org",
     "date": "2026-12-06",
     "category": "tech",
     "tag": "tech",
@@ -364,6 +377,19 @@
     "subcategory": "genomics"
   },
   {
+    "id": "754da5a01ba6",
+    "title": "India Emerging As Global Research Hub For Diabetes, Genomes, Precision Medicine: Dr Jitendra - Daily Excelsior",
+    "description": "Source: Daily Excelsior",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmxoX1NuRXVJekdTT2hqSW5zQ1dvRUdrQnVBZV9rTmxNd2tqYlI2NWZsTVpZUUFmbU1TbG00LWJncGQ5RFJxWGV2VDN5VVJVWVJyMHJjdXJxNXM1RVlkdVFUejNNTFY5MWNGLVJuQV9OUXF5dzlXQ0kzRUtxLTZxM0YxMFVKdnBQb0YyTklGYnhraDNQMEtqUkk0cjlWZGFKVkgzNUotSG1weXM1LVBEdzQxVmExZW1uODQ1ZnNB0gHCAUFVX3lxTE45WFpEd19mUWxVSFRHZWhjZjliOE10ZzlpczF3OGpLbHdRb0lUZ0ZUR3FMYWtnUkZPTjZQM2U3c1JLTW5zQ3E2X0lRMTEzUkk3WlFHTEY1NC1KSGdHM2E3VU1CR05RMTd2Z05UTDZLZ05mQ0JYRWhCVlMteUpVWEh6VkxSN2dub3BreXpPS19MN0NTdFRvblFEdU51WHNjX0VlMDBtR0ZHazRtTkhlZmc2cGVGMy1wTDRwdnFGSDd5aVJR?oc=5",
+    "source": "Daily Excelsior",
+    "date": "2026-12-06",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Genomics",
+    "priority": "medium",
+    "subcategory": "genomics"
+  },
+  {
     "id": "3bf260e915e0",
     "title": "Precision Medicine Will Shape Future of Healthcare, Says Dr. Jitendra Singh - DD India",
     "description": "Source: DD India",
@@ -377,11 +403,11 @@
     "subcategory": "genomics"
   },
   {
-    "id": "754da5a01ba6",
-    "title": "India Emerging As Global Research Hub For Diabetes, Genomes, Precision Medicine: Dr Jitendra - Daily Excelsior",
-    "description": "Source: Daily Excelsior",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmxoX1NuRXVJekdTT2hqSW5zQ1dvRUdrQnVBZV9rTmxNd2tqYlI2NWZsTVpZUUFmbU1TbG00LWJncGQ5RFJxWGV2VDN5VVJVWVJyMHJjdXJxNXM1RVlkdVFUejNNTFY5MWNGLVJuQV9OUXF5dzlXQ0kzRUtxLTZxM0YxMFVKdnBQb0YyTklGYnhraDNQMEtqUkk0cjlWZGFKVkgzNUotSG1weXM1LVBEdzQxVmExZW1uODQ1ZnNB0gHCAUFVX3lxTE45WFpEd19mUWxVSFRHZWhjZjliOE10ZzlpczF3OGpLbHdRb0lUZ0ZUR3FMYWtnUkZPTjZQM2U3c1JLTW5zQ3E2X0lRMTEzUkk3WlFHTEY1NC1KSGdHM2E3VU1CR05RMTd2Z05UTDZLZ05mQ0JYRWhCVlMteUpVWEh6VkxSN2dub3BreXpPS19MN0NTdFRvblFEdU51WHNjX0VlMDBtR0ZHazRtTkhlZmc2cGVGMy1wTDRwdnFGSDd5aVJR?oc=5",
-    "source": "Daily Excelsior",
+    "id": "9e4081285c13",
+    "title": "India Entering Era of Personalised and Precision Medicine Driven by Genomics, AI, and Biotechnology: Dr. Jitendra Singh - www.pib.gov.in",
+    "description": "Source: www.pib.gov.in",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5PbkUwRTJVSU9wV3Y5VVFhTFlMTG1tN3VXeEFTLWl1SWJHS1BLOGVnaWExbEJVX2tKNk5RZWp3Q0lTVlRlVG5kN2FfalRReFF4NXc4aEJiTXozelltcmVyZkNxeUpvb3FF?oc=5",
+    "source": "www.pib.gov.in",
     "date": "2026-12-06",
     "category": "tech",
     "tag": "tech",
@@ -570,19 +596,6 @@
     "tag_label": "MedTech",
     "priority": "medium",
     "subcategory": "medtech"
-  },
-  {
-    "id": "17f0f9eb7c73",
-    "title": "List of 2,410 HealthTech SaaS Startups in India & Market Trends (Nov 2026) - Tracxn",
-    "description": "Source: Tracxn",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWNFUUFkYld5LTNtYkJ2OTI1WW1sZVFUbTh4Z25vYzZOSUxqSWhoV3lKTENteURxYlpjY2w4c3EtOU5Zb0NBVjJTUm9seGNtSDhucDRoSWlIb2V3ODBTOG0tLWdmR3YzS3o0Vk9GTkNKS09JcUxlQW4yVFBsT0g1dEhUdlBZVE9Jb2xWOFFOS3pRR1ZTd2tteTlzWHlEN2pmN1ZvVXI3WkdtN0th?oc=5",
-    "source": "Tracxn",
-    "date": "2026-12-06",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Startup",
-    "priority": "medium",
-    "subcategory": "startup"
   },
   {
     "id": "3a92cceaaee3",
