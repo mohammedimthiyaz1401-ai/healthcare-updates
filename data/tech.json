@@ -13,6 +13,19 @@
     "subcategory": "telehealth"
   },
   {
+    "id": "f5f1cd9d3de0",
+    "title": "Ayushman Bharat Issues 50 Crore Digital Health Cards Across India - FlipItMoney",
+    "description": "Source: FlipItMoney",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNmxNM2FzeElNNXBvc1g3eEE1UjNjR0lqTmV0SXVWWWxENGV5X3FRZjNBWFdGZHNLMlRUSXhqWmpnNzJkZ1dTQV9ZLXJpOTdsOHRaU1JIZ3hSUGJwMkNEQ0FmdkYwOEVaX2FWVHEySGtjLWdmcGtIenJlRkJqLXBKWHRIU1VVWDhYdTA3ekJVX1Y2TlJSbGNZ?oc=5",
+    "source": "FlipItMoney",
+    "date": "2026-12-07",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
+  },
+  {
     "id": "61387a3bbdb2",
     "title": "Ayushman Bharat Scheme Plans to Expand Government Hospital Packages from 23 to 112 - Digital Health News",
     "description": "Source: Digital Health News",
@@ -39,11 +52,24 @@
     "subcategory": "ai"
   },
   {
-    "id": "70a81f4bd5b0",
-    "title": "Beyond the algorithm: addressing accountability gaps in clinical artificial intelligence - Frontiers",
-    "description": "Source: Frontiers",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWFscElpOWg1bmtJcnlUM2dNbnFndnVPcGlwSzNXRFFiWHFIX0lDSkRMU2xEZTFFclg0SjJ1SGxMc05lR3Y2Z0Q5SEpJMDJYQXhCOXZwNHJEUGE1V2c5N1N6cklqWG1aYnZTcC1qSEZSZWtWcXhtZzc3dXNiUC1GSVlGRVJpbE1Nek1GQWJqMk9WUkJfcFpN?oc=5",
-    "source": "Frontiers",
+    "id": "3dd3fcc157f9",
+    "title": "Global AI/ML Medical Device Market Opportunities and Strategies to 2035 Featuring Siemens Healthineers, GE HealthCare, Philips and Tempus AI - Supply Chain Digital",
+    "description": "Source: Supply Chain Digital",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XSmxKeXhPbmVuRVNtN1MtcW8yQnpubTBXV2JPWkJ5VTFIMVJ2MmY3TC1MeE15dDJKSmJoYzg1dkhVeDNFTk52bXpMaURUYXZPNmpuVUhBWFhZVENLRHc5OWx3?oc=5",
+    "source": "Supply Chain Digital",
+    "date": "2026-12-07",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "MedTech",
+    "priority": "medium",
+    "subcategory": "medtech"
+  },
+  {
+    "id": "468ea3aba2a5",
+    "title": "Introducing roadmap for action on AI in health in the WHO European Region 2026–2033 - World Health Organization (WHO)",
+    "description": "Source: World Health Organization (WHO)",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcHRFSzRIeUd1S1o3NjVTcmNEOVpSWGVfZDVSdkQwWUpYbmtmOUNiUUVqTlVYbW55SmNFWWVKNU43TjlaQ09YMHJlY1ZQTnB6RFktWldKZzZLWm03UTl5Tk5WZDZKVjBOVVFHRWRhUkxXb3h2RjNjRzBDQVQtM1lVV3AzVURrelczeTZXWTdnZ04xZGdjMjJCSS1PM1QzNm9PWlpqcmJYWW5fby1QWVJRaE9VQkYzS3pnMzdYQmJOOGFQZzJRcldiUXlrb0JIaVhVOTJZOXQ2bGMzM2NNNEtqR1U4bFVBbDhCTGFnSTdlTVM5QQ?oc=5",
+    "source": "World Health Organization (WHO)",
     "date": "2026-12-07",
     "category": "tech",
     "tag": "tech",
@@ -52,11 +78,11 @@
     "subcategory": "ai"
   },
   {
-    "id": "be00d44f2f76",
-    "title": "Governments across Europe and Central Asia unanimously adopt new vision for AI in health care - World Health Organization (WHO)",
-    "description": "Source: World Health Organization (WHO)",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWVhFNGpJT200ZUhIWFllNDI2WXp6dnZYMWxBSzdhUU54T2ZXeENLa1RLOWtGTjBUNlZoWS1fWER5S3M2NC1YVlAwczYwLVNnSGNWdC1MVGFDYTVZYnNqSElqN0Z5aU94R3BYSS05eVJZV1NWcmhvVG5KVmcwN2JiWklZV1BORnNjN3UtbE5MYWFlRHNRMVhMN1BCUUY5SWlrWUdVczFSMmp1Q29BRHA3MVhQdGJVcXhIX3Q1ODFWWDl5c1lMclFIeU4tVHFreWFsZ1JtV0Jjdkk?oc=5",
-    "source": "World Health Organization (WHO)",
+    "id": "70a81f4bd5b0",
+    "title": "Beyond the algorithm: addressing accountability gaps in clinical artificial intelligence - Frontiers",
+    "description": "Source: Frontiers",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLWFscElpOWg1bmtJcnlUM2dNbnFndnVPcGlwSzNXRFFiWHFIX0lDSkRMU2xEZTFFclg0SjJ1SGxMc05lR3Y2Z0Q5SEpJMDJYQXhCOXZwNHJEUGE1V2c5N1N6cklqWG1aYnZTcC1qSEZSZWtWcXhtZzc3dXNiUC1GSVlGRVJpbE1Nek1GQWJqMk9WUkJfcFpN?oc=5",
+    "source": "Frontiers",
     "date": "2026-12-07",
     "category": "tech",
     "tag": "tech",
@@ -403,19 +429,6 @@
     "subcategory": "ai"
   },
   {
-    "id": "911a14371074",
-    "title": "Precision medicine | The cure is in your genes - India Today",
-    "description": "Source: India Today",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSk45aHJ1dDhld2lFZTdTU2EzWVdUM1RfTVBSS2xPTlk1cUlPMXlQOENXVnJ0Y2hrZW1ERGRHNnBxOEw2Y0dmaDNTV01oVTlRQm51SXR2Z3Z1WEU4RlNGcVFHejU5SFI5LVpkYWVkclpJUDFsWEVlTDNUUGZjZ1dxN2N1aVE2S0Q4RG9IbkJXRUZxN0dVTS0wRVdBMXE3S0JQcXVlUFB1QWdZYWJYQnNkU0FrQnE4Qk1Lb2owUk1TTnZJR3pwRHhQRkpfRFMtZ29sbGfSAdcBQVVfeXFMT2t2a3M3YzJXV0xrNTNwck91MjhzWDBoQVBuUGlvNHhURzRab3hTd05zVk9RaEgxaFJSakZJZjN0Wk5OaXZBak41Q3ZKSWtKOFZLNFJIbGo1QzhHdTFwVHZfeXZuNUw4NHQ4NTNHTjN3VzlWRGZuX2FjN1hubVJkVXZfNW1YT1o4QnR6bnBRMi1PVFRUWHRpWE5rMjlFLVo3TEdEZFRNMGhxSkJqbWdqWkhiS2tjTi04SVdwV3d3eG9oZElLT3RBeWV3ZVNnYWdaUUpMRkRXRUE?oc=5",
-    "source": "India Today",
-    "date": "2026-12-07",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Genomics",
-    "priority": "medium",
-    "subcategory": "genomics"
-  },
-  {
     "id": "607b8f7e2029",
     "title": "Manipal Hospital Broadway Advances Minimally Invasive Care with Da Vinci X Robotic-Assisted Surgery - Indianweb2.com",
     "description": "Source: Indianweb2.com",
@@ -507,19 +520,6 @@
     "subcategory": "startup"
   },
   {
-    "id": "efd2bf4e5a34",
-    "title": "Between September 21 and September 26, 2026, as many as 19 Indian startups from diverse sectors raised over $397 million in funding from investors. These sectors include EV, Foodtech, Cleantech, Healthtech, Defencetech, Footwear, Fintech, AI, Cleantec - Instagram",
-    "description": "Source: Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5POVVwRHRkOFE3RDlwWjNsU3hadlppRWdEU2dfVkxJc3h1ckdDTzZ3eHcxWjRLVHpmV1B1QThkMXNvcURJNVFONlY0bVMwektZMkE?oc=5",
-    "source": "Instagram",
-    "date": "2026-12-07",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Startup",
-    "priority": "medium",
-    "subcategory": "startup"
-  },
-  {
     "id": "ac6f3b0ff0d3",
     "title": "Healthtech in Asia 2026: The Digital Health Leap - Digital in Asia",
     "description": "Source: Digital in Asia",
@@ -531,6 +531,19 @@
     "tag_label": "Telehealth",
     "priority": "medium",
     "subcategory": "telehealth"
+  },
+  {
+    "id": "efd2bf4e5a34",
+    "title": "Between September 21 and September 26, 2026, as many as 19 Indian startups from diverse sectors raised over $397 million in funding from investors. These sectors include EV, Foodtech, Cleantech, Healthtech, Defencetech, Footwear, Fintech, AI, Cleantec - Instagram",
+    "description": "Source: Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5POVVwRHRkOFE3RDlwWjNsU3hadlppRWdEU2dfVkxJc3h1ckdDTzZ3eHcxWjRLVHpmV1B1QThkMXNvcURJNVFONlY0bVMwektZMkE?oc=5",
+    "source": "Instagram",
+    "date": "2026-12-07",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Startup",
+    "priority": "medium",
+    "subcategory": "startup"
   },
   {
     "id": "b0e01c3f36fa",
@@ -546,17 +559,17 @@
     "subcategory": "startup"
   },
   {
-    "id": "e824341ebb0e",
-    "title": "India’s ₹10,000 crore startup fund opens door for health tech and MedTech innovation - Medical Buyer",
-    "description": "Source: Medical Buyer",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSUN3akJYOGw1N0pWaW05aVJ3MDVjdzBSR1pieV9lSE9zOWRUQ0toX3kxWDVKR0RaZ2NMUUt1dldXWThiRk83MHhOM1JhUVR1c2M3MVpNZ3lYRFQ5YmVxMGxQc1FQSUpKYmhBUkg2VHZjUUpjaVNUS21qZ05BZjhRaVRQRHlNZ2EwRkVKZVAtRXg4VXNHR1ZmbHk1ZEdfQXNVV3RwNXMzdG1QTm9jUGtudUc1VmRVU2dGZXc?oc=5",
-    "source": "Medical Buyer",
+    "id": "17f0f9eb7c73",
+    "title": "List of 2,410 HealthTech SaaS Startups in India & Market Trends (Nov 2026) - Tracxn",
+    "description": "Source: Tracxn",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWNFUUFkYld5LTNtYkJ2OTI1WW1sZVFUbTh4Z25vYzZOSUxqSWhoV3lKTENteURxYlpjY2w4c3EtOU5Zb0NBVjJTUm9seGNtSDhucDRoSWlIb2V3ODBTOG0tLWdmR3YzS3o0Vk9GTkNKS09JcUxlQW4yVFBsT0g1dEhUdlBZVE9Jb2xWOFFOS3pRR1ZTd2tteTlzWHlEN2pmN1ZvVXI3WkdtN0th?oc=5",
+    "source": "Tracxn",
     "date": "2026-12-07",
     "category": "tech",
     "tag": "tech",
-    "tag_label": "MedTech",
+    "tag_label": "Startup",
     "priority": "medium",
-    "subcategory": "medtech"
+    "subcategory": "startup"
   },
   {
     "id": "d38d0e24f973",
