@@ -1,5 +1,18 @@
 [
   {
+    "id": "2ae79e512158",
+    "title": "Telemedicine Practice Guidelines - Legal 500",
+    "description": "Source: Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeUE4cEhfVHRiVVhiTVFBMUIwbmhkQ2ZfM2FtcXZaVlRnclFaWkhsV0pkQkNlbmZkeG5IemdCNlNqYWZQSUloNGNUUnRqVTR5YUhHcWV4RHg5Mkkzb0RNSmdNQlVIUFpLek14WDJaVVY2ekYwc3BIS0o3MzdnXzdjcS10UEpiRFk0T1pmdFp5dkFaWV9ENG1aNW9tQVRIeFBUenpuaFEwQ055bDJqQ0tfTHB3?oc=5",
+    "source": "Legal 500",
+    "date": "2026-12-08",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
+  },
+  {
     "id": "321aacf3e5d5",
     "title": "Govt. to launch affordable digital health management system for small clinics across India - The Hindu",
     "description": "Source: The Hindu",
@@ -104,11 +117,11 @@
     "subcategory": "ai"
   },
   {
-    "id": "46f20df6b4fa",
-    "title": "The clinician–artificial intelligence scientist: a proposed career pathway in medicine - The Lancet",
-    "description": "Source: The Lancet",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFhhTUhPeU5iSFlPS1otQlhjRFhpNE5vUlZVcnF2eHRoOGRzeGhiRU40d3g3Z00wVVpTTTlURlVhNHFfS2c5UllRSXRBYnlBZUZ4anlIX2dhZklFWDJ6T21BNTU5UEJ1R3VXR3VOWWlNWjU4emdWYmdHWkY4Z2xnV2NkeDI1bVZMQ1E0?oc=5",
-    "source": "The Lancet",
+    "id": "e34b3437e0eb",
+    "title": "Mass Surveillance with Artificial Intelligence — A New Determinant of Health? | NEJM - NEJM",
+    "description": "Source: NEJM",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xaF80MTZaMFBLdEJxMVUxNW9sMElNMHRiMzJPcjBQMDFyQmdfLUY3dVV1Z3RvZExRaWIzM3FZaElONUljSlZsazhaNWgwRmxFSmZBRzJvcmdXeVN4Mnc?oc=5",
+    "source": "NEJM",
     "date": "2026-12-08",
     "category": "tech",
     "tag": "tech",
@@ -247,6 +260,19 @@
     "subcategory": "telehealth"
   },
   {
+    "id": "6ada2a5ca679",
+    "title": "Telemedicine Market Size, Share | Industry Report [2026-2034] - Fortune Business Insights",
+    "description": "Source: Fortune Business Insights",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeWQ3SWFqc3hNVTRsV1gxWmw1WDA4eF9SY0FrVUQ0YTFUbXJMcW5vUHBlM2twNnkxendCdEtta3lyc1JXd3JqaS0yYjl5bXZlSE1Jak9MN3VwX1VSaUNoWXY4cVZ1a3BFS2pJbnBfQW1oNW9wUUh3TWd0RjZyWUVHcEJzM09xZFliOVU4?oc=5",
+    "source": "Fortune Business Insights",
+    "date": "2026-12-08",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
+  },
+  {
     "id": "db4abe47954a",
     "title": "Digital Health Market Size, Share & Trends [2026-2035] - Market Research Future",
     "description": "Source: Market Research Future",
@@ -273,11 +299,11 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "6ada2a5ca679",
-    "title": "Telemedicine Market Size, Share | Industry Report [2026-2034] - Fortune Business Insights",
-    "description": "Source: Fortune Business Insights",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeWQ3SWFqc3hNVTRsV1gxWmw1WDA4eF9SY0FrVUQ0YTFUbXJMcW5vUHBlM2twNnkxendCdEtta3lyc1JXd3JqaS0yYjl5bXZlSE1Jak9MN3VwX1VSaUNoWXY4cVZ1a3BFS2pJbnBfQW1oNW9wUUh3TWd0RjZyWUVHcEJzM09xZFliOVU4?oc=5",
-    "source": "Fortune Business Insights",
+    "id": "8782896ae3ae",
+    "title": "Apollo TeleHealth welcomes BRICS focus on digital healthcare - Medical Buyer",
+    "description": "Source: Medical Buyer",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSHZobTA0bEFIS2I0NDBKNjBTME5IXzQ1WWtfbzFWZEFMREJ3WDdYOWZtXzFGV0kwQmJXME9seEllSnZDU0tpbkJ0R3IzQmVyOE1ueXpSTHQ4WGVpZ2h2bDZfNlJBU2RISVpaYkRBajRBaVItNnRkLTdZancyYnJTd3lqOXVUc1dGbXJ0cHdLQlJfZw?oc=5",
+    "source": "Medical Buyer",
     "date": "2026-12-08",
     "category": "tech",
     "tag": "tech",
@@ -312,24 +338,11 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "1803d0286055",
-    "title": "India’s Healthcare Revolution Through Telemedicine - IBEF",
-    "description": "Source: IBEF",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWmM4Z0dETXg1WkhfSFhmTVNOMXA1Zk83U2pUaUZSdXNmZFViTm9wT2dZeVRNVW1FaFdYUDRsLXBQSnBBbUYyMndnY1dDZjRIOU45azBQdXB2bW9mUVRXUzh1WTdUbWZ6Z19zaEw4QkFaY1NGTzVvM19vNXo5SnRkeDZLb2ZvMG5tVmpxS1lFQld1SGhUMV95S253aWJhaHB0eUxSSkJVRFBHMnFhZ25RYzNTNm9yNGN4Skg4YkpfZE0?oc=5",
-    "source": "IBEF",
-    "date": "2026-12-08",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Telehealth",
-    "priority": "medium",
-    "subcategory": "telehealth"
-  },
-  {
-    "id": "94324e9ad449",
-    "title": "Telemedicine Wins High Marks From Tribal Patients in Rural Rajasthan, Study Finds - Bioengineer.org",
-    "description": "Source: Bioengineer.org",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR2diSmVsOU5kMlhJVTVrTHlfZ1pRNnV2UnB0U1ZyY01Pb1NJcEd6Rk1jc0VuazRZMEVoTDNGMDlJT3JJODN2U01iaUw1OVZjcnN1Z0dsbVBjaHV3OHZIRThxM01ZQ1dNM3BCd1NDY0FDSkU3THhsOF9GQ1h1eDBPeC0zTFZWOUZiWGs3OGQ0S2tOS1BDT3NtUmlITmJMQXJjNkdBUl9wQmY?oc=5",
-    "source": "Bioengineer.org",
+    "id": "5e5060e5d8d8",
+    "title": "Digital Health Market Size, Growth Forecasts 2035 - Research Nester",
+    "description": "Source: Research Nester",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nRzluWkxnZHpTMFVKOTh2dDhrVkh6eDV0T2llSWhWVkcwSUVDS1dObloxZ1FXRWhZYXljQnlnNDNoLU02bjhCNG0tQWc1T05WTmR3RGZRNW1DOWJXVU93QkJMdjEzUktjbmNHaUZVdW5xdw?oc=5",
+    "source": "Research Nester",
     "date": "2026-12-08",
     "category": "tech",
     "tag": "tech",
@@ -364,11 +377,11 @@
     "subcategory": "genomics"
   },
   {
-    "id": "f26e7145936e",
-    "title": "Genetic Engineering Emerges as a Promising Career Frontier in India: CRISPR, Gene Therapy, AI and Genomics to Shape the Future Job Market - IBG News",
-    "description": "Source: IBG News",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQM05Pb3lwbGdqWUJ5Z2lOU2N0YlZGOEJ1SGFJX0tFb19FcjFsbU5hMmJaUVhkLUMzdnljS2NhV1dWcmZMbnhVMmduYnJBdlhnOVllb21vTXE4YzdGTXhfZGtlUzBwLWl3S0ZIQ1NQMjRHWml0Q0xDeDVFdmNNNlJxMHJVSFpSV3p3S2czOGdROFk5X2Z3aDlIY0g1YURQR0ZhdFowT3d5S2ctUjc2QllWbHNyZFJXcUxPd1hGQ01mUmgyZUx0ai1STmJIOVpoTXdpN2twNTg5TDNscE1XXzJCYVlLcndqQndWa0JtVndDVC1SdzR3aUJLY093?oc=5",
-    "source": "IBG News",
+    "id": "3bf260e915e0",
+    "title": "Precision Medicine Will Shape Future of Healthcare, Says Dr. Jitendra Singh - DD India",
+    "description": "Source: DD India",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVV2Zks4MnIyUGdLUkhRbzVQNGVFQjFKeER6VWJZTXdEWC1XMnRCcEpwSlhpQUYwZVRtZjRRMDVPVm5sODNfLVFtbGpZYi00R3RmZlFzaE5Wd2xaVzVBbXNYTUVzYVdBYWhHenp6V2dhZWEyLWxtMm5HXzFCUjRqV3NyZEZ1T184WW1iMjd4STJoOW9fQWhpVnJ1MWY0SUtEMm13RENSaw?oc=5",
+    "source": "DD India",
     "date": "2026-12-08",
     "category": "tech",
     "tag": "tech",
@@ -382,19 +395,6 @@
     "description": "Source: Daily Excelsior",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVmxoX1NuRXVJekdTT2hqSW5zQ1dvRUdrQnVBZV9rTmxNd2tqYlI2NWZsTVpZUUFmbU1TbG00LWJncGQ5RFJxWGV2VDN5VVJVWVJyMHJjdXJxNXM1RVlkdVFUejNNTFY5MWNGLVJuQV9OUXF5dzlXQ0kzRUtxLTZxM0YxMFVKdnBQb0YyTklGYnhraDNQMEtqUkk0cjlWZGFKVkgzNUotSG1weXM1LVBEdzQxVmExZW1uODQ1ZnNB0gHCAUFVX3lxTE45WFpEd19mUWxVSFRHZWhjZjliOE10ZzlpczF3OGpLbHdRb0lUZ0ZUR3FMYWtnUkZPTjZQM2U3c1JLTW5zQ3E2X0lRMTEzUkk3WlFHTEY1NC1KSGdHM2E3VU1CR05RMTd2Z05UTDZLZ05mQ0JYRWhCVlMteUpVWEh6VkxSN2dub3BreXpPS19MN0NTdFRvblFEdU51WHNjX0VlMDBtR0ZHazRtTkhlZmc2cGVGMy1wTDRwdnFGSDd5aVJR?oc=5",
     "source": "Daily Excelsior",
-    "date": "2026-12-08",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Genomics",
-    "priority": "medium",
-    "subcategory": "genomics"
-  },
-  {
-    "id": "3bf260e915e0",
-    "title": "Precision Medicine Will Shape Future of Healthcare, Says Dr. Jitendra Singh - DD India",
-    "description": "Source: DD India",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVV2Zks4MnIyUGdLUkhRbzVQNGVFQjFKeER6VWJZTXdEWC1XMnRCcEpwSlhpQUYwZVRtZjRRMDVPVm5sODNfLVFtbGpZYi00R3RmZlFzaE5Wd2xaVzVBbXNYTUVzYVdBYWhHenp6V2dhZWEyLWxtMm5HXzFCUjRqV3NyZEZ1T184WW1iMjd4STJoOW9fQWhpVnJ1MWY0SUtEMm13RENSaw?oc=5",
-    "source": "DD India",
     "date": "2026-12-08",
     "category": "tech",
     "tag": "tech",
@@ -429,6 +429,19 @@
     "subcategory": "genomics"
   },
   {
+    "id": "c2ffed6a7cb8",
+    "title": "Personalized Medicine Market Size, Share & Growth Report 2034 - Fortune Business Insights",
+    "description": "Source: Fortune Business Insights",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaWYzT1MtM1NmWW84V3AyNWk1V0h0eTh0ZFE5eXhzeXQ2c0sxaFFRdHBaMDhhZXZaS29EaWdjdHRvdTRybER1aEJzNEN0NzRfTThIWlZIREFvM0NPMGFvbGhCVHNIcHpuWUtqaVluUUU5LXRGMlhfOWNGTGRnWWc5NnoxdllVYnY5TFZOZEJjNVh1UkJGWno4?oc=5",
+    "source": "Fortune Business Insights",
+    "date": "2026-12-08",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "AI / ML",
+    "priority": "medium",
+    "subcategory": "ai"
+  },
+  {
     "id": "12e384e01aff",
     "title": "Meril Unveils Mizzo Orion Robotic-Assisted Surgery System in India - Digital Health News",
     "description": "Source: Digital Health News",
@@ -453,19 +466,6 @@
     "tag_label": "Robotics",
     "priority": "medium",
     "subcategory": "robotics"
-  },
-  {
-    "id": "16443929ee54",
-    "title": "Telerobotic surgery is advancing around the world. Will the US embrace it? - MedTech Dive",
-    "description": "Source: MedTech Dive",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObTJYWnZSdzUxM3pqMmh5Wk14ZFlWUmhiQWVfQzB3WVBxbjNJV3E0Qy1fM1FDaXZ5N1pBR0pwSGlOU2Zsdmk2WHFFVTJ4U0Z2YmV1SWM3U0U2aVl1cUxWRjRpbWlxaG9KQll2aHdQOXExbmxFLXRFWmpqWGoxVjJxaUo3UEJRODF2T042MFBJVDQyOE1XMll4YnlLaEhMVnRmZUthYjdoTTFmdTNkYkF6emt0WQ?oc=5",
-    "source": "MedTech Dive",
-    "date": "2026-12-08",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
   },
   {
     "id": "e0e664ed1bf1",
@@ -611,19 +611,6 @@
     "subcategory": "medtech"
   },
   {
-    "id": "1ec29aa8e0d0",
-    "title": "What a Wearable ‘Wellness’ Device Tells Us About Regulatory Gaps in India and Abroad - TheWire.in",
-    "description": "Source: TheWire.in",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWx5LXZlTlZsb3dZWWlYX2w4emdiSFJxSnhqbXROSU5NQzZqM1duOEU0bjVxTmlfRXNWRXBzenFJNzYtWVJMWEoxNy1rUTRIRUZVTTV5djBBZnBQYUxkcWhLVzY5eEN4N0NORkFLMFB6VmhUSWRpRktIOERGU0JrMEN2ejFXQW00NDBVaU8td25QQjZNVEZQQUtB0gGfAUFVX3lxTE9QR0VpMm9BeHEtZGhHbU1GX1c3NVRTampuMWd1MTV2dG42Z05hM0MwTDEwa3pVVkNDQjNHQVNLWlFzUm9zZlRpSUhVU1Jrbk5TVkpKUHA2eGhmZVdBZGprN2s1OUVrMEpyNDIxUWdrSVJkTzA5M2RmbGFLSVM3VWNNVmNHcmItRFI1a3pjakVVYU5KdFk0aENvUVc1YjZiaw?oc=5",
-    "source": "TheWire.in",
-    "date": "2026-12-08",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
     "id": "198de43ae616",
     "title": "Wearable Medical Devices Market Size | Forecast Report [2034] - Fortune Business Insights",
     "description": "Source: Fortune Business Insights",
@@ -637,11 +624,37 @@
     "subcategory": "medtech"
   },
   {
+    "id": "1ec29aa8e0d0",
+    "title": "What a Wearable ‘Wellness’ Device Tells Us About Regulatory Gaps in India and Abroad - TheWire.in",
+    "description": "Source: TheWire.in",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWx5LXZlTlZsb3dZWWlYX2w4emdiSFJxSnhqbXROSU5NQzZqM1duOEU0bjVxTmlfRXNWRXBzenFJNzYtWVJMWEoxNy1rUTRIRUZVTTV5djBBZnBQYUxkcWhLVzY5eEN4N0NORkFLMFB6VmhUSWRpRktIOERGU0JrMEN2ejFXQW00NDBVaU8td25QQjZNVEZQQUtB0gGfAUFVX3lxTE9QR0VpMm9BeHEtZGhHbU1GX1c3NVRTampuMWd1MTV2dG42Z05hM0MwTDEwa3pVVkNDQjNHQVNLWlFzUm9zZlRpSUhVU1Jrbk5TVkpKUHA2eGhmZVdBZGprN2s1OUVrMEpyNDIxUWdrSVJkTzA5M2RmbGFLSVM3VWNNVmNHcmItRFI1a3pjakVVYU5KdFk0aENvUVc1YjZiaw?oc=5",
+    "source": "TheWire.in",
+    "date": "2026-12-08",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "MedTech",
+    "priority": "medium",
+    "subcategory": "medtech"
+  },
+  {
     "id": "e206b371e0f3",
     "title": "Wearable devices help build healthy habits, but cannot replace doctors - India Today",
     "description": "Source: India Today",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSmRrc3VrekZBRkFzQ2s3N0MzT19iZFBPSzFfODQ5a1dCQmtFWml4SU8tcnRyZk1MQVQ0S0l2dnRVcHhXOExtbFNmNFhnRUdVeWVtTmRFdVdwaU1JMXlmbGVGc3ZFTGo4UTdqSHB4MThMWUVObjlFcjIwY0RYVGtVdGIxUEVvaHJjRmZzV0lfRTZXQ21FdGR5WHg4Z3NJVUxFbW91dm1vbm0zNDhDM1FpRlRQcFlsUmczWTJocV9mdkhDU0NMY3F0aVln0gHPAUFVX3lxTE85R2pJc25uZWhINTZ1dG1HRDFLVzlLbGxEVDFpSVVnTTMtMkVEd2kyMTRMQ052aFd0NU4yekJjdXBSR2hSX01ZQmIteVREX2VCMG80RkxfalFrZG04ODJTR1JGY2prR3A0WWxLc0xLMDhSX2xJV2RUdHEzM1UtaXZtQ1BNb3RzdS1wcVRMWVJGZWRxS3BMNWlQdHNMT1p0TXh6TVUtZ2pFWU5QakV5ZXhwOE1vSkhxT2MyaXhSU19xX05JdzhlN052T2JkaXRzSQ?oc=5",
     "source": "India Today",
+    "date": "2026-12-08",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "MedTech",
+    "priority": "medium",
+    "subcategory": "medtech"
+  },
+  {
+    "id": "a2956d73c796",
+    "title": "Temple Wearable: Why Doctors Doubt Brain Blood-Flow Claims - OC Academy",
+    "description": "Source: OC Academy",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaW5tTWc2QWxSdUZZZGFBcnZTUDFPQmNDdmhqUFV5ODhPN3o1cjJmamtNQ2EwU3BQVXFNN0JPcHR0cWdVc3Nyb0NfOWJEc1czNGNXOVl5c0ZqZWYyUEhsbDViOVdSeG5jelppRW1BcFo1czF5Q0xzdUJMMVY4X3I3a1hIeG4zQQ?oc=5",
+    "source": "OC Academy",
     "date": "2026-12-08",
     "category": "tech",
     "tag": "tech",
