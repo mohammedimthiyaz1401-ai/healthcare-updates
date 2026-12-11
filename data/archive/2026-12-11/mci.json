@@ -1,17 +1,5 @@
 [
   {
-    "id": "15d3e62676c3",
-    "title": "NMC takes up issue of appeals against state medical council decisions - Medical Dialogues",
-    "description": "Source: Medical Dialogues",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNl9CWkl4Yjc2NVB1N3J5SXUzNjhwcmg4NVM5aFdkNEthakwwOHd5bHluUEtUQnlOaTNvcmNMNVAyU2RFYV9iTGxienllMUVrVGhGclF3eWVBcEEzdWpEaGVlYjFoU2R1Yk5BSk41X3FySGNkeGx3YXE5TWs1V1Bab0JETHhaS0dua1dHNkMwUXlibWpBbVNWaDZQVV9RUTc1TTF0bTZURElhbThnNzBaQ1Y5N1ZxeWVXTXJNTNIBwgFBVV95cUxOeS1tVGE1NzdXT0ZhcUNZQ18xMkItUFBoSzhVTXEyR1B2X0RzQzh6a2x3MzZBT2ZzMFBiUFZCd3kybm9ZSEVUQ1dLWGc0S0JyX0tSOVVaTmRjYm9ZQzRDVnhqbHc3RHZXT0FVVHRNdkszYklFcXN0UWxsNlJQTjc4Mlk4Q0Z0aTdtZ2VJcm9DZHRMNUVwYkVGbWgzalhmZTZVcTRta1pWem0yRF9FWXNVTFE0TjBIZVcxZldtYTE0cDRwQQ?oc=5",
-    "source": "Medical Dialogues",
-    "date": "2026-12-11",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "high"
-  },
-  {
     "id": "c8dc24c2fcc3",
     "title": "No more ‘half-baked doctors’: NMC scraps 2-year PG medical diplomas; seats will go to MD, MS - Careers360",
     "description": "Source: Careers360",
@@ -36,6 +24,18 @@
     "priority": "high"
   },
   {
+    "id": "da948bee4e93",
+    "title": "Over 2000 CPS doctors stare at uncertainty as NMC stands firm on accreditation rules - Education Times",
+    "description": "Source: Education Times",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUW9fRUZZVTZDMDJPeU90Q1UxTm9xdk9uc29TOW9Yal9Nb0k3Rmk2MHpwdUFWNnhQMUQxNVBMMGE5SGtHWGVVelRJVnF5TGVBMGx3ZWJwU0NTRWpMWTJTMXdSU2w4am1vcVZIOGFFZlFLRTF1T1puMFBOYWtGYjBxZ0k3TTFkLVFQZEdKSHg5OGRXaGpfSFM0OVY1MFc2Y3BpeVF6ZWdNT2dmVWR6cjJfZWFkcUIxRXFXc3lOUTBaMDl4WC1FT0stSkFWRGdMTXFUWEY0eG5mY2RnajVrT2lsTF9uOXU4Zk1oWkYtbEVn?oc=5",
+    "source": "Education Times",
+    "date": "2026-12-11",
+    "category": "mci",
+    "tag": "mci",
+    "tag_label": "NMC",
+    "priority": "high"
+  },
+  {
     "id": "80689cc26c27",
     "title": "NMC moves to allow for-profit medical colleges; MCI had made similar proposal in 2017 - The Times of India",
     "description": "Source: The Times of India",
@@ -48,35 +48,23 @@
     "priority": "high"
   },
   {
+    "id": "15d3e62676c3",
+    "title": "NMC takes up issue of appeals against state medical council decisions - Medical Dialogues",
+    "description": "Source: Medical Dialogues",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNl9CWkl4Yjc2NVB1N3J5SXUzNjhwcmg4NVM5aFdkNEthakwwOHd5bHluUEtUQnlOaTNvcmNMNVAyU2RFYV9iTGxienllMUVrVGhGclF3eWVBcEEzdWpEaGVlYjFoU2R1Yk5BSk41X3FySGNkeGx3YXE5TWs1V1Bab0JETHhaS0dua1dHNkMwUXlibWpBbVNWaDZQVV9RUTc1TTF0bTZURElhbThnNzBaQ1Y5N1ZxeWVXTXJNTNIBwgFBVV95cUxOeS1tVGE1NzdXT0ZhcUNZQ18xMkItUFBoSzhVTXEyR1B2X0RzQzh6a2x3MzZBT2ZzMFBiUFZCd3kybm9ZSEVUQ1dLWGc0S0JyX0tSOVVaTmRjYm9ZQzRDVnhqbHc3RHZXT0FVVHRNdkszYklFcXN0UWxsNlJQTjc4Mlk4Q0Z0aTdtZ2VJcm9DZHRMNUVwYkVGbWgzalhmZTZVcTRta1pWem0yRF9FWXNVTFE0TjBIZVcxZldtYTE0cDRwQQ?oc=5",
+    "source": "Medical Dialogues",
+    "date": "2026-12-11",
+    "category": "mci",
+    "tag": "mci",
+    "tag_label": "NMC",
+    "priority": "high"
+  },
+  {
     "id": "5f2f2b14d8ae",
     "title": "NMC withdraws MBBS permission at Shri Mata Vaishno Devi Institute: What the rules say - The Indian Express",
     "description": "Source: The Indian Express",
     "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQUmNta3l0QWxYbVA1cEdETENiV05tT1BiU1dyNV8xZTM0VUpENDhIak1PWFFkd0F2WTZhTTA4SzhUVnNqeEpuSEctNU1OdGtsWDVjQ3FkSjk3SC0wemM1RTIyeUM3Y3lSa2NqWjVsTkkwRkpJenZ5b29OR01qSVAwTzI0dlJwRnVSUU1BOThzVnVFM21iQUJBOGV1TnE0NnVwWndMR3hXVVNNcFFYTmczZDUwSkc0S0VPN0c5UnVHc1ZfNWcza3FoZzVoYlNXcEZ5SzcwbkdNT2UyYjlmUTQtRno5Mi1BRWtrX0xTZVpkNWZNVzQxdnFpeVpkQlI0dXZDc1VBMWF0MUY1dk9iS2psT253TDZ0OGgyTUHSAaACQVVfeXFMT0J1bVNFdlZ1dkNtV2FFTXZ4blUtb1hoNG1ZcHJRbkFqV1FybVl1My1HR3JTZ3VLWkxrYWcxREg5MkRQUUlmRFBNQVNIQ0pkemdza053XzFKX1dLWkZvZlpMcTdjQVV5clpfNnpUVEFTcW1YVm1meldXRWpJY1ExdE5SNVBBa0h6aFUzd1BHYV9oTzBVXzdVNjltN3V1TUFNMWFEbVBYZ0VzeDBZY21pZjJVYjRpNnFsNDJHand1d2JJSnB2RldBbzJzUkdrbzhzdzJRd0JXNVpvZ05ZTkRvMjdZZzZLTmNaN0l1eEI1MEZldnRQMV9SaElYVWtSZ0NndGhQeWlQeThhMjg2RXYyUFRNbk9HUDBaS05ZTmFoNy05?oc=5",
     "source": "The Indian Express",
-    "date": "2026-12-11",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "high"
-  },
-  {
-    "id": "41a84f6ad6b2",
-    "title": "NMC Directs Allotment of Over 43,000 Internship Slots for FMGs; Check Seat Matrix Here - Telegraph India",
-    "description": "Source: Telegraph India",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNk4wc0NmMXRxUlhwMDZXZ0VYUGVzNFNUTks5ZllwNUlTX1VaVGoyTl9KNDh2Z1A4d2doU05vZi1QVTU4a255cVNieXV2NmhYam9zT2hUQ09LY25rYmlfTmxGNmJUb0VHTG42UWNpODZyZU51SEJXbG96emY1SElZSWNjUWJuMEpCRUhTREhxWVprNFhnZDlBQkNFWmdTNmFmUmp2SDBTZGNyY2h2bldBSks2U0xQaTdjTEdrNWtTVTQ5dW1xLUpJTk0wM1NOUU95NVVKV1hNZUXSAd4BQVVfeXFMUDlaTEEycUJRb19kNVdWbS1IN1VKeGlEWkJJa082alJPaEdRVlpFUFRZMkttNE9BNllWWk91bGN0LXk4SG50X2dCeElTNmVqWnlNbEI5dEN6NnJITGE3a2xTOFRJbWVBcEg1YTB4WDdPelMxUDk4el9sNFVjd0lGVkVXRk56TUF1ZXdZQUVneGxhMTY2ejFTaXJXaENJRVhCMnh0SFVoUjNsYmwtZWs2UW5LclhwVkg1WmFtY1Ruc0p6NjlLZXhpMVRERU8tZWh1QnpLOW5NUTlaTFJKUUVB?oc=5",
-    "source": "Telegraph India",
-    "date": "2026-12-11",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "high"
-  },
-  {
-    "id": "55be3e767056",
-    "title": "NMC Introduces New Ethical Rules for Healthcare Advertising: Compliance and Enforcement Challenges for... - Medical Dialogues",
-    "description": "Source: Medical Dialogues",
-    "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPWnRFRERfTmY4b1lDUXlma0I1RGRWbGZlekRYWnFQVXBJeUN2Mk1uSERXN3FDV25HNlpvRk9zdU5LTXVSQ2N6T0FvelFPOXV6SVo1UVJPT1BpYW80NV9tVkhzLVBkU0ZXdDdFc3dRY294eVRLdWdfemFHQWhCSklfbmhWZ2NDbDBIMVFUakVmdWFtd0lPbXdnWVh1SUo1dU84cUFhUGQtNW90akxkZjdMSk1yRV8xY0Y1ZTZ0bGotOWFMVWJkQUEydXVSU0dMMHAtVklrM3ZEMF9UR254dmxndHphVW5yS0hmaFhDS0hxSUVMUTdNWmZr0gH8AUFVX3lxTFBTRnl5ZzRsYTNUTnQ1cFYwNFU3dE9CVjRWbkk1OWEtTDEyci1TdGkzVXhxNUotdmhDZlotbk5Ha0p4ZkZkSWlnNUQzWjVVNnBzQ0F1b1g3bUYyaDBFenRudEZZZkFyT0pZY0UzUWMxZVNjRGpnNHpaTjJqZ2JsQ25pOVpaNTZQeVYwVG95VC01eDVKdVNkRTBzZUdIUmpsaThKb3JKTXVGT3BfQXViSmFZMUNYaGZSODBFZTl3T2RuTlZNTlR4Mkw0ZlNoNGFRb1JNU18tVHI3eHRFLUtoTUJWVk8zaUhrUWt4OFFhODVjRHZIcS14WnFvT2p0cQ?oc=5",
-    "source": "Medical Dialogues",
     "date": "2026-12-11",
     "category": "mci",
     "tag": "mci",
@@ -120,18 +108,6 @@
     "priority": "medium"
   },
   {
-    "id": "705d1134a3a0",
-    "title": "Nagaland Medical Council publishes list of registered allopa - Eastern Mirror",
-    "description": "Source: Eastern Mirror",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcWVwVVB1dFJJZXkwelhhcFZnM21mSmk4czFvRzAwSmt1Njllazk2Z2gxSF9MaHNucUJBSDk2OVpWN1JmT1JzSzJVWGRkY01QTVltcFNVelpTMmtockk3QlpQbkZQNUZpR29uNkVUdmFiSDJjbC1RZzBLcVZXajhmQm5HbVhNRy05akVMbThyLXFXelJvamhOZzF1aEhoNTllMUVzYTA4NWFGeF95eXI2czB0RDBPLTIzbmlxWEJNQnNxQQ?oc=5",
-    "source": "Eastern Mirror",
-    "date": "2026-12-11",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "medium"
-  },
-  {
     "id": "f1a86b071ace",
     "title": "Who is eligible to appear in NEET PG 2026? Check complete criteria - Medical Dialogues",
     "description": "Source: Medical Dialogues",
@@ -144,11 +120,11 @@
     "priority": "medium"
   },
   {
-    "id": "3ddeae6ca6ff",
-    "title": "National Medical Commission Tightens Advertising Rules, Bans Misleading Claims, AI-Manipulated Patient Promos - ETV Bharat",
-    "description": "Source: ETV Bharat",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNVB2Tm1FWXV0bjlVOXZNckxaYU50T0o2d1pfeld5b01oNTA4LUltakxuSXlvR1pDTVV6bDA4ZERhSnVqQjNmUldwTEdnZG5VRjBXXzJRQnZUZ1MtNk5zaFlFUzJQakxhc2lPdUJ6RTdaX0NHSGxmaUZFSWJqRU02NmtuaERKWWtaRkExNkJweEx4SEozckI3VTkzWExxT2VGZHRqMEVBMGpNa05FdGE1ak5IXzFvc3dRVEd4cGhEbFhHUS1zTndQcnFpTzh4ZVBqV2tyVlZNR0hTWDVmTnFtNU9qT3FTV18y0gHuAUFVX3lxTE53b01lUFVWQjJWaEZMMjBIeVNpMmZDUU5udFlCV1Y5RUEyVlM1eGIyU0E5MzZqY1JxTG1PYTN2cEgtVzRmVXJEZHlqdkRqNndxVEhpUnhPQjBlRHlMMzNDOFBETmRncWd0Y3BfM2FkQVhCa1ZYLXVudmV6M2tpc3JwUmxNTDF6aW5BVnRVTVJBRmtjSjdMQnVnaDF3OVVMVk53S3ZPVm1Ha09WUnJzeE51RXZtZHJOUGM3Mzl2S2EyeXFjcjdiUXdtbm9kYmRIQ1hvb1NHRDRXSlQzY0dCS2pvS0pUbzQ3dkxUbWR2SFE?oc=5",
-    "source": "ETV Bharat",
+    "id": "705d1134a3a0",
+    "title": "Nagaland Medical Council publishes list of registered allopa - Eastern Mirror",
+    "description": "Source: Eastern Mirror",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcWVwVVB1dFJJZXkwelhhcFZnM21mSmk4czFvRzAwSmt1Njllazk2Z2gxSF9MaHNucUJBSDk2OVpWN1JmT1JzSzJVWGRkY01QTVltcFNVelpTMmtockk3QlpQbkZQNUZpR29uNkVUdmFiSDJjbC1RZzBLcVZXajhmQm5HbVhNRy05akVMbThyLXFXelJvamhOZzF1aEhoNTllMUVzYTA4NWFGeF95eXI2czB0RDBPLTIzbmlxWEJNQnNxQQ?oc=5",
+    "source": "Eastern Mirror",
     "date": "2026-12-11",
     "category": "mci",
     "tag": "mci",
@@ -192,6 +168,18 @@
     "priority": "medium"
   },
   {
+    "id": "21b4f7caf529",
+    "title": "NEET UG Counselling 2026: MCC Second Stray Round Dates, Registration & Choice Filling, Seat Matrix - Shiksha.com",
+    "description": "Source: Shiksha.com",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YLUlscEdfa1VJMk43aU5vU0N1WW9IbnZZeWo2Y0tMTm9KSkNFejBQblREUXhMQzJPblQ4blBLU2N5cFJnSEdYRndCZWNWMWFTcVVFanBzYmJiX0ZCSEhiS2VlMGREbElzOTljQVpSUWxkczNkbk1UdTJn?oc=5",
+    "source": "Shiksha.com",
+    "date": "2026-12-11",
+    "category": "mci",
+    "tag": "mci",
+    "tag_label": "NMC",
+    "priority": "medium"
+  },
+  {
     "id": "b2f483376101",
     "title": "NEET PG counselling 2026 guidelines: MCC changes allotment, reporting, upgradation, resignation rules,... - Medical Dialogues",
     "description": "Source: Medical Dialogues",
@@ -209,18 +197,6 @@
     "description": "Source: Jagran Josh",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanJadFFZVWkzOGRoeS12V1Z6N3VldEdtWG1yeDJWSlY4ck80MDBvU3RGMkJZWHM2QXZ4ZllDbEJ0M0xVWEFtaWtWR1RwbmkyUnhva21sVUk2VnZ1aDdWWk5SVkdIR1FpRUg4eTRVd3Q5RnFtS1F4bUluTnNMbXNqaUVCYnR5VUtVOUhwWENyQlhJM3JmM3NNYk4td2ZIRnh4VzJIVFMzcDFBZ3BxMHY5ZHJTLTk0Y1NrMjk5NHdJU1N6RWc1UnpUd1ZuVUVjcjlqYlk2WThVWdIB3gFBVV95cUxQRmtaaU53U21Tb2QxcUROQ09xdXgzLXZSSWQtYjd6aUp2V3pwSlpRMTdyUWhTcEk4MElHMml2LUpfUkJjT3czQmxkUjc0N05xTGJicmRoS1F0WWMyOGo4NDhFU3hYamI4SlFyZXNCcWxnUWNmOTdzYnV4dlQxY3NfemhrbXNPV0V2Y3pBS2dQT0xMSEd2N1pOeVN2RXVkUHJ4ZlhWa3RlM2JqSEZ5MjAwZWJFdk5sWENFNlN1SlJyRlU1X1E3REZiejJjQlpURFFhbV80Q0x6Ty1rUEN0d3c?oc=5",
     "source": "Jagran Josh",
-    "date": "2026-12-11",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "medium"
-  },
-  {
-    "id": "2e987ffa836d",
-    "title": "Chandigarh NEET PG Counselling 2026: Dates, Round 2 Seat Allotment Result OUT, Reporting - Careers360",
-    "description": "Source: Careers360",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Rdnp2b2Y2bGx1b2lQUVBsZ2lOMFpDaENKWGN3VGFVeWtDMGRqcG9BcE43UjVhTVplcWlCSW1qODZYY1BNTTBWcndDWUI1NE12Ml9QRnMySWIzN29UeXRQN2tpbkZESEVtQmFyWGtmTXdFbkdXX3ZTeWtfMA?oc=5",
-    "source": "Careers360",
     "date": "2026-12-11",
     "category": "mci",
     "tag": "mci",
