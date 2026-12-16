@@ -1,18 +1,5 @@
 [
   {
-    "id": "2ae79e512158",
-    "title": "Telemedicine Practice Guidelines - Legal 500",
-    "description": "Source: Legal 500",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeUE4cEhfVHRiVVhiTVFBMUIwbmhkQ2ZfM2FtcXZaVlRnclFaWkhsV0pkQkNlbmZkeG5IemdCNlNqYWZQSUloNGNUUnRqVTR5YUhHcWV4RHg5Mkkzb0RNSmdNQlVIUFpLek14WDJaVVY2ekYwc3BIS0o3MzdnXzdjcS10UEpiRFk0T1pmdFp5dkFaWV9ENG1aNW9tQVRIeFBUenpuaFEwQ055bDJqQ0tfTHB3?oc=5",
-    "source": "Legal 500",
-    "date": "2026-12-16",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Telehealth",
-    "priority": "medium",
-    "subcategory": "telehealth"
-  },
-  {
     "id": "61387a3bbdb2",
     "title": "Ayushman Bharat Scheme Plans to Expand Government Hospital Packages from 23 to 112 - Digital Health News",
     "description": "Source: Digital Health News",
@@ -52,11 +39,11 @@
     "subcategory": "ai"
   },
   {
-    "id": "fe9ee7dd723c",
-    "title": "Mass Surveillance with Artificial Intelligence — A New Determinant of Health? - NEJM",
-    "description": "Source: NEJM",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xaF80MTZaMFBLdEJxMVUxNW9sMElNMHRiMzJPcjBQMDFyQmdfLUY3dVV1Z3RvZExRaWIzM3FZaElONUljSlZsazhaNWgwRmxFSmZBRzJvcmdXeVN4Mnc?oc=5",
-    "source": "NEJM",
+    "id": "734ff1483db7",
+    "title": "Artificial intelligence and liability in health systems across the WHO European region: policy brief - Frontiers",
+    "description": "Source: Frontiers",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanBUeTB1WEVSLTRVWDhfUUlFQTBZMGE1YVRxWXVSdjhuaWlyX1lQRE1MYWRfaUxIZjEzaWl1TFZJR2ctSDVlMW10dDZFMF84T1RZMHY3d3NJU2RER19MNGlNeFRMdE11LU12R2RVN3g3enBGbEI2SUtKcllCYnA0QTZCMlRpZW01V3FMLXlSN0pyaWVmcnc0?oc=5",
+    "source": "Frontiers",
     "date": "2026-12-16",
     "category": "tech",
     "tag": "tech",
@@ -65,11 +52,11 @@
     "subcategory": "ai"
   },
   {
-    "id": "734ff1483db7",
-    "title": "Artificial intelligence and liability in health systems across the WHO European region: policy brief - Frontiers",
-    "description": "Source: Frontiers",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanBUeTB1WEVSLTRVWDhfUUlFQTBZMGE1YVRxWXVSdjhuaWlyX1lQRE1MYWRfaUxIZjEzaWl1TFZJR2ctSDVlMW10dDZFMF84T1RZMHY3d3NJU2RER19MNGlNeFRMdE11LU12R2RVN3g3enBGbEI2SUtKcllCYnA0QTZCMlRpZW01V3FMLXlSN0pyaWVmcnc0?oc=5",
-    "source": "Frontiers",
+    "id": "fe9ee7dd723c",
+    "title": "Mass Surveillance with Artificial Intelligence — A New Determinant of Health? - NEJM",
+    "description": "Source: NEJM",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xaF80MTZaMFBLdEJxMVUxNW9sMElNMHRiMzJPcjBQMDFyQmdfLUY3dVV1Z3RvZExRaWIzM3FZaElONUljSlZsazhaNWgwRmxFSmZBRzJvcmdXeVN4Mnc?oc=5",
+    "source": "NEJM",
     "date": "2026-12-16",
     "category": "tech",
     "tag": "tech",
@@ -89,6 +76,45 @@
     "tag_label": "AI / ML",
     "priority": "medium",
     "subcategory": "ai"
+  },
+  {
+    "id": "74914e8a26f6",
+    "title": "Multimodal artificial intelligence agents in healthcare: a scoping review | npj Digital Medicine - Nature",
+    "description": "Source: Nature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hdUV4NkJ0aGxYWnBLS285TzBqTkJUcU5zTmdDTzVVOTZIODR2ak1FRTJEc1JCNW9DbF83bHpnZ0swLXAxc2l2a1VDSUk0dXBabm1xajA4SjV4TUpmX3lF?oc=5",
+    "source": "Nature",
+    "date": "2026-12-16",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "AI / ML",
+    "priority": "medium",
+    "subcategory": "ai"
+  },
+  {
+    "id": "2ba12445eb4b",
+    "title": "Americans Are Open to AI in Healthcare, but Want Humans Making Final Calls - Pew Research Center",
+    "description": "Source: Pew Research Center",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNkNia1hLMUlZLUZrTy1fNkwzMGRINUprOWlhM0hraWtXeW1seG1vWWlhX0gyREFCU0xHQVBacGM1RWh5ZHczTVVncUlaNEtjZU56d0VxNXBsR251LVNVT1BTcVRpYWl6dFBtZmttSlFweEtXVlNFUng5U0hOMmJJZDVyT0ZlZGFBd1FkdUx2a29sN2ZXZ200ZzlkemlQSEhudjZJQk5mSURVeG1nWUN0emsyajJMcktnS2tqXzF3?oc=5",
+    "source": "Pew Research Center",
+    "date": "2026-12-16",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "AI / ML",
+    "priority": "medium",
+    "subcategory": "ai"
+  },
+  {
+    "id": "df2be03bfcda",
+    "title": "SSMEDs Latest Invention OptiConto-Pro Honoured with Digital MedTech Solution Award at AMTZ Medical Technology Awards 2026 - TheWire.in",
+    "description": "Source: TheWire.in",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdDVDUlZieEpuOXpEWVpZcFBjaEZDc1hlS1VKSnZDNTlIc3JFSlZVWDMxSGVXbEI2ejRkXzdFWEdvalAyRmtGVGFpYVVjOW15YVpEUXZlUzNBdnQwT3dNNkE1WkNVcy1ScldzLTFFVFpDa0Q5Y0JxaUViZTNhbU9FV1kzOVQzcFA3WFNlbkduNWZHR2hyaTIwUXo3Uk4yME5MWk5iX1ZkaEE2bjJiRXpKTklvVDBIa2phUkZDdV9hc2ZUM0RuZ1pudjA5T0R6cV8wdy1hTmxVREtibGxmT1BKb2QtYkZFV256a3BiU3NQNzFCUdIB9wFBVV95cUxON1ZJUU1ZZDRLeG1qNV90LTJ4a2l0aEVGam44N0tuRXhIQ0dMaFNNQ1FMVjB2dkMwUmxZRHFuM3BYaXNIaUNXbmFiOWRKLVpnTXZuTVJRMmJWbGpfOXdYUzQ2Qm1wend6LUlyY1F5STJ3YnUyVGZsWHdCa3pyR1FmeXJRandSWVgzNTZWd2ZEby1rZUpwLXI5S1htVkJUa0ZFSXlvZFFXNm1hUWU2VlVuQTZpcVRtUkdiX0FIS2I1eXRrYzV2WEVnbG9hLTFvMnEzVVdNVWNJRXdHWlN0dlAzUU05RzN2ZFZYRWd3dzVkNnNHNUw5dy13?oc=5",
+    "source": "TheWire.in",
+    "date": "2026-12-16",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "MedTech",
+    "priority": "medium",
+    "subcategory": "medtech"
   },
   {
     "id": "eb18138202c0",
@@ -156,19 +182,6 @@
     "subcategory": "medtech"
   },
   {
-    "id": "b6382fcb9548",
-    "title": "India, France to deepen cooperation, investment in healthcare, MedTech - Medical Buyer",
-    "description": "Source: Medical Buyer",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTk9TX3llSktSLW9pNkZwYWFfUElacVYwa1I0eWlGME9Kb0hqLUVPVVBKdjg5ZWc1NERWRGtWZ1p0T0NsVWR6SG51Y2xQeF9xUWNLM0J6SHJlaDVUV1JQWW1kNV9lMzZGX1JLVGRNWVE1YXBrNjlFazhqallib0JUU0VvZ0NLSWdaMXVQY2dGdHJlX0FIZEdUZXptQQ?oc=5",
-    "source": "Medical Buyer",
-    "date": "2026-12-16",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
     "id": "580de742576f",
     "title": "India Medical Device 2026 to spotlight self-reliance, innovation and global partnerships in MedTech sector - DD News",
     "description": "Source: DD News",
@@ -195,19 +208,6 @@
     "subcategory": "medtech"
   },
   {
-    "id": "f8bf9ecdf6b0",
-    "title": "Rs 70,000 Cr MedTech ecosystem takes centre-stage at India Health 2026 - BioSpectrum India",
-    "description": "Source: BioSpectrum India",
-    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY2Q2RTVjcnVmVlRxc0FQZzJ5VFdlQVJUakxCXzRpenRYSTJFS1Z2cXg4WGI3MEg1alZTSGY5WTc4aTRwVGNyUFF1YWk2N2lNd3ROSWdkVVNlNzdOb3Bwcm9mN084aEVtWEVGTW4ySlNfdDBkRHFYNW11NGNNbWZPVHhCNVQwYVZ4dThJU3o4cVRVaDFTdko5R1dLOHl5ZWtBN0xjRGZXV0lxM3BzemxORGU1REdEaTh4Y1pxNF9B?oc=5",
-    "source": "BioSpectrum India",
-    "date": "2026-12-16",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
     "id": "e011bb70050a",
     "title": "DST and BIRAC Emphasise Innovation-Led Partnerships at IGSTC Strategic Conclave 2026 on Mobile Health & Telemedicine - www.pib.gov.in",
     "description": "Source: www.pib.gov.in",
@@ -226,6 +226,19 @@
     "description": "Source: PR Newswire",
     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRXlMRllFenQ4RzNXMXAyN0NtY05XMGVEcmdvV1ppUWRBVHRvTEFxd0J6ekU2NDBTZFBPeWwweDMyWFU5aERiRHR3TTBMWjRJOHBtSThFSlhPM2NCZUNfY295R09mLW56YURFOHpwSWtBNjNYMmRtYjNqNGxObG1EeXkyY0lTVlRRRXFZMXdmUFpQaUN2d19RNFMyVnJ3NHVCZHJWNHFBNFhReERNcFhWMGcxSm9kTGRPbi1qU3UyMG1vOGhsZHE5S2VIbUVjN25OMVB3eXhaSVlfRHlQcTBOOVliakY5VW1xS0prOGhWTDV6U2s?oc=5",
     "source": "PR Newswire",
+    "date": "2026-12-16",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
+  },
+  {
+    "id": "0c16bf0cb52f",
+    "title": "Evaluating health equity in Australian telehealth policies: a policy review - Nature",
+    "description": "Source: Nature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qZEtmU2RGTGhVVV9Bd3Vnb2p5a05QcGpHUnIzQTVfTy1LZXdFc3JvXzVpcldTZmk3UkoxNUpyZUtWOUNQNnRveUV6NWlSbkg2MFBVbFBySnMwVXVpeXFj?oc=5",
+    "source": "Nature",
     "date": "2026-12-16",
     "category": "tech",
     "tag": "tech",
@@ -273,19 +286,6 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "0c16bf0cb52f",
-    "title": "Evaluating health equity in Australian telehealth policies: a policy review - Nature",
-    "description": "Source: Nature",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qZEtmU2RGTGhVVV9Bd3Vnb2p5a05QcGpHUnIzQTVfTy1LZXdFc3JvXzVpcldTZmk3UkoxNUpyZUtWOUNQNnRveUV6NWlSbkg2MFBVbFBySnMwVXVpeXFj?oc=5",
-    "source": "Nature",
-    "date": "2026-12-16",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Telehealth",
-    "priority": "medium",
-    "subcategory": "telehealth"
-  },
-  {
     "id": "86187f98ec6d",
     "title": "National Telemedicine Day: Tracing India’s Journey of Bridging Distance through Technology - Digital Health News",
     "description": "Source: Digital Health News",
@@ -312,11 +312,11 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "1803d0286055",
-    "title": "India’s Healthcare Revolution Through Telemedicine - IBEF",
-    "description": "Source: IBEF",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWmM4Z0dETXg1WkhfSFhmTVNOMXA1Zk83U2pUaUZSdXNmZFViTm9wT2dZeVRNVW1FaFdYUDRsLXBQSnBBbUYyMndnY1dDZjRIOU45azBQdXB2bW9mUVRXUzh1WTdUbWZ6Z19zaEw4QkFaY1NGTzVvM19vNXo5SnRkeDZLb2ZvMG5tVmpxS1lFQld1SGhUMV95S253aWJhaHB0eUxSSkJVRFBHMnFhZ25RYzNTNm9yNGN4Skg4YkpfZE0?oc=5",
-    "source": "IBEF",
+    "id": "4c6467f20d23",
+    "title": "LegitScript Healthcare Merchant Certification Now Recognized by Google for Telemedicine Providers in Spain - Business Wire",
+    "description": "Source: Business Wire",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZll1QWUxeko3MVJHemctb3l3M0FfNDFMd2g4UzFvMXkwNlNsOWZWV0hyTXMxLVVxVmUyQ3IxRDlvNUFXU0J2VkxDWHVoTGhJajF6ckllelRWRzg5cVdsUmdVRXM3Z0hUeXNIbWVfSnQ2QnYxTy1MMzNkbmRlb2Q5QVRLMDlfWkVNeHI2TTJ6cWgtbUFVdmNzVDRSSE9sYlJncmpDT3MyaGtLUTRLSkRZWjE0eXVYSkFxb3ltMUY0TXRsUXpfRHVza0w1bU9vaEdxemlLZGl0WHc4ZW9wNHQ5RHJfWEJ2QkR0QmFZMWxkSk12T0lRaXc?oc=5",
+    "source": "Business Wire",
     "date": "2026-12-16",
     "category": "tech",
     "tag": "tech",
@@ -442,19 +442,6 @@
     "subcategory": "robotics"
   },
   {
-    "id": "16443929ee54",
-    "title": "Telerobotic surgery is advancing around the world. Will the US embrace it? - MedTech Dive",
-    "description": "Source: MedTech Dive",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObTJYWnZSdzUxM3pqMmh5Wk14ZFlWUmhiQWVfQzB3WVBxbjNJV3E0Qy1fM1FDaXZ5N1pBR0pwSGlOU2Zsdmk2WHFFVTJ4U0Z2YmV1SWM3U0U2aVl1cUxWRjRpbWlxaG9KQll2aHdQOXExbmxFLXRFWmpqWGoxVjJxaUo3UEJRODF2T042MFBJVDQyOE1XMll4YnlLaEhMVnRmZUthYjdoTTFmdTNkYkF6emt0WQ?oc=5",
-    "source": "MedTech Dive",
-    "date": "2026-12-16",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
     "id": "e0e664ed1bf1",
     "title": "Top 30 Healthtech Startups In India 2026 By Funding - Inc42",
     "description": "Source: Inc42",
@@ -481,24 +468,37 @@
     "subcategory": "startup"
   },
   {
-    "id": "448278e3cf17",
-    "title": "Hospital Groups as Investors and Acquirers: How Apollo, Fortis and Others are Shaping Healthtech Startups - Digital Health News",
-    "description": "Source: Digital Health News",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRkpGWXNCZWVBdFZhendiek9qS1RCMndlWm44azNFWkNZRi1PWnlBOUo3aWo5SW1mZjVBRWJnZGpaVkoxUjBRTUFqeENtbFdqWGFvUG93Zl9jVXdPTFgtbUVrUjVUUW85bHRaN1FBN2tYUU9PZV91TXZUVWNsdFpyb09GdGdaT1BEZkJJdjVWWFJGMGhnZU53NFYwYlJQeE9DUDZOSmNuVmw3d1VVS3ZCRVdKRHVOMi04X3VfdzN1VjJ4R1E5b0tlZUxnQVBRd1hNS1RB?oc=5",
-    "source": "Digital Health News",
-    "date": "2026-12-16",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Telehealth",
-    "priority": "medium",
-    "subcategory": "telehealth"
-  },
-  {
     "id": "09187759d863",
     "title": "How ISB DLabs’ I-HEAL is rewiring access for healthtech startups in India - YourStory.com",
     "description": "Source: YourStory.com",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNDhmZXY3NXlDSXpVNFZpaTJXWjEzY2NJNUFfQVh5cXpUdmlSMGVyeXRGYVRsOGVXR0xqUTRna2lFQjE4blNhMzhaWkJfbHZ4OEtfdXFrWjcyQ01GbjR6T3Z5SXpxa1NyMWRlSmo1M3lnNzlIazF3dGxmcnEwOWp4b0YwUGNWcDZTNHNSeUtSVDFRdw?oc=5",
     "source": "YourStory.com",
+    "date": "2026-12-16",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Startup",
+    "priority": "medium",
+    "subcategory": "startup"
+  },
+  {
+    "id": "52b5190ffc48",
+    "title": "Top 30 Funded Healthtech Startups In Bengaluru (2026) - Inc42",
+    "description": "Source: Inc42",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWNGcm00UnJDS2xqbktFWXg4YldUQVQzS0Zfc0RyTE1JYUQ2VGpYMHJObDRLNEljbks3aXpnb0cxYnM3Snh2NWVLOW9HbUljWFhFNG52RFJvZmNaSDFHeHBRUWQzZU05NEEwVUJvSm1CNFRPWXlGVzBRc3diTW1VeWhn?oc=5",
+    "source": "Inc42",
+    "date": "2026-12-16",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Startup",
+    "priority": "medium",
+    "subcategory": "startup"
+  },
+  {
+    "id": "68e56a21d0aa",
+    "title": "Between October 19 and October 24, 2026, as many as 19 Indian startups from diverse sectors raised over $211 million in funding from investors. These sectors include Logistics, AI, Defencetech, Jewellery, Healthtech, Fashion, Fintech, Spacetech, HRtech, D - Instagram",
+    "description": "Source: Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maERPWk56dWtnc2J1bzVUbzdlNWdDZFFFeXlRLVFnckVEcmNHN1VXaFAzTWdFN1hiLXVJck1BSDdPNl9GWmJRckRzNzl5am15U2c?oc=5",
+    "source": "Instagram",
     "date": "2026-12-16",
     "category": "tech",
     "tag": "tech",
@@ -520,30 +520,17 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "68e56a21d0aa",
-    "title": "Between October 19 and October 24, 2026, as many as 19 Indian startups from diverse sectors raised over $211 million in funding from investors. These sectors include Logistics, AI, Defencetech, Jewellery, Healthtech, Fashion, Fintech, Spacetech, HRtech, D - Instagram",
-    "description": "Source: Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maERPWk56dWtnc2J1bzVUbzdlNWdDZFFFeXlRLVFnckVEcmNHN1VXaFAzTWdFN1hiLXVJck1BSDdPNl9GWmJRckRzNzl5am15U2c?oc=5",
-    "source": "Instagram",
+    "id": "d6c8f808dff1",
+    "title": "India’s Healthtech Funding Shifts in August 2026: Diagnostics Move Toward IPOs as Paediatric Care & AI Healthtech Attract Fresh Capital - Digital Health News",
+    "description": "Source: Digital Health News",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOZG50eHF5M0pZZ3NLMnkwd2JKWXFpX0JUaVctenVjenlydXQ4akVlYXNSNzUzakFieTJ4d1g4YVZncXhHeklqR0Z3WUdaLWJ6REpvSWtoZHlRVmoyaExQc0RZU1oyZnp1QnpvQjBSX1ZBZHp4dmZCR1VXbUktM3RNclBnbC15VlN1TEt2V3VXTGZGMTZ4cklobnlfX3VNeTFIejFxMWNTekVxZ3VYeDMzRkJGVmZVZjBURmI0c0dDRENjLVdQRFdoeVMtR2U3UU5YWlhqYTdkRVZsUWgyZmc4ejVQVS14MDhrUEZtNUp3M0JhV1FFX0VIenJR?oc=5",
+    "source": "Digital Health News",
     "date": "2026-12-16",
     "category": "tech",
     "tag": "tech",
-    "tag_label": "Startup",
+    "tag_label": "MedTech",
     "priority": "medium",
-    "subcategory": "startup"
-  },
-  {
-    "id": "52b5190ffc48",
-    "title": "Top 30 Funded Healthtech Startups In Bengaluru (2026) - Inc42",
-    "description": "Source: Inc42",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWNGcm00UnJDS2xqbktFWXg4YldUQVQzS0Zfc0RyTE1JYUQ2VGpYMHJObDRLNEljbks3aXpnb0cxYnM3Snh2NWVLOW9HbUljWFhFNG52RFJvZmNaSDFHeHBRUWQzZU05NEEwVUJvSm1CNFRPWXlGVzBRc3diTW1VeWhn?oc=5",
-    "source": "Inc42",
-    "date": "2026-12-16",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Startup",
-    "priority": "medium",
-    "subcategory": "startup"
+    "subcategory": "medtech"
   },
   {
     "id": "f8661a7cb74b",
@@ -590,19 +577,6 @@
     "description": "Source: India Today",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSmRrc3VrekZBRkFzQ2s3N0MzT19iZFBPSzFfODQ5a1dCQmtFWml4SU8tcnRyZk1MQVQ0S0l2dnRVcHhXOExtbFNmNFhnRUdVeWVtTmRFdVdwaU1JMXlmbGVGc3ZFTGo4UTdqSHB4MThMWUVObjlFcjIwY0RYVGtVdGIxUEVvaHJjRmZzV0lfRTZXQ21FdGR5WHg4Z3NJVUxFbW91dm1vbm0zNDhDM1FpRlRQcFlsUmczWTJocV9mdkhDU0NMY3F0aVln0gHPAUFVX3lxTE85R2pJc25uZWhINTZ1dG1HRDFLVzlLbGxEVDFpSVVnTTMtMkVEd2kyMTRMQ052aFd0NU4yekJjdXBSR2hSX01ZQmIteVREX2VCMG80RkxfalFrZG04ODJTR1JGY2prR3A0WWxLc0xLMDhSX2xJV2RUdHEzM1UtaXZtQ1BNb3RzdS1wcVRMWVJGZWRxS3BMNWlQdHNMT1p0TXh6TVUtZ2pFWU5QakV5ZXhwOE1vSkhxT2MyaXhSU19xX05JdzhlN052T2JkaXRzSQ?oc=5",
     "source": "India Today",
-    "date": "2026-12-16",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
-    "id": "1ec29aa8e0d0",
-    "title": "What a Wearable ‘Wellness’ Device Tells Us About Regulatory Gaps in India and Abroad - TheWire.in",
-    "description": "Source: TheWire.in",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWx5LXZlTlZsb3dZWWlYX2w4emdiSFJxSnhqbXROSU5NQzZqM1duOEU0bjVxTmlfRXNWRXBzenFJNzYtWVJMWEoxNy1rUTRIRUZVTTV5djBBZnBQYUxkcWhLVzY5eEN4N0NORkFLMFB6VmhUSWRpRktIOERGU0JrMEN2ejFXQW00NDBVaU8td25QQjZNVEZQQUtB0gGfAUFVX3lxTE9QR0VpMm9BeHEtZGhHbU1GX1c3NVRTampuMWd1MTV2dG42Z05hM0MwTDEwa3pVVkNDQjNHQVNLWlFzUm9zZlRpSUhVU1Jrbk5TVkpKUHA2eGhmZVdBZGprN2s1OUVrMEpyNDIxUWdrSVJkTzA5M2RmbGFLSVM3VWNNVmNHcmItRFI1a3pjakVVYU5KdFk0aENvUVc1YjZiaw?oc=5",
-    "source": "TheWire.in",
     "date": "2026-12-16",
     "category": "tech",
     "tag": "tech",
