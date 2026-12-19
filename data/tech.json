@@ -156,19 +156,6 @@
     "subcategory": "medtech"
   },
   {
-    "id": "654d08a539f5",
-    "title": "Healthium Medtech Limited signs MoU with Manipal Group of Institutions to strengthen India's future medtech talent and innovation ecosystem - India Technology News",
-    "description": "Source: India Technology News",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMF9RajlfMWJNN2Y1QUt1enhNZjFKS1JfTlZzZktGakw0bS1EOWxkcmtYY0NlU3ZRTzFVOUJNNzZsZmI1RU1fTERwT2sxVFVqZ21WVmlYTmZnNXRnOUsxSmoyVU9Ec09BREZpY3RoQ1JwQXdxQk5XZ2tiRUhTRG5xNjZYRkVSdE9WM0t6VGl5UzhGVkJ3UTNQaHMtRXMwQk1KUHZFMGVud2d4UkN1ZDB5VkQ4NGotR0gxTUNyaS1CcGJGbDJ2Tlk4bGpUMEx3ZXgwZnhCQW9Cb0ZqeXRVaENjMkZxa2FGVlh1ajBDbk9nR3FvckRaRDhRZFRHeDhwZEE?oc=5",
-    "source": "India Technology News",
-    "date": "2026-12-19",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
     "id": "6e38f4a72c7f",
     "title": "India Health 2026: MedTech's Next Growth Test Is Real-World Impact - IQVIA",
     "description": "Source: IQVIA",
@@ -187,6 +174,19 @@
     "description": "Source: Pharmabiz.com",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IakhfQ01EdzB6X1UxV2ZwMUxzTzJUUjdhUzgwSUJIQUo4eE54bThvRVQyRjR1RTlvT3VuQ1NlNkFXdTZxZzVxODI0WkhxVmYzS2hZOW8yZlMyYlh6WlV1eDlSb1lRZ2hqQk5WUjJPaw?oc=5",
     "source": "Pharmabiz.com",
+    "date": "2026-12-19",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "MedTech",
+    "priority": "medium",
+    "subcategory": "medtech"
+  },
+  {
+    "id": "2bde1e5606ae",
+    "title": "Innovation Isn't Enough: Hospital Leaders on What It Takes to Scale MedTech Beyond the Pilot - ET HealthWorld",
+    "description": "Source: ET HealthWorld",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ2JUS21Rd3lhUkt2VFY3SjhQaWtCVDFPS3lLZnY2aTU1U3JUUDNHNm94RkwwUzNFcEpENlN0Rm9EOE9QRThwd28wM3FhY3o3azBmZmpHV3Z2bFBuci1XVFpvbUpORXdTLU05ZE1FUzlfTlJxLXRlaE02M1gxZ0RjREEzZWZJbEVTbElMUXFIZ2ZWN3Zzb2JrbGQ4MG85NFQ4cTg4RGJMR0tHWnY5QmIwbzBxbzJGSFE0c2ZxTGpmbWg0VnA4ZGNPSmJmeEtIY2tvOC1HczhnZWx5NTVBZFpwRS1mcWY5OXF2czl3aHFKONIB9AFBVV95cUxOaTh1UnN1bDdEVjFBaVQ1UEtpei1wTEwyMzB6RW5xMC1WY3c1elQ2OENtWWdBZV9sY3ZHTGNVSVRodEdnbzlOLXQ1SjRySE8yY21PQVJPczNfVElXelJUdWxvOGhYdl9JcDRyWmt3RW52M1FqcElBd3lIN3hIQmhJRVl5MEtrcjZhUnlDZWx5V3FaWUFvMnY4Ti1aeHJBdm93VUIxM2NuUlF1cWhzN0EzWWtNRVRXRzJVYVpxdklhXzFmdVR2QnpETjVCT0plUERyQW13eG9nMjQ4akhtdzI3eU1Wbm8tNzNVUnNldVU3T2FNYWct?oc=5",
+    "source": "ET HealthWorld",
     "date": "2026-12-19",
     "category": "tech",
     "tag": "tech",
@@ -494,6 +494,45 @@
     "subcategory": "telehealth"
   },
   {
+    "id": "09187759d863",
+    "title": "How ISB DLabs’ I-HEAL is rewiring access for healthtech startups in India - YourStory.com",
+    "description": "Source: YourStory.com",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNDhmZXY3NXlDSXpVNFZpaTJXWjEzY2NJNUFfQVh5cXpUdmlSMGVyeXRGYVRsOGVXR0xqUTRna2lFQjE4blNhMzhaWkJfbHZ4OEtfdXFrWjcyQ01GbjR6T3Z5SXpxa1NyMWRlSmo1M3lnNzlIazF3dGxmcnEwOWp4b0YwUGNWcDZTNHNSeUtSVDFRdw?oc=5",
+    "source": "YourStory.com",
+    "date": "2026-12-19",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Startup",
+    "priority": "medium",
+    "subcategory": "startup"
+  },
+  {
+    "id": "ac6f3b0ff0d3",
+    "title": "Healthtech in Asia 2026: The Digital Health Leap - Digital in Asia",
+    "description": "Source: Digital in Asia",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GOW5Ub2xtYkM2d1lITU1vWUJmSWpjR2EwS1F0ME1wandtNEh2OGRBZVpMc2VuVDUtam1obVhiUWJhYUtxck1kWDFtcGJxOG9MdzJ5WFl1bjJPNzg?oc=5",
+    "source": "Digital in Asia",
+    "date": "2026-12-19",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
+  },
+  {
+    "id": "68e56a21d0aa",
+    "title": "Between October 19 and October 24, 2026, as many as 19 Indian startups from diverse sectors raised over $211 million in funding from investors. These sectors include Logistics, AI, Defencetech, Jewellery, Healthtech, Fashion, Fintech, Spacetech, HRtech, D - Instagram",
+    "description": "Source: Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maERPWk56dWtnc2J1bzVUbzdlNWdDZFFFeXlRLVFnckVEcmNHN1VXaFAzTWdFN1hiLXVJck1BSDdPNl9GWmJRckRzNzl5am15U2c?oc=5",
+    "source": "Instagram",
+    "date": "2026-12-19",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Startup",
+    "priority": "medium",
+    "subcategory": "startup"
+  },
+  {
     "id": "17f0f9eb7c73",
     "title": "List of 2,410 HealthTech SaaS Startups in India & Market Trends (Nov 2026) - Tracxn",
     "description": "Source: Tracxn",
@@ -507,11 +546,11 @@
     "subcategory": "startup"
   },
   {
-    "id": "68e56a21d0aa",
-    "title": "Between October 19 and October 24, 2026, as many as 19 Indian startups from diverse sectors raised over $211 million in funding from investors. These sectors include Logistics, AI, Defencetech, Jewellery, Healthtech, Fashion, Fintech, Spacetech, HRtech, D - Instagram",
-    "description": "Source: Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maERPWk56dWtnc2J1bzVUbzdlNWdDZFFFeXlRLVFnckVEcmNHN1VXaFAzTWdFN1hiLXVJck1BSDdPNl9GWmJRckRzNzl5am15U2c?oc=5",
-    "source": "Instagram",
+    "id": "19e529f74804",
+    "title": "Top 30 Funded Healthtech Startups In Gurugram (2026) - Inc42",
+    "description": "Source: Inc42",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeHNieXdtd0JWVFN1bjNzZ09URWc5VFNidDBYdTJZNk52RTY4YUFHQTF3RXpLaVVjMjBRd0dRX3I3Q19sMFBmUFdWZjFzNlQ0M1BCR19hZXpNckJxQ1ZhRDhaTEFaaVJWaVNKU21ya1VtcTUyMS04VlpJVm9La1ZwVA?oc=5",
+    "source": "Inc42",
     "date": "2026-12-19",
     "category": "tech",
     "tag": "tech",
