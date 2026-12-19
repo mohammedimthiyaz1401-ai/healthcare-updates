@@ -48,18 +48,6 @@
     "priority": "high"
   },
   {
-    "id": "15d3e62676c3",
-    "title": "NMC takes up issue of appeals against state medical council decisions - Medical Dialogues",
-    "description": "Source: Medical Dialogues",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNl9CWkl4Yjc2NVB1N3J5SXUzNjhwcmg4NVM5aFdkNEthakwwOHd5bHluUEtUQnlOaTNvcmNMNVAyU2RFYV9iTGxienllMUVrVGhGclF3eWVBcEEzdWpEaGVlYjFoU2R1Yk5BSk41X3FySGNkeGx3YXE5TWs1V1Bab0JETHhaS0dua1dHNkMwUXlibWpBbVNWaDZQVV9RUTc1TTF0bTZURElhbThnNzBaQ1Y5N1ZxeWVXTXJNTNIBwgFBVV95cUxOeS1tVGE1NzdXT0ZhcUNZQ18xMkItUFBoSzhVTXEyR1B2X0RzQzh6a2x3MzZBT2ZzMFBiUFZCd3kybm9ZSEVUQ1dLWGc0S0JyX0tSOVVaTmRjYm9ZQzRDVnhqbHc3RHZXT0FVVHRNdkszYklFcXN0UWxsNlJQTjc4Mlk4Q0Z0aTdtZ2VJcm9DZHRMNUVwYkVGbWgzalhmZTZVcTRta1pWem0yRF9FWXNVTFE0TjBIZVcxZldtYTE0cDRwQQ?oc=5",
-    "source": "Medical Dialogues",
-    "date": "2026-12-19",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "high"
-  },
-  {
     "id": "55be3e767056",
     "title": "NMC Introduces New Ethical Rules for Healthcare Advertising: Compliance and Enforcement Challenges for... - Medical Dialogues",
     "description": "Source: Medical Dialogues",
@@ -144,6 +132,18 @@
     "priority": "medium"
   },
   {
+    "id": "a5be1a603d04",
+    "title": "Protests Over National Medical Commission Logo - Drishti IAS",
+    "description": "Source: Drishti IAS",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVS1OR0laU29FQ2NDYkxEUHN1ZVVFMUxMLWJJZ1dWS0hTbEYxd0J5QUs2NXYzbVVRRlVUbGFKcEJaQzJTUGZDanlYcV9vY0xyYm1KQ0VSa1JucmQ2LUt3TDQxSUFORzU5LVJDRXlPaTUxLXp6eldpVlNrVUlTTmFqQXJPWk90T3duaVh4QS1GUlRpQkRINmRkeFFLNGtLcV9MeU85VkptLVhpMVE?oc=5",
+    "source": "Drishti IAS",
+    "date": "2026-12-19",
+    "category": "mci",
+    "tag": "mci",
+    "tag_label": "NMC",
+    "priority": "medium"
+  },
+  {
     "id": "3ddeae6ca6ff",
     "title": "National Medical Commission Tightens Advertising Rules, Bans Misleading Claims, AI-Manipulated Patient Promos - ETV Bharat",
     "description": "Source: ETV Bharat",
@@ -168,6 +168,30 @@
     "priority": "medium"
   },
   {
+    "id": "cca2a1044121",
+    "title": "NEET Counselling 2026: Second Stray Round Seat Allotment Result OUT, Reporting - Careers360",
+    "description": "Source: Careers360",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zWm9rUWJmUXhzclUtWkJpX3VURUZ6NFJkUXpCWEd4T0FQM1JEUk1mRXp0dllLLW5fLWFIUE1McWJQQ0xmTlluQ1lzN0t2WndQWHhSSnJoVGlBRkJUTUdxaXpTckhpMER1?oc=5",
+    "source": "Careers360",
+    "date": "2026-12-19",
+    "category": "mci",
+    "tag": "mci",
+    "tag_label": "NMC",
+    "priority": "medium"
+  },
+  {
+    "id": "217b696d44f8",
+    "title": "NEO MBBS Students Clinical Boot Camp at GSL Medical Hospital By NEO | RTV - Facebook",
+    "description": "Source: Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVDZxRlRlNzZkdlBlcVR3R3R2RFhZNXZwR0phMllna3lGcmZqVVctLTdWUkVFUHcwalV1OC1sOXpXQ0dzczJZVXZ4aUxpZXdyRFJwSzVaclI1MXhoRFE5elV3dV8xM0loMzItRzJRaElsTDlOLUxRdTVKNHpUSm9uNDlYTDRkMmxTYlVjU3ZPN1B6NUpBbFJadGR1VXcyeDJ3WFhSX2gxZG5xdmtDQmZVUHdQd2FBZmhBRjJISXpaMF9KbDVmdXcxaGJ0ZzNOeS0yWC1RMQ?oc=5",
+    "source": "Facebook",
+    "date": "2026-12-19",
+    "category": "mci",
+    "tag": "mci",
+    "tag_label": "NMC",
+    "priority": "medium"
+  },
+  {
     "id": "edb932246514",
     "title": "NEET PG Counselling 2026: NTRUHS invites applications for management quota seats, Rs 3 lakh security... - Medical Dialogues",
     "description": "Source: Medical Dialogues",
@@ -180,11 +204,11 @@
     "priority": "medium"
   },
   {
-    "id": "217b696d44f8",
-    "title": "NEO MBBS Students Clinical Boot Camp at GSL Medical Hospital By NEO | RTV - Facebook",
-    "description": "Source: Facebook",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeWh1RzdXU3pyR2g3OXJ5MkprRHNSaHhJb2oteXlIUUVKQ0FFbW9CaThRSXd1ZzFDMnhFWnZCMmttc010dUUwZFZIc2ZzanA5dzMxVlZPMGpiYWFrZXAxUlpuZ1FkaDNTb0hVNXUza3BhdmVyQ2d3X3NBR2N2ODBRZzRXRlZXRzYyRWx3NzRpbTlBcXV0YmRUblRTa3lPNWVCRl9SN29Jblh4SHZfTmNRTFFTRG5KZXVEaFBYeFAyek5iVkJkTjBHQ2NFQzBvWllsUGkyag?oc=5",
-    "source": "Facebook",
+    "id": "32377b0f42b5",
+    "title": "Over 1,000 MBBS seats in govt colleges open up too late for higher scorers - The Times of India",
+    "description": "Source: The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMDRrTTgzOGpZeFoyTzJhVkRPT1hYNzRiQUI0NWJnOEpvUE1jUFFFX1hNQmNpQ3kyUjI4d0tfcjZxU2toZ1ZDU1Z5NHdOcFBfMkRreUpBcVJaNFg3WG96MW9kVE5vZC1GRUZjeUQyX1lVNEFuYmk0ZDV6d1VzQjJOSXRJZ19ORDBmaWFUOFRGaG82dm1vT0lRZ3B3WmxNTVM2QVducWR1WW5FUVdDREM1eXU5dWJIMzhrZGFUVXpGSWRTaDd3SEtoZENTVjd4Y21VYnRzRWtzZHczaURuMElRZ2530gHnAUFVX3lxTE5JUDBMV3V5aUtVdk1qMjNGZVVmOGxGcXNsOXQ5Sy1VbV82VGh0OVR1bEtnMVYxZ1JFRHZRQnNzR2czbEJPY1hmS2wtZHh3MFlSRVdIRjFxZnJZWDFZa21JTVN0RnpvMnVOMTlTdWx0QmluMThZYlNwWGc2TFFTU0RKdlVBcU5BUUQtQ000dVJxVFo5UUl1TzYzT3VOQ3N5RFZmaERCUGFLdFc0LS1ZZkNpOUxBck5EM19EejhYTDBjQkJydHFsdjY2QTVsSk9uNkQ2al9ST05YSzBNSUNBX2NmZ1dqVW5Xdw?oc=5",
+    "source": "The Times of India",
     "date": "2026-12-19",
     "category": "mci",
     "tag": "mci",
@@ -192,11 +216,11 @@
     "priority": "medium"
   },
   {
-    "id": "9c959a133c64",
-    "title": "Government Medical College, Kota Cutoff 2026: Check Rajasthan NEET UG Round-Wise Rank Analysis - Jagran Josh",
-    "description": "Source: Jagran Josh",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanJadFFZVWkzOGRoeS12V1Z6N3VldEdtWG1yeDJWSlY4ck80MDBvU3RGMkJZWHM2QXZ4ZllDbEJ0M0xVWEFtaWtWR1RwbmkyUnhva21sVUk2VnZ1aDdWWk5SVkdIR1FpRUg4eTRVd3Q5RnFtS1F4bUluTnNMbXNqaUVCYnR5VUtVOUhwWENyQlhJM3JmM3NNYk4td2ZIRnh4VzJIVFMzcDFBZ3BxMHY5ZHJTLTk0Y1NrMjk5NHdJU1N6RWc1UnpUd1ZuVUVjcjlqYlk2WThVWdIB3gFBVV95cUxQRmtaaU53U21Tb2QxcUROQ09xdXgzLXZSSWQtYjd6aUp2V3pwSlpRMTdyUWhTcEk4MElHMml2LUpfUkJjT3czQmxkUjc0N05xTGJicmRoS1F0WWMyOGo4NDhFU3hYamI4SlFyZXNCcWxnUWNmOTdzYnV4dlQxY3NfemhrbXNPV0V2Y3pBS2dQT0xMSEd2N1pOeVN2RXVkUHJ4ZlhWa3RlM2JqSEZ5MjAwZWJFdk5sWENFNlN1SlJyRlU1X1E3REZiejJjQlpURFFhbV80Q0x6Ty1rUEN0d3c?oc=5",
-    "source": "Jagran Josh",
+    "id": "90311b86a911",
+    "title": "Maharashtra NEET PG 2026: New Admission Rules for Medical, Dental Courses Announced - Telegraph India",
+    "description": "Source: Telegraph India",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTVplMzl1SlFIdUdKYmRZNFZRSWZHYkpaVTlFOFdpc1RGMXphTWFCYXBNOFVpQmF4X2wwV0xZTmtXckt6NDZSd3lWM3NXZWl0QVRoZTBKZDdHSy00ZnRVV1ZxM2MwNnlGSUIzNFF4T3JJVnZLYWNFZlFDODAwam1VNl8yZC1IS1c2WDdJdW1ZNk1EVHFpU09sc3pxUzJtSTdPQ3djTHZLRF9uRjVmS2psVDJ4ZVJXN29Ua0RfLU1Ja0ZjWmYtYS1ycE82b1k2bHF00gHWAUFVX3lxTE9QWVMtYkQxeU50UzZmWjR1YWc3ZGVYREFIbWU2UkxXU21oSzVJVE5iSllWNVpySHVMSHlBd2pLZkRvYnhmZ29OS1ItcmxyU1BucmVmZUNvdjByTTg4ZVRfV01ZMGs4c0llZmxEWUE5WXJ2X0Y4Ynp4T09xbmZlT3I5dm5IbVY1U24zMkFoVkJGcm9sLVFpZ0xpQ0dhX1pPNDh2YW9LaTFWcUxoUjRmR1gwei13aFRXR3NhQ3FSeW1MYUR3UmtVbV83ZUJTR0hBUjAwdUd5cFE?oc=5",
+    "source": "Telegraph India",
     "date": "2026-12-19",
     "category": "mci",
     "tag": "mci",
@@ -204,11 +228,11 @@
     "priority": "medium"
   },
   {
-    "id": "6ec5b56907e6",
-    "title": "NEET PG Seat Allotment 2026 LIVE: Round 2 seat allotment results out at mcc.nic.in; reporting documents - Careers360",
-    "description": "Source: Careers360",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSUIydE1WX18xMkNHbFEtWGE0Vy04R0dUMTRGTjJrVDltQ1BDWU56cGZNRFM3Z3VjN3NDaVhMN1EtYldfZDA5NmNtT1NtbVZ0YVg4ZUlMMTdvdzRYcmQ4RXpsVWlhQnMzX0EtazI5Z1ZxSllLVVVlcExnZzczS3R0MlRPTWVObTdMU19mcFh4Rzd0NlZMQ2ctek9SWTVQa2RpcmlTeFhIQ29fWGh1Y25zLVNOc2lJRkpRQWE3MXByNjdZRUQ4UE5kUUhqWmcxRVJ0U2FIOHVTRHZlSF8zLURkMjdOZTZROUHSAewBQVVfeXFMT2JPQ2ZFOEFhbHU0ZENINFAyYzNoTnl6UkVxTFFhazR2T0Vya3VaenRDQmkxbVEyZWE2cGI5cFpFU2l0TTBTR2xyNUFSMWlQN0g5Y2dQQ3puOHlfUmxmSDdmdUsxVGg4d1hmakxJQUpHTlRLXzZRM1VpeTI3UFdKU3dpb1Z6QVhULVZQU3RjMk5sa3hPTFhhekc1dU1LVHlnd0hHNWxqUnBUdXVac0hXcHEtNW10RnY0dUpmenNDVW9yTTBpN0pqRmo2RUp6cURselJ4LVBVUlFZWFBVdXhYVWRPT3I1T1NSZ2VoT2Y?oc=5",
-    "source": "Careers360",
+    "id": "021265d5fde4",
+    "title": "NEET PG Seat Matrix 2026: 68,305 Broad-Speciality Seats Approved Across India - medadmit.in",
+    "description": "Source: medadmit.in",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0hFOXUzNlRoeElzcEJkMC01MHNkOW84UlYxSnktWEdwbnJreTBXN1BpbzU1WnZyd3VYRU1ramdRQ0hXZTBXYlhVVEx5djgtYjhTSUVvWEY3WVNPaEFkTWlYbVJ6SFRVWC1QLThmUW1PVUI3WmhSTXRkQmZ2dEdYX210QQ?oc=5",
+    "source": "medadmit.in",
     "date": "2026-12-19",
     "category": "mci",
     "tag": "mci",
