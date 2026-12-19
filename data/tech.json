@@ -1,29 +1,16 @@
 [
   {
-    "id": "e1ee1897c569",
-    "title": "Union Minister J P Nadda releases Knowledge Paper on ‘AI in MedTech: Revolutionizing Healthcare Through Artificial Intelligence’ - Press Information Bureau",
-    "description": "Source: Press Information Bureau",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5nQnh2SkVNSjNkeHVCTHNwRDNWRW5qU0JhTmwyb0tROHdwWG1SVkhtaVFjV3BnUFRMNHEyOHVkRXZxbjNjTFM1a0ExRDRvbl9WRXVEUWVZT05hRnJwLTIzQVhSVkY5bVZuNG92dlJwckJhMUlOR0ZJNXJRUQ?oc=5",
-    "source": "Press Information Bureau",
+    "id": "c2754010dc9e",
+    "title": "Digital Health Records in India Cross 131 Crore Under Ayushman Bharat Mission - Bold News",
+    "description": "Source: Bold News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlBMdWtXQ3hfZXM0NjQ5VjQwSFR2LWQxVEhjRDJNZzA3RWNlZ0t1dzdheUNJc2hYSFFLZEJPd0RhakVnYVJMV0pnTU94Vmdqb3prRHd0ckZ3WHNCQldwa1F3NFhjSXRaYUFXU2VyUVVsZFlxTUlzVS01T3ZidXk2ckZsMWVQYlZ6WmExdkZVTTZyVVB1NVNMR1E0OEJWbWowQXJMdmNtbVY?oc=5",
+    "source": "Bold News",
     "date": "2026-12-19",
     "category": "tech",
     "tag": "tech",
-    "tag_label": "MedTech",
+    "tag_label": "Telehealth",
     "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
-    "id": "be00d44f2f76",
-    "title": "Governments across Europe and Central Asia unanimously adopt new vision for AI in health care - World Health Organization (WHO)",
-    "description": "Source: World Health Organization (WHO)",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWVhFNGpJT200ZUhIWFllNDI2WXp6dnZYMWxBSzdhUU54T2ZXeENLa1RLOWtGTjBUNlZoWS1fWER5S3M2NC1YVlAwczYwLVNnSGNWdC1MVGFDYTVZYnNqSElqN0Z5aU94R3BYSS05eVJZV1NWcmhvVG5KVmcwN2JiWklZV1BORnNjN3UtbE5MYWFlRHNRMVhMN1BCUUY5SWlrWUdVczFSMmp1Q29BRHA3MVhQdGJVcXhIX3Q1ODFWWDl5c1lMclFIeU4tVHFreWFsZ1JtV0Jjdkk?oc=5",
-    "source": "World Health Organization (WHO)",
-    "date": "2026-12-19",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "AI / ML",
-    "priority": "medium",
-    "subcategory": "ai"
+    "subcategory": "telehealth"
   },
   {
     "id": "f5023654ae07",
@@ -395,19 +382,6 @@
     "description": "Source: DD News",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3FYWUVhM0ZuRlRrZFhlTlBWZEdrNnYtV3dSQ3VrRWZGMWlldHoxTjhyRWF0VVFCbjIyUVkxQ1V0djlZUmpGRC0xOGlpenpfMkZNLXNKUHJPZHdtSmVld29kWjFxaFJ5WmtsS085MlRRemNrNS1JMnA0YkNHVXFWRENDSUpJQk1PZFZpeXlMNU5fN1hyaERaUlgxeTNtYXp4MnBGYk53VmRwT2JOYmdmWFN5dWlNM0RhM3Z6cHp3NllHQQ?oc=5",
     "source": "DD News",
-    "date": "2026-12-19",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Genomics",
-    "priority": "medium",
-    "subcategory": "genomics"
-  },
-  {
-    "id": "7483f4bae31a",
-    "title": "India’s Healthcare Research Focus Shifting to Prevention Through Futuristic Strategies at molecular and genetic levels: Dr Jitendra Singh - Press Information Bureau",
-    "description": "Source: Press Information Bureau",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeENjUlJhS0pMQ1Y4czBnOTlRNk4wMHRjcmUycmFEZGZsNmY3SC1KMld0UUE4SS01TkNHVUlYREJrQkhIamFndGk3M3k1bkoyUVlZeVVvbHBvVjcta0dCWDJSSGsySEx1?oc=5",
-    "source": "Press Information Bureau",
     "date": "2026-12-19",
     "category": "tech",
     "tag": "tech",
