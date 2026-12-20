@@ -13,6 +13,19 @@
     "subcategory": "telehealth"
   },
   {
+    "id": "f5023654ae07",
+    "title": "Adaptive AI in healthcare: Improving low-resource systems - World Economic Forum",
+    "description": "Source: World Economic Forum",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSi1ZMmdiUzJzNlNBRHFaQjRFUlZuejgtMUhCeVJZU1Vack9sM0MwYmUxWGdXVjZJdjRIdnZkallNSGdSLTQ3YlcxMmloN2kzZFU2d0hiMTRzQzVDRXl6eVhyZTZHLTFpOVZDNVNMRlROLXA0VDRRMkdIcVdyU1lLUHZaSndSbXkxSVhtZnZtQkhTSVJ5c251TFpYemwxQTBGcWFHaHgxRi1TWnc5T0xpSA?oc=5",
+    "source": "World Economic Forum",
+    "date": "2026-12-20",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "AI / ML",
+    "priority": "medium",
+    "subcategory": "ai"
+  },
+  {
     "id": "bd25afd65534",
     "title": "Union Minister J P Nadda releases Knowledge Paper on ‘AI in MedTech: Revolutionizing Healthcare Through Artificial Intelligence’ - Press Information Bureau",
     "description": "Source: Press Information Bureau",
@@ -24,19 +37,6 @@
     "tag_label": "MedTech",
     "priority": "medium",
     "subcategory": "medtech"
-  },
-  {
-    "id": "be00d44f2f76",
-    "title": "Governments across Europe and Central Asia unanimously adopt new vision for AI in health care - World Health Organization (WHO)",
-    "description": "Source: World Health Organization (WHO)",
-    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWVhFNGpJT200ZUhIWFllNDI2WXp6dnZYMWxBSzdhUU54T2ZXeENLa1RLOWtGTjBUNlZoWS1fWER5S3M2NC1YVlAwczYwLVNnSGNWdC1MVGFDYTVZYnNqSElqN0Z5aU94R3BYSS05eVJZV1NWcmhvVG5KVmcwN2JiWklZV1BORnNjN3UtbE5MYWFlRHNRMVhMN1BCUUY5SWlrWUdVczFSMmp1Q29BRHA3MVhQdGJVcXhIX3Q1ODFWWDl5c1lMclFIeU4tVHFreWFsZ1JtV0Jjdkk?oc=5",
-    "source": "World Health Organization (WHO)",
-    "date": "2026-12-20",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "AI / ML",
-    "priority": "medium",
-    "subcategory": "ai"
   },
   {
     "id": "734ff1483db7",
@@ -52,49 +52,10 @@
     "subcategory": "ai"
   },
   {
-    "id": "74914e8a26f6",
-    "title": "Multimodal artificial intelligence agents in healthcare: a scoping review | npj Digital Medicine - Nature",
-    "description": "Source: Nature",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hdUV4NkJ0aGxYWnBLS285TzBqTkJUcU5zTmdDTzVVOTZIODR2ak1FRTJEc1JCNW9DbF83bHpnZ0swLXAxc2l2a1VDSUk0dXBabm1xajA4SjV4TUpmX3lF?oc=5",
-    "source": "Nature",
-    "date": "2026-12-20",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "AI / ML",
-    "priority": "medium",
-    "subcategory": "ai"
-  },
-  {
-    "id": "f5023654ae07",
-    "title": "Adaptive AI in healthcare: Improving low-resource systems - World Economic Forum",
-    "description": "Source: World Economic Forum",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSi1ZMmdiUzJzNlNBRHFaQjRFUlZuejgtMUhCeVJZU1Vack9sM0MwYmUxWGdXVjZJdjRIdnZkallNSGdSLTQ3YlcxMmloN2kzZFU2d0hiMTRzQzVDRXl6eVhyZTZHLTFpOVZDNVNMRlROLXA0VDRRMkdIcVdyU1lLUHZaSndSbXkxSVhtZnZtQkhTSVJ5c251TFpYemwxQTBGcWFHaHgxRi1TWnc5T0xpSA?oc=5",
-    "source": "World Economic Forum",
-    "date": "2026-12-20",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "AI / ML",
-    "priority": "medium",
-    "subcategory": "ai"
-  },
-  {
-    "id": "fb28ee143867",
-    "title": "Considerations for the Regulation of Generative AI-Medical Devices - U.S. Food and Drug Administration (.gov)",
-    "description": "Source: U.S. Food and Drug Administration (.gov)",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZGxUUnlzZWs4LWRVUDg4dlNPeGoxdkRqZkZQMVpnV05ZZ1RCWUJtZ0dZTnR6RWdFTlF2SEF4YTAyRVJHeVhkZ01WOElGWExOWUc3akMzTHZBaGhCN013VlpCYURsU0pENE5rUTNyX0dJRFpza0lKUkpseGRobXZ0Q251RWZhRFI5bW1ZTnJNWEVmbmdaNTh5cW9Ec0VDUjYySEFqUVJwNWtuQ3RhRWMyQk90aWlnUFllam9wMmxXMFVpVEVkSk11RHZjZEdxV2JBV2cyLUZIcG1UVms1OTIzbER5TFp3dURvY2NiWTZ3eDYzbHM?oc=5",
-    "source": "U.S. Food and Drug Administration (.gov)",
-    "date": "2026-12-20",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
-    "id": "1aeddcaf106d",
-    "title": "Autonomous agentic artificial intelligence systems in health care: friend or foe? - The Lancet",
+    "id": "46f20df6b4fa",
+    "title": "The clinician–artificial intelligence scientist: a proposed career pathway in medicine - The Lancet",
     "description": "Source: The Lancet",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2txY0xhTHRRMnNDTFBTRm5XNkliRXZ1a29sZ3N0U04zUEFGQXNMajAxcFQ4NGJCU2lEdE0zZXAwVUlpeDUzS3dFMVQxUVBGMjdHcFRrV2J2TmVkdDNxLXVyRm9vYUNpalJ4c0VUVU15TFgzRE1Dd1UzZjZpS2ZUMFBvcUZSVTM3Y1hTY3RfRTE5MVpGaFE?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFhhTUhPeU5iSFlPS1otQlhjRFhpNE5vUlZVcnF2eHRoOGRzeGhiRU40d3g3Z00wVVpTTTlURlVhNHFfS2c5UllRSXRBYnlBZUZ4anlIX2dhZklFWDJ6T21BNTU5UEJ1R3VXR3VOWWlNWjU4emdWYmdHWkY4Z2xnV2NkeDI1bVZMQ1E0?oc=5",
     "source": "The Lancet",
     "date": "2026-12-20",
     "category": "tech",
@@ -156,6 +117,19 @@
     "subcategory": "medtech"
   },
   {
+    "id": "654d08a539f5",
+    "title": "Healthium Medtech Limited signs MoU with Manipal Group of Institutions to strengthen India's future medtech talent and innovation ecosystem - India Technology News",
+    "description": "Source: India Technology News",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMF9RajlfMWJNN2Y1QUt1enhNZjFKS1JfTlZzZktGakw0bS1EOWxkcmtYY0NlU3ZRTzFVOUJNNzZsZmI1RU1fTERwT2sxVFVqZ21WVmlYTmZnNXRnOUsxSmoyVU9Ec09BREZpY3RoQ1JwQXdxQk5XZ2tiRUhTRG5xNjZYRkVSdE9WM0t6VGl5UzhGVkJ3UTNQaHMtRXMwQk1KUHZFMGVud2d4UkN1ZDB5VkQ4NGotR0gxTUNyaS1CcGJGbDJ2Tlk4bGpUMEx3ZXgwZnhCQW9Cb0ZqeXRVaENjMkZxa2FGVlh1ajBDbk9nR3FvckRaRDhRZFRHeDhwZEE?oc=5",
+    "source": "India Technology News",
+    "date": "2026-12-20",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "MedTech",
+    "priority": "medium",
+    "subcategory": "medtech"
+  },
+  {
     "id": "6e38f4a72c7f",
     "title": "India Health 2026: MedTech's Next Growth Test Is Real-World Impact - IQVIA",
     "description": "Source: IQVIA",
@@ -174,19 +148,6 @@
     "description": "Source: Pharmabiz.com",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IakhfQ01EdzB6X1UxV2ZwMUxzTzJUUjdhUzgwSUJIQUo4eE54bThvRVQyRjR1RTlvT3VuQ1NlNkFXdTZxZzVxODI0WkhxVmYzS2hZOW8yZlMyYlh6WlV1eDlSb1lRZ2hqQk5WUjJPaw?oc=5",
     "source": "Pharmabiz.com",
-    "date": "2026-12-20",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
-    "id": "2bde1e5606ae",
-    "title": "Innovation Isn't Enough: Hospital Leaders on What It Takes to Scale MedTech Beyond the Pilot - ET HealthWorld",
-    "description": "Source: ET HealthWorld",
-    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQ2JUS21Rd3lhUkt2VFY3SjhQaWtCVDFPS3lLZnY2aTU1U3JUUDNHNm94RkwwUzNFcEpENlN0Rm9EOE9QRThwd28wM3FhY3o3azBmZmpHV3Z2bFBuci1XVFpvbUpORXdTLU05ZE1FUzlfTlJxLXRlaE02M1gxZ0RjREEzZWZJbEVTbElMUXFIZ2ZWN3Zzb2JrbGQ4MG85NFQ4cTg4RGJMR0tHWnY5QmIwbzBxbzJGSFE0c2ZxTGpmbWg0VnA4ZGNPSmJmeEtIY2tvOC1HczhnZWx5NTVBZFpwRS1mcWY5OXF2czl3aHFKONIB9AFBVV95cUxOaTh1UnN1bDdEVjFBaVQ1UEtpei1wTEwyMzB6RW5xMC1WY3c1elQ2OENtWWdBZV9sY3ZHTGNVSVRodEdnbzlOLXQ1SjRySE8yY21PQVJPczNfVElXelJUdWxvOGhYdl9JcDRyWmt3RW52M1FqcElBd3lIN3hIQmhJRVl5MEtrcjZhUnlDZWx5V3FaWUFvMnY4Ti1aeHJBdm93VUIxM2NuUlF1cWhzN0EzWWtNRVRXRzJVYVpxdklhXzFmdVR2QnpETjVCT0plUERyQW13eG9nMjQ4akhtdzI3eU1Wbm8tNzNVUnNldVU3T2FNYWct?oc=5",
-    "source": "ET HealthWorld",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
@@ -369,19 +330,6 @@
     "description": "Source: IBG News",
     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQM05Pb3lwbGdqWUJ5Z2lOU2N0YlZGOEJ1SGFJX0tFb19FcjFsbU5hMmJaUVhkLUMzdnljS2NhV1dWcmZMbnhVMmduYnJBdlhnOVllb21vTXE4YzdGTXhfZGtlUzBwLWl3S0ZIQ1NQMjRHWml0Q0xDeDVFdmNNNlJxMHJVSFpSV3p3S2czOGdROFk5X2Z3aDlIY0g1YURQR0ZhdFowT3d5S2ctUjc2QllWbHNyZFJXcUxPd1hGQ01mUmgyZUx0ai1STmJIOVpoTXdpN2twNTg5TDNscE1XXzJCYVlLcndqQndWa0JtVndDVC1SdzR3aUJLY093?oc=5",
     "source": "IBG News",
-    "date": "2026-12-20",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Genomics",
-    "priority": "medium",
-    "subcategory": "genomics"
-  },
-  {
-    "id": "3bf260e915e0",
-    "title": "Precision Medicine Will Shape Future of Healthcare, Says Dr. Jitendra Singh - DD India",
-    "description": "Source: DD India",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObVV2Zks4MnIyUGdLUkhRbzVQNGVFQjFKeER6VWJZTXdEWC1XMnRCcEpwSlhpQUYwZVRtZjRRMDVPVm5sODNfLVFtbGpZYi00R3RmZlFzaE5Wd2xaVzVBbXNYTUVzYVdBYWhHenp6V2dhZWEyLWxtMm5HXzFCUjRqV3NyZEZ1T184WW1iMjd4STJoOW9fQWhpVnJ1MWY0SUtEMm13RENSaw?oc=5",
-    "source": "DD India",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
