@@ -117,6 +117,19 @@
     "subcategory": "medtech"
   },
   {
+    "id": "4fdf6d2dbee8",
+    "title": "WHIF 2026 Opens at AMTZ with Global MedTech Expo - Machine Maker",
+    "description": "Source: Machine Maker",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWpKUDZCZFlTTmdmUjZMLXc2RllIQkpjT01Wb0tUQzhFQmI3LUpfZmUxLXFBeDk1QS1aN2MzdnJyRy1iRjdmcnBPdV9QbUZ1cFlyTW9VZ0xYd185MFNjbkNmNmJ6RENQbkVLZDd3YTVYVk9qWnluSmVoYnZycXJGUmVrbzZiZXZzMXc?oc=5",
+    "source": "Machine Maker",
+    "date": "2026-12-20",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "MedTech",
+    "priority": "medium",
+    "subcategory": "medtech"
+  },
+  {
     "id": "eb18138202c0",
     "title": "Special Session on PLI 2.0 highlights opportunities to strengthen India's Medical devices manufacturing ecosystem - ANI News",
     "description": "Source: ANI News",
@@ -143,19 +156,6 @@
     "subcategory": "medtech"
   },
   {
-    "id": "654d08a539f5",
-    "title": "Healthium Medtech Limited signs MoU with Manipal Group of Institutions to strengthen India's future medtech talent and innovation ecosystem - India Technology News",
-    "description": "Source: India Technology News",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMF9RajlfMWJNN2Y1QUt1enhNZjFKS1JfTlZzZktGakw0bS1EOWxkcmtYY0NlU3ZRTzFVOUJNNzZsZmI1RU1fTERwT2sxVFVqZ21WVmlYTmZnNXRnOUsxSmoyVU9Ec09BREZpY3RoQ1JwQXdxQk5XZ2tiRUhTRG5xNjZYRkVSdE9WM0t6VGl5UzhGVkJ3UTNQaHMtRXMwQk1KUHZFMGVud2d4UkN1ZDB5VkQ4NGotR0gxTUNyaS1CcGJGbDJ2Tlk4bGpUMEx3ZXgwZnhCQW9Cb0ZqeXRVaENjMkZxa2FGVlh1ajBDbk9nR3FvckRaRDhRZFRHeDhwZEE?oc=5",
-    "source": "India Technology News",
-    "date": "2026-12-20",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
     "id": "cb0084409522",
     "title": "Union Minister J. P. Nadda to address India Medical Device 2026 - Press Information Bureau",
     "description": "Source: Press Information Bureau",
@@ -169,11 +169,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "1876e04c92f2",
-    "title": "₹70,000 crore MedTech ecosystem takes centre stage at India Health 2026 - Medical Buyer",
-    "description": "Source: Medical Buyer",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRFhhN2FIenFTMzNSTlI2SWZSWVViQi00SlE3RUdrTFhCMDhKejFhcGRyQTBneXhPblhTa25SSUdXQ3JlQTBtWlQ3Y3pDMzZfcGJWcm9jSWpabnNNeFJ0Z3dpdm5xQWxKazM0SHAxZmJOVlZpTVZkVW96ZUFzMVJQUTRyaEhwYUJlWVJPYkd2NEFiWmlEMW9mTnB6LV80UkNmcV9BN25UVWE5QQ?oc=5",
-    "source": "Medical Buyer",
+    "id": "bfadcae96fdb",
+    "title": "9th India Medical Device 2026 Kicks Off in New Delhi; Focus on Building India as a Global MedTech Hub - Press Information Bureau",
+    "description": "Source: Press Information Bureau",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xQ2xEbEI4OHRlMHhDUE1HT2xsNmxLWTNGWnVORzBpWEdfbVFZN3lxWVBUVndmdmJRd1B1Z05TRFQ0UjFDRGNDN0RUSDhzX1JGWm5RTE5mcUlZOVRZQXB6cEp4S1Q3YWRmTGQ4bGtNQUh2clJKOUd4NlVqTQ?oc=5",
+    "source": "Press Information Bureau",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
@@ -187,6 +187,19 @@
     "description": "Source: Press Information Bureau",
     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2TzY1WENSTnJxcWpHRDcyNGRKaVVidkhlR3MxSjF3TmFya0lsNUNuMHVSZHVDX3Q2bnhqUU42T191SE92Q0xsN0FEeTluZlJLTEQ3UjBDa0s2MnVJRXFJOF9xcnlhOVFHNjJ1bnItNVlDbTRZQnBNZFJR?oc=5",
     "source": "Press Information Bureau",
+    "date": "2026-12-20",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
+  },
+  {
+    "id": "4bdd38c6a0a4",
+    "title": "A consensus-based evaluation framework for telehealth in resource-constrained settings: evidence from a community Delphi study in Colombia - Frontiers",
+    "description": "Source: Frontiers",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUzNPQ2ZPNmt6VktUbzdLRmVKM0tqRFA0VlIzbWx6NTVwTVAwVjVzOFFGbldRWEk0ZlU5TE1IdmE5T1MxMG0tdDZmYjNObGYzUDBUSUJvQkRqZUctdFZBclZYM2Q5VVBNR0EyTEFWMDVJcFpqZG1BUkF5OVp1cHJiOC1LMHdwLVlfaVRLcS1mZVVQR1VINGtz?oc=5",
+    "source": "Frontiers",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
@@ -265,19 +278,6 @@
     "description": "Source: Business Wire",
     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZll1QWUxeko3MVJHemctb3l3M0FfNDFMd2g4UzFvMXkwNlNsOWZWV0hyTXMxLVVxVmUyQ3IxRDlvNUFXU0J2VkxDWHVoTGhJajF6ckllelRWRzg5cVdsUmdVRXM3Z0hUeXNIbWVfSnQ2QnYxTy1MMzNkbmRlb2Q5QVRLMDlfWkVNeHI2TTJ6cWgtbUFVdmNzVDRSSE9sYlJncmpDT3MyaGtLUTRLSkRZWjE0eXVYSkFxb3ltMUY0TXRsUXpfRHVza0w1bU9vaEdxemlLZGl0WHc4ZW9wNHQ5RHJfWEJ2QkR0QmFZMWxkSk12T0lRaXc?oc=5",
     "source": "Business Wire",
-    "date": "2026-12-20",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Telehealth",
-    "priority": "medium",
-    "subcategory": "telehealth"
-  },
-  {
-    "id": "1803d0286055",
-    "title": "India’s Healthcare Revolution Through Telemedicine - IBEF",
-    "description": "Source: IBEF",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWmM4Z0dETXg1WkhfSFhmTVNOMXA1Zk83U2pUaUZSdXNmZFViTm9wT2dZeVRNVW1FaFdYUDRsLXBQSnBBbUYyMndnY1dDZjRIOU45azBQdXB2bW9mUVRXUzh1WTdUbWZ6Z19zaEw4QkFaY1NGTzVvM19vNXo5SnRkeDZLb2ZvMG5tVmpxS1lFQld1SGhUMV95S253aWJhaHB0eUxSSkJVRFBHMnFhZ25RYzNTNm9yNGN4Skg4YkpfZE0?oc=5",
-    "source": "IBEF",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
@@ -390,6 +390,19 @@
     "subcategory": "robotics"
   },
   {
+    "id": "12e384e01aff",
+    "title": "Meril Unveils Mizzo Orion Robotic-Assisted Surgery System in India - Digital Health News",
+    "description": "Source: Digital Health News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVJiNWZNM3NJZDZfQmJzdldTTm1HbzNrSXBKaHVLY0NuTEhxZ1RlM2I4Q0JjS2xFekxjdnNfRHFPSVZqM0xIaWJoVmNkMm9tbF9sMWFid08tU2ozcWxteERsQVQ5b2NqeDZDVWQ0VlRLYU5qYm1ZT1hOb0tFSVAtZnMtT09VMWphYnd4UUM2YXM5ZHBvVlJZUXZqT29WcmxXN1E?oc=5",
+    "source": "Digital Health News",
+    "date": "2026-12-20",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
+  },
+  {
     "id": "6bc6a8dabc7a",
     "title": "India's HealthTech Year in Review 2026: Startup Launches, Funding, Partnerships & Innovation Bets - Digital Health News",
     "description": "Source: Digital Health News",
@@ -494,11 +507,11 @@
     "subcategory": "startup"
   },
   {
-    "id": "d38d0e24f973",
-    "title": "India’s Wearable Medical Device Market: Growth Potential Across Hospitals and Homes - IBEF",
-    "description": "Source: IBEF",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTNadjJhbnJKZS1oVVJkOXRVQnlGazVCay0wZzRYa0ZDUTVnZUZ0V2ZvdEZVQk9PY2RTSmJlZXNiWWJtZlF2OWdsbnA5NjFXM21mTEQ1N1R1TmpPYXdrdGNPWUVOWGZZbkcxQnJXQXJDQmp0VEhmd0ZZUlNMWkRrX1h6QjkxbExKWGhDSlZSM1BYZ0s3RlB3bkwxSXROOHN2Sk1OU2xCenVFNEI3Qmc?oc=5",
-    "source": "IBEF",
+    "id": "f8661a7cb74b",
+    "title": "From fitness trackers to medical devices: Where India draws the regulatory line - Express Healthcare",
+    "description": "Source: Express Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON2d2RnY2aG5FbDBid241eV9HUW16ZElVRkQtc3N6S21qOW1kTGFyZGxnVC03czc1OG02bFNpalVXV3dYemNKSUYySjhRel9LSk5TWkJpazVDeXdGTVpXY0lrTWR3YlFKbC1INDV5aFFaRU1idVhrMnNlRUdkcnY4S3FnTl96eFFmSWgxUzdZVGpTdExHSzlMUngxYXFUcm1aZU80Nkl1Tm1tckR5Qm9qMWpnZ2VKSDZjNkhyc0d3MERPdw?oc=5",
+    "source": "Express Healthcare",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
@@ -507,11 +520,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "f8661a7cb74b",
-    "title": "From fitness trackers to medical devices: Where India draws the regulatory line - Express Healthcare",
-    "description": "Source: Express Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON2d2RnY2aG5FbDBid241eV9HUW16ZElVRkQtc3N6S21qOW1kTGFyZGxnVC03czc1OG02bFNpalVXV3dYemNKSUYySjhRel9LSk5TWkJpazVDeXdGTVpXY0lrTWR3YlFKbC1INDV5aFFaRU1idVhrMnNlRUdkcnY4S3FnTl96eFFmSWgxUzdZVGpTdExHSzlMUngxYXFUcm1aZU80Nkl1Tm1tckR5Qm9qMWpnZ2VKSDZjNkhyc0d3MERPdw?oc=5",
-    "source": "Express Healthcare",
+    "id": "d38d0e24f973",
+    "title": "India’s Wearable Medical Device Market: Growth Potential Across Hospitals and Homes - IBEF",
+    "description": "Source: IBEF",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZTNadjJhbnJKZS1oVVJkOXRVQnlGazVCay0wZzRYa0ZDUTVnZUZ0V2ZvdEZVQk9PY2RTSmJlZXNiWWJtZlF2OWdsbnA5NjFXM21mTEQ1N1R1TmpPYXdrdGNPWUVOWGZZbkcxQnJXQXJDQmp0VEhmd0ZZUlNMWkRrX1h6QjkxbExKWGhDSlZSM1BYZ0s3RlB3bkwxSXROOHN2Sk1OU2xCenVFNEI3Qmc?oc=5",
+    "source": "IBEF",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
