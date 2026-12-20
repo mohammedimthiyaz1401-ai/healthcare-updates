@@ -1,5 +1,18 @@
 [
   {
+    "id": "39bed632e4ae",
+    "title": "ESIC Sanath Nagar Emerges as a Centre of Excellence in Public Healthcare, Medical Education and Digital Health - Press Information Bureau",
+    "description": "Source: Press Information Bureau",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5OT2xidEs0WnlTTzJyS3NjZHhrTXU4TjZmblc0Sm9sTm9lS3RxN29jVjQ4TlAwV080UjFUVkVYQURsRkFyNTgySkZxdndhd3RkNUVGTWE1UzNIUWRmS3h6QTByUnZLZDQ0?oc=5",
+    "source": "Press Information Bureau",
+    "date": "2026-12-20",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
+  },
+  {
     "id": "af6f450c4bb6",
     "title": "Digital Health Records in India Cross 131 Crore Under Ayushman Bharat Mission - boldnewsonline.com",
     "description": "Source: boldnewsonline.com",
@@ -78,19 +91,6 @@
     "subcategory": "medtech"
   },
   {
-    "id": "f80ec79ebe5e",
-    "title": "AI, preventive care and indigenous medtech top healthcare agenda for 2027 - ET HealthWorld",
-    "description": "Source: ET HealthWorld",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYWdkNXMzbmNtT295cWc1RnVGQmpMMFNzcG54WTV3NklkaXBCR3RSTklYT3NEdG1lZlZTR1JyM3RRRDBac1plWUNaRGd1dTg2WGRxSDVfZjdTV0ctYjB2TjVucjhHdVQyZGNNVXYybWtPb2JaU0xURGpGU0JEOS15ZEotLVg3WURmZ0N1SnF3eVl1U056Z0RLSUt6VGl4dXFnZG10RFFIeDQxUUFwOUpjTlJScVI1Y2hjVVk2bjhCMF9ZMTA2RnlNNDBDN3JpT0VPUUg2eUpYVdIB3AFBVV95cUxOeC1KVDhhSWp5ZmFGWUhzS21NM1VKUXNGNm9pWVd1ejRBVmFoaXZLSE9UWnVsZ1lqS1U4OU91UEk2SHlWa1dPcWhSQ2czU1V5bTJLb2w0WW9CU2hNRnVpMmN1bEdRdjdEMUxNS0tSMkJBekpjaWdDNVFrUFVMaWg2Y3JURVM1TkNZMjdzdFZuMFdMLXBGd1lGUWNkYmZtVGJBeFMzUVBSNk9EZmFvWlZ2T2pHcFZIc2MxU1IyaXBZaWFXM0xTdk1Ldlk1Y3J2b1lWSE5UakY4ejBTQzBX?oc=5",
-    "source": "ET HealthWorld",
-    "date": "2026-12-20",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
     "id": "a7b1f7bdb4f2",
     "title": "Department of Pharmaceuticals Showcases Indian Pharma and MedTech Innovations at IITF 2026 - Press Information Bureau",
     "description": "Source: Press Information Bureau",
@@ -104,11 +104,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "eb18138202c0",
-    "title": "Special Session on PLI 2.0 highlights opportunities to strengthen India's Medical devices manufacturing ecosystem - ANI News",
-    "description": "Source: ANI News",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMlI2TFhmVW5teG05T0ZXb2NVX09mWERIdVN2N1dzcjJBaGJKR2J5ZC1FMmgyU21MTnRFZVNNNHRoQUtYUHFWdGpXX3BoMEVNTHA4Q1hHY3J5Zk82ZW4zNUpGd2xCR1h0NC1SOVJ0YUJ2b2dsbXRaUUpFelpTS0RUcVU4SzRncUl5YlYwQlRRYlh5QWFoVnJkU0tSRjEwVWs0Q09WVWtZUUhUWllCNExTRFlaRzgyOXNZU0JyVzMtMmppNE9lcThYZGVDSHlvMi0wd1Q1cl9sVi1ueGVFYkhNRUZ6dUh4clliQ1g0SWxFWm82Ni1RaTN2YmM1OTA1TmRUNXBkQ281WQ?oc=5",
-    "source": "ANI News",
+    "id": "f80ec79ebe5e",
+    "title": "AI, preventive care and indigenous medtech top healthcare agenda for 2027 - ET HealthWorld",
+    "description": "Source: ET HealthWorld",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYWdkNXMzbmNtT295cWc1RnVGQmpMMFNzcG54WTV3NklkaXBCR3RSTklYT3NEdG1lZlZTR1JyM3RRRDBac1plWUNaRGd1dTg2WGRxSDVfZjdTV0ctYjB2TjVucjhHdVQyZGNNVXYybWtPb2JaU0xURGpGU0JEOS15ZEotLVg3WURmZ0N1SnF3eVl1U056Z0RLSUt6VGl4dXFnZG10RFFIeDQxUUFwOUpjTlJScVI1Y2hjVVk2bjhCMF9ZMTA2RnlNNDBDN3JpT0VPUUg2eUpYVdIB3AFBVV95cUxOeC1KVDhhSWp5ZmFGWUhzS21NM1VKUXNGNm9pWVd1ejRBVmFoaXZLSE9UWnVsZ1lqS1U4OU91UEk2SHlWa1dPcWhSQ2czU1V5bTJLb2w0WW9CU2hNRnVpMmN1bEdRdjdEMUxNS0tSMkJBekpjaWdDNVFrUFVMaWg2Y3JURVM1TkNZMjdzdFZuMFdMLXBGd1lGUWNkYmZtVGJBeFMzUVBSNk9EZmFvWlZ2T2pHcFZIc2MxU1IyaXBZaWFXM0xTdk1Ldlk1Y3J2b1lWSE5UakY4ejBTQzBX?oc=5",
+    "source": "ET HealthWorld",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
@@ -117,11 +117,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "654d08a539f5",
-    "title": "Healthium Medtech Limited signs MoU with Manipal Group of Institutions to strengthen India's future medtech talent and innovation ecosystem - India Technology News",
-    "description": "Source: India Technology News",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMF9RajlfMWJNN2Y1QUt1enhNZjFKS1JfTlZzZktGakw0bS1EOWxkcmtYY0NlU3ZRTzFVOUJNNzZsZmI1RU1fTERwT2sxVFVqZ21WVmlYTmZnNXRnOUsxSmoyVU9Ec09BREZpY3RoQ1JwQXdxQk5XZ2tiRUhTRG5xNjZYRkVSdE9WM0t6VGl5UzhGVkJ3UTNQaHMtRXMwQk1KUHZFMGVud2d4UkN1ZDB5VkQ4NGotR0gxTUNyaS1CcGJGbDJ2Tlk4bGpUMEx3ZXgwZnhCQW9Cb0ZqeXRVaENjMkZxa2FGVlh1ajBDbk9nR3FvckRaRDhRZFRHeDhwZEE?oc=5",
-    "source": "India Technology News",
+    "id": "4fdf6d2dbee8",
+    "title": "WHIF 2026 Opens at AMTZ with Global MedTech Expo - Machine Maker",
+    "description": "Source: Machine Maker",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWpKUDZCZFlTTmdmUjZMLXc2RllIQkpjT01Wb0tUQzhFQmI3LUpfZmUxLXFBeDk1QS1aN2MzdnJyRy1iRjdmcnBPdV9QbUZ1cFlyTW9VZ0xYd185MFNjbkNmNmJ6RENQbkVLZDd3YTVYVk9qWnluSmVoYnZycXJGUmVrbzZiZXZzMXc?oc=5",
+    "source": "Machine Maker",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
@@ -143,11 +143,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "4280f2e443b6",
-    "title": "MedTech Zone founder Dr Jitendra Sharma receives Qimpro Gold Standard Award 2026 - Pharmabiz.com",
-    "description": "Source: Pharmabiz.com",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IakhfQ01EdzB6X1UxV2ZwMUxzTzJUUjdhUzgwSUJIQUo4eE54bThvRVQyRjR1RTlvT3VuQ1NlNkFXdTZxZzVxODI0WkhxVmYzS2hZOW8yZlMyYlh6WlV1eDlSb1lRZ2hqQk5WUjJPaw?oc=5",
-    "source": "Pharmabiz.com",
+    "id": "eb18138202c0",
+    "title": "Special Session on PLI 2.0 highlights opportunities to strengthen India's Medical devices manufacturing ecosystem - ANI News",
+    "description": "Source: ANI News",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQMlI2TFhmVW5teG05T0ZXb2NVX09mWERIdVN2N1dzcjJBaGJKR2J5ZC1FMmgyU21MTnRFZVNNNHRoQUtYUHFWdGpXX3BoMEVNTHA4Q1hHY3J5Zk82ZW4zNUpGd2xCR1h0NC1SOVJ0YUJ2b2dsbXRaUUpFelpTS0RUcVU4SzRncUl5YlYwQlRRYlh5QWFoVnJkU0tSRjEwVWs0Q09WVWtZUUhUWllCNExTRFlaRzgyOXNZU0JyVzMtMmppNE9lcThYZGVDSHlvMi0wd1Q1cl9sVi1ueGVFYkhNRUZ6dUh4clliQ1g0SWxFWm82Ni1RaTN2YmM1OTA1TmRUNXBkQ281WQ?oc=5",
+    "source": "ANI News",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
@@ -156,11 +156,24 @@
     "subcategory": "medtech"
   },
   {
-    "id": "bfadcae96fdb",
-    "title": "9th India Medical Device 2026 Kicks Off in New Delhi; Focus on Building India as a Global MedTech Hub - Press Information Bureau",
-    "description": "Source: Press Information Bureau",
-    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xQ2xEbEI4OHRlMHhDUE1HT2xsNmxLWTNGWnVORzBpWEdfbVFZN3lxWVBUVndmdmJRd1B1Z05TRFQ0UjFDRGNDN0RUSDhzX1JGWm5RTE5mcUlZOVRZQXB6cEp4S1Q3YWRmTGQ4bGtNQUh2clJKOUd4NlVqTQ?oc=5",
-    "source": "Press Information Bureau",
+    "id": "580de742576f",
+    "title": "India Medical Device 2026 to spotlight self-reliance, innovation and global partnerships in MedTech sector - DD News",
+    "description": "Source: DD News",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLV9xZ0JfLU13YXBzTTVqX2l6TlBQbklsdjhpY3VFMXYyTjRYLXBwSkFEYUZVdHdtVWxlcFFpRWVIc1l0aVZlY2swNUJqX183Z2RHMkg3T3lsQXZKYlVESHR1M1pqQWJXT2tYV1B3UEJXWjdhUzAwSHNXOUFia3NsUjNWQmJxTWRKeVVNTVRPNG5rOFl3UVNwWE0xcEtfZ2FES2VUUlBCdDRnVlBJZi1NbHBZc2hFR0tQYm9GVllDTjBoeEwteXh4Z2FoVQ?oc=5",
+    "source": "DD News",
+    "date": "2026-12-20",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "MedTech",
+    "priority": "medium",
+    "subcategory": "medtech"
+  },
+  {
+    "id": "654d08a539f5",
+    "title": "Healthium Medtech Limited signs MoU with Manipal Group of Institutions to strengthen India's future medtech talent and innovation ecosystem - India Technology News",
+    "description": "Source: India Technology News",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMF9RajlfMWJNN2Y1QUt1enhNZjFKS1JfTlZzZktGakw0bS1EOWxkcmtYY0NlU3ZRTzFVOUJNNzZsZmI1RU1fTERwT2sxVFVqZ21WVmlYTmZnNXRnOUsxSmoyVU9Ec09BREZpY3RoQ1JwQXdxQk5XZ2tiRUhTRG5xNjZYRkVSdE9WM0t6VGl5UzhGVkJ3UTNQaHMtRXMwQk1KUHZFMGVud2d4UkN1ZDB5VkQ4NGotR0gxTUNyaS1CcGJGbDJ2Tlk4bGpUMEx3ZXgwZnhCQW9Cb0ZqeXRVaENjMkZxa2FGVlh1ajBDbk9nR3FvckRaRDhRZFRHeDhwZEE?oc=5",
+    "source": "India Technology News",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
@@ -338,19 +351,6 @@
     "subcategory": "genomics"
   },
   {
-    "id": "911a14371074",
-    "title": "Precision medicine | The cure is in your genes - India Today",
-    "description": "Source: India Today",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSk45aHJ1dDhld2lFZTdTU2EzWVdUM1RfTVBSS2xPTlk1cUlPMXlQOENXVnJ0Y2hrZW1ERGRHNnBxOEw2Y0dmaDNTV01oVTlRQm51SXR2Z3Z1WEU4RlNGcVFHejU5SFI5LVpkYWVkclpJUDFsWEVlTDNUUGZjZ1dxN2N1aVE2S0Q4RG9IbkJXRUZxN0dVTS0wRVdBMXE3S0JQcXVlUFB1QWdZYWJYQnNkU0FrQnE4Qk1Lb2owUk1TTnZJR3pwRHhQRkpfRFMtZ29sbGfSAdcBQVVfeXFMT2t2a3M3YzJXV0xrNTNwck91MjhzWDBoQVBuUGlvNHhURzRab3hTd05zVk9RaEgxaFJSakZJZjN0Wk5OaXZBak41Q3ZKSWtKOFZLNFJIbGo1QzhHdTFwVHZfeXZuNUw4NHQ4NTNHTjN3VzlWRGZuX2FjN1hubVJkVXZfNW1YT1o4QnR6bnBRMi1PVFRUWHRpWE5rMjlFLVo3TEdEZFRNMGhxSkJqbWdqWkhiS2tjTi04SVdwV3d3eG9oZElLT3RBeWV3ZVNnYWdaUUpMRkRXRUE?oc=5",
-    "source": "India Today",
-    "date": "2026-12-20",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Genomics",
-    "priority": "medium",
-    "subcategory": "genomics"
-  },
-  {
     "id": "29180101239d",
     "title": "India entering era of personalised and precision medicine driven by genomics and AI: Jitendra Singh - DD News",
     "description": "Source: DD News",
@@ -364,11 +364,11 @@
     "subcategory": "genomics"
   },
   {
-    "id": "7483f4bae31a",
-    "title": "India’s Healthcare Research Focus Shifting to Prevention Through Futuristic Strategies at molecular and genetic levels: Dr Jitendra Singh - Press Information Bureau",
-    "description": "Source: Press Information Bureau",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeENjUlJhS0pMQ1Y4czBnOTlRNk4wMHRjcmUycmFEZGZsNmY3SC1KMld0UUE4SS01TkNHVUlYREJrQkhIamFndGk3M3k1bkoyUVlZeVVvbHBvVjcta0dCWDJSSGsySEx1?oc=5",
-    "source": "Press Information Bureau",
+    "id": "911a14371074",
+    "title": "Precision medicine | The cure is in your genes - India Today",
+    "description": "Source: India Today",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSk45aHJ1dDhld2lFZTdTU2EzWVdUM1RfTVBSS2xPTlk1cUlPMXlQOENXVnJ0Y2hrZW1ERGRHNnBxOEw2Y0dmaDNTV01oVTlRQm51SXR2Z3Z1WEU4RlNGcVFHejU5SFI5LVpkYWVkclpJUDFsWEVlTDNUUGZjZ1dxN2N1aVE2S0Q4RG9IbkJXRUZxN0dVTS0wRVdBMXE3S0JQcXVlUFB1QWdZYWJYQnNkU0FrQnE4Qk1Lb2owUk1TTnZJR3pwRHhQRkpfRFMtZ29sbGfSAdcBQVVfeXFMT2t2a3M3YzJXV0xrNTNwck91MjhzWDBoQVBuUGlvNHhURzRab3hTd05zVk9RaEgxaFJSakZJZjN0Wk5OaXZBak41Q3ZKSWtKOFZLNFJIbGo1QzhHdTFwVHZfeXZuNUw4NHQ4NTNHTjN3VzlWRGZuX2FjN1hubVJkVXZfNW1YT1o4QnR6bnBRMi1PVFRUWHRpWE5rMjlFLVo3TEdEZFRNMGhxSkJqbWdqWkhiS2tjTi04SVdwV3d3eG9oZElLT3RBeWV3ZVNnYWdaUUpMRkRXRUE?oc=5",
+    "source": "India Today",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
@@ -403,19 +403,6 @@
     "subcategory": "robotics"
   },
   {
-    "id": "12e384e01aff",
-    "title": "Meril Unveils Mizzo Orion Robotic-Assisted Surgery System in India - Digital Health News",
-    "description": "Source: Digital Health News",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVJiNWZNM3NJZDZfQmJzdldTTm1HbzNrSXBKaHVLY0NuTEhxZ1RlM2I4Q0JjS2xFekxjdnNfRHFPSVZqM0xIaWJoVmNkMm9tbF9sMWFid08tU2ozcWxteERsQVQ5b2NqeDZDVWQ0VlRLYU5qYm1ZT1hOb0tFSVAtZnMtT09VMWphYnd4UUM2YXM5ZHBvVlJZUXZqT29WcmxXN1E?oc=5",
-    "source": "Digital Health News",
-    "date": "2026-12-20",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Telehealth",
-    "priority": "medium",
-    "subcategory": "telehealth"
-  },
-  {
     "id": "6bc6a8dabc7a",
     "title": "India's HealthTech Year in Review 2026: Startup Launches, Funding, Partnerships & Innovation Bets - Digital Health News",
     "description": "Source: Digital Health News",
@@ -440,19 +427,6 @@
     "tag_label": "Startup",
     "priority": "medium",
     "subcategory": "startup"
-  },
-  {
-    "id": "0f1e5e3ee09d",
-    "title": "Sugar.fit Raises $17 Mn in Funding Led by Bertelsmann India Investments to Scale AI Clinic - Digital Health News",
-    "description": "Source: Digital Health News",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRDk0S3NVbnMtLTNaVmhYN1o2OF91a1hIUVR5eDVRWjUwMU9lWEhrRUs0aEVkdFVCS3hDS0dDNFVrc1J2X0s3dUVaUjU1cDBmMXgtc0FsSXlDUVRFaEQ2dThPZXNoNTd1ekhXRlZVNzRKdFFRNy13bVNiT1lsYmdITXpJZGxMTzNwNW4zeTR0akNWQjZIbnhqQm9QS05oT1phcmFDQkxvU1puRVRwTEtVTXJPOWF5Szl3c0lWczhUeEE?oc=5",
-    "source": "Digital Health News",
-    "date": "2026-12-20",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Telehealth",
-    "priority": "medium",
-    "subcategory": "telehealth"
   },
   {
     "id": "09187759d863",
@@ -494,11 +468,11 @@
     "subcategory": "startup"
   },
   {
-    "id": "17f0f9eb7c73",
-    "title": "List of 2,410 HealthTech SaaS Startups in India & Market Trends (Nov 2026) - Tracxn",
-    "description": "Source: Tracxn",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWNFUUFkYld5LTNtYkJ2OTI1WW1sZVFUbTh4Z25vYzZOSUxqSWhoV3lKTENteURxYlpjY2w4c3EtOU5Zb0NBVjJTUm9seGNtSDhucDRoSWlIb2V3ODBTOG0tLWdmR3YzS3o0Vk9GTkNKS09JcUxlQW4yVFBsT0g1dEhUdlBZVE9Jb2xWOFFOS3pRR1ZTd2tteTlzWHlEN2pmN1ZvVXI3WkdtN0th?oc=5",
-    "source": "Tracxn",
+    "id": "19e529f74804",
+    "title": "Top 30 Funded Healthtech Startups In Gurugram (2026) - Inc42",
+    "description": "Source: Inc42",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeHNieXdtd0JWVFN1bjNzZ09URWc5VFNidDBYdTJZNk52RTY4YUFHQTF3RXpLaVVjMjBRd0dRX3I3Q19sMFBmUFdWZjFzNlQ0M1BCR19hZXpNckJxQ1ZhRDhaTEFaaVJWaVNKU21ya1VtcTUyMS04VlpJVm9La1ZwVA?oc=5",
+    "source": "Inc42",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
@@ -507,11 +481,11 @@
     "subcategory": "startup"
   },
   {
-    "id": "19e529f74804",
-    "title": "Top 30 Funded Healthtech Startups In Gurugram (2026) - Inc42",
-    "description": "Source: Inc42",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeHNieXdtd0JWVFN1bjNzZ09URWc5VFNidDBYdTJZNk52RTY4YUFHQTF3RXpLaVVjMjBRd0dRX3I3Q19sMFBmUFdWZjFzNlQ0M1BCR19hZXpNckJxQ1ZhRDhaTEFaaVJWaVNKU21ya1VtcTUyMS04VlpJVm9La1ZwVA?oc=5",
-    "source": "Inc42",
+    "id": "17f0f9eb7c73",
+    "title": "List of 2,410 HealthTech SaaS Startups in India & Market Trends (Nov 2026) - Tracxn",
+    "description": "Source: Tracxn",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWNFUUFkYld5LTNtYkJ2OTI1WW1sZVFUbTh4Z25vYzZOSUxqSWhoV3lKTENteURxYlpjY2w4c3EtOU5Zb0NBVjJTUm9seGNtSDhucDRoSWlIb2V3ODBTOG0tLWdmR3YzS3o0Vk9GTkNKS09JcUxlQW4yVFBsT0g1dEhUdlBZVE9Jb2xWOFFOS3pRR1ZTd2tteTlzWHlEN2pmN1ZvVXI3WkdtN0th?oc=5",
+    "source": "Tracxn",
     "date": "2026-12-20",
     "category": "tech",
     "tag": "tech",
