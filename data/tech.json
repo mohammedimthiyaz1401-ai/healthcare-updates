@@ -1,5 +1,18 @@
 [
   {
+    "id": "321aacf3e5d5",
+    "title": "Govt. to launch affordable digital health management system for small clinics across India - The Hindu",
+    "description": "Source: The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbm53OTdMZjd0TDROZFl2aTJ5bVFzVmhNMEQxNWtqaUJKVlEzNGxLR2FDTExUbTltZGtlcWkyWjBMeWVhTDc4Ql9qemtJRXdIemQ4RVBEVFlRclJjR0YzWm1DRm53ZmVRendVMTZad1I1MF9fUThXWnNXWUprR2FsamFpZmhzVlpwdms4RWxtdkp5NUxTSDFzUjg1SzZ6c1p2Mmd2TmRmek5lcURwNTJzMGJVUHJuOFVGdjNfY3BwdDNwa3o3WjJsUGtadk9MV2VGTXdHZDdSbUt4Rk0xTVZGd1NZbnfSAesBQVVfeXFMT1ZyYUhNZGNabG9uZTJmdmJVOHIzSFRTdDA0Rm5VSXczTnVOMnNOOFlFNWxyZUZGODZpZDFsTVMwVzVJb2NNT216ZjZBREhhbUt0MVpFQWVvS2RnR3hGS21FVnc1cEhQNzFIS2JGSE1kZUdxOEJQM2Y0TWtnWDZnT1FjaGVFZDI3RkN5bEEzLWFreUMyT2dVWEJ1dWFBUFBQRy1YdkNLZHdWOGFEWlVmS1dQUzZzRjZJUHpfWXR5VGRBbFdrdmxuaXNXeEo4enlDby1LT2xlOXh5eE5LNi00VW0tdTlTQlRxVlN0OA?oc=5",
+    "source": "The Hindu",
+    "date": "2026-12-22",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
+  },
+  {
     "id": "af6f450c4bb6",
     "title": "Digital Health Records in India Cross 131 Crore Under Ayushman Bharat Mission - boldnewsonline.com",
     "description": "Source: boldnewsonline.com",
@@ -63,6 +76,19 @@
     "tag_label": "AI / ML",
     "priority": "medium",
     "subcategory": "ai"
+  },
+  {
+    "id": "9cafa684e4b2",
+    "title": "A five-phase evaluation framework for diagnostic and predictive medical artificial intelligence - Nature",
+    "description": "Source: Nature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByNnlTUE9RVkdTT2IzZWZMS3VaeHpVM1hqOHNLUzlfcGdJSWRvbVR1cFNVeThQbFp3bDluSUFTRC10RGlDTDg5QTdYYkR2NU82S284MjcwZ2RrUVZVX1BR?oc=5",
+    "source": "Nature",
+    "date": "2026-12-22",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "MedTech",
+    "priority": "medium",
+    "subcategory": "medtech"
   },
   {
     "id": "a7b1f7bdb4f2",
@@ -364,6 +390,19 @@
     "subcategory": "genomics"
   },
   {
+    "id": "48da675f8339",
+    "title": "Intuitive Surgical to invest ₹820 crore in Tamil Nadu robotics unit - Business Standard",
+    "description": "Source: Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdzdHZHRMNHJpQmQ0cXBROE1rSlpYbS1CclVhdE9FclhjenpLYnFudjExMDV6amtLSFNiUzkzTUdZZk9NQmY5dHBFU09Kc3BlWF9yYTg5QllDY0pCemd1b2NwVXo3Y2I2VlZ4YWE4UEM4RTRONGRHRGZOVUlld2dIcjdHTWpabUxGbVd2SWx2dUtEdGk1LUZLUHpJZ0RXUEplX2FGbmZyYWo3SVl0Y3cxdWR0dUpWNXB2cWhyNzZXTF9qN2RYSjdVeF9kRGJfc0FD0gHWAUFVX3lxTE9OOWZ1X3ZhVERlV2dBRGg3ajJCYkpWY1VJQkVoVzhXYXJIclBNaTE5Wlc5c2hqSE5EY0djeWJSM0VPMmFWaTVjYi14Z1B1X2t5N3RlclF4bEhhQ2pVeThMY2FZSVdfTUtabjRDR3Nua0l5aDl6YnRZc3l0WjA0YUd2U0Z6NkZtcERZYnFZZ2t2ejhUSjJxWVcwT0lQckg3bU8zclRHSUl3Um8zdnlnNWVzRXhtWkVjb0RvbmswbUZsb2tQc3FJZHd3eVJOTHFxa0VHXy1SREE?oc=5",
+    "source": "Business Standard",
+    "date": "2026-12-22",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Robotics",
+    "priority": "medium",
+    "subcategory": "robotics"
+  },
+  {
     "id": "be4c31a20d60",
     "title": "India's HealthTech Funding Report 2026: Investments, Valuations & Emerging Bets - Digital Health News",
     "description": "Source: Digital Health News",
@@ -390,19 +429,6 @@
     "subcategory": "startup"
   },
   {
-    "id": "6bc6a8dabc7a",
-    "title": "India's HealthTech Year in Review 2026: Startup Launches, Funding, Partnerships & Innovation Bets - Digital Health News",
-    "description": "Source: Digital Health News",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2lpbWVaeDRza3FUdHAtZVdYOEZacFJvQXg1R2IyaGNmdGNIenB1cnR5TVdYM05NMmxUcXRfUFlBeU5MYXRmTVAxZ2xsVmM2QU1TeEVSdHdQTmtoQkprNFpBNl9pY29OTDVSRGZiZm5TdmpjZUxQN21SQTZPTVIzQnJZYURqMTkyODBRZW9ueDFmY1hvX1NPWmdIbW1HcjRSN1RfV1RXTlVDYkFpNDlWTThWMm8xZG1GWVJYOUd2d1FaWEFw?oc=5",
-    "source": "Digital Health News",
-    "date": "2026-12-22",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Telehealth",
-    "priority": "medium",
-    "subcategory": "telehealth"
-  },
-  {
     "id": "cf27a52234a2",
     "title": "Healthtech startup BioStack raises $9.5M in seed funding round led by Peak XV, others - YourStory.com",
     "description": "Source: YourStory.com",
@@ -414,6 +440,19 @@
     "tag_label": "Startup",
     "priority": "medium",
     "subcategory": "startup"
+  },
+  {
+    "id": "6bc6a8dabc7a",
+    "title": "India's HealthTech Year in Review 2026: Startup Launches, Funding, Partnerships & Innovation Bets - Digital Health News",
+    "description": "Source: Digital Health News",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2lpbWVaeDRza3FUdHAtZVdYOEZacFJvQXg1R2IyaGNmdGNIenB1cnR5TVdYM05NMmxUcXRfUFlBeU5MYXRmTVAxZ2xsVmM2QU1TeEVSdHdQTmtoQkprNFpBNl9pY29OTDVSRGZiZm5TdmpjZUxQN21SQTZPTVIzQnJZYURqMTkyODBRZW9ueDFmY1hvX1NPWmdIbW1HcjRSN1RfV1RXTlVDYkFpNDlWTThWMm8xZG1GWVJYOUd2d1FaWEFw?oc=5",
+    "source": "Digital Health News",
+    "date": "2026-12-22",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
   },
   {
     "id": "ac6f3b0ff0d3",
@@ -481,19 +520,6 @@
     "subcategory": "startup"
   },
   {
-    "id": "f8661a7cb74b",
-    "title": "From fitness trackers to medical devices: Where India draws the regulatory line - Express Healthcare",
-    "description": "Source: Express Healthcare",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON2d2RnY2aG5FbDBid241eV9HUW16ZElVRkQtc3N6S21qOW1kTGFyZGxnVC03czc1OG02bFNpalVXV3dYemNKSUYySjhRel9LSk5TWkJpazVDeXdGTVpXY0lrTWR3YlFKbC1INDV5aFFaRU1idVhrMnNlRUdkcnY4S3FnTl96eFFmSWgxUzdZVGpTdExHSzlMUngxYXFUcm1aZU80Nkl1Tm1tckR5Qm9qMWpnZ2VKSDZjNkhyc0d3MERPdw?oc=5",
-    "source": "Express Healthcare",
-    "date": "2026-12-22",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
     "id": "d38d0e24f973",
     "title": "India’s Wearable Medical Device Market: Growth Potential Across Hospitals and Homes - IBEF",
     "description": "Source: IBEF",
@@ -507,11 +533,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "27636c93f4b8",
-    "title": "Wearable Healthcare Devices Market Size, Share, Trends 2036 - Future Market Insights",
-    "description": "Source: Future Market Insights",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX1lNV1dBUnNKZkVkaXVDMUN5b2xZcTFnaGJvV2t6S1JST2xzZFJfNHAzaHFwM1dOTk9oQ1N1ZDFZaEc2ZkJTVmlXMXRWVV80cEdiYXhQakg5UEE3eXI3bnM5N2hVSlVXUVJlVzFBNDZaenBDaVNyU3gzT3NJMnJSdXF4N2c2UQ?oc=5",
-    "source": "Future Market Insights",
+    "id": "f8661a7cb74b",
+    "title": "From fitness trackers to medical devices: Where India draws the regulatory line - Express Healthcare",
+    "description": "Source: Express Healthcare",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxON2d2RnY2aG5FbDBid241eV9HUW16ZElVRkQtc3N6S21qOW1kTGFyZGxnVC03czc1OG02bFNpalVXV3dYemNKSUYySjhRel9LSk5TWkJpazVDeXdGTVpXY0lrTWR3YlFKbC1INDV5aFFaRU1idVhrMnNlRUdkcnY4S3FnTl96eFFmSWgxUzdZVGpTdExHSzlMUngxYXFUcm1aZU80Nkl1Tm1tckR5Qm9qMWpnZ2VKSDZjNkhyc0d3MERPdw?oc=5",
+    "source": "Express Healthcare",
     "date": "2026-12-22",
     "category": "tech",
     "tag": "tech",
@@ -525,6 +551,19 @@
     "description": "Source: TheWire.in",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWx5LXZlTlZsb3dZWWlYX2w4emdiSFJxSnhqbXROSU5NQzZqM1duOEU0bjVxTmlfRXNWRXBzenFJNzYtWVJMWEoxNy1rUTRIRUZVTTV5djBBZnBQYUxkcWhLVzY5eEN4N0NORkFLMFB6VmhUSWRpRktIOERGU0JrMEN2ejFXQW00NDBVaU8td25QQjZNVEZQQUtB0gGfAUFVX3lxTE9QR0VpMm9BeHEtZGhHbU1GX1c3NVRTampuMWd1MTV2dG42Z05hM0MwTDEwa3pVVkNDQjNHQVNLWlFzUm9zZlRpSUhVU1Jrbk5TVkpKUHA2eGhmZVdBZGprN2s1OUVrMEpyNDIxUWdrSVJkTzA5M2RmbGFLSVM3VWNNVmNHcmItRFI1a3pjakVVYU5KdFk0aENvUVc1YjZiaw?oc=5",
     "source": "TheWire.in",
+    "date": "2026-12-22",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "MedTech",
+    "priority": "medium",
+    "subcategory": "medtech"
+  },
+  {
+    "id": "27636c93f4b8",
+    "title": "Wearable Healthcare Devices Market Size, Share, Trends 2036 - Future Market Insights",
+    "description": "Source: Future Market Insights",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX1lNV1dBUnNKZkVkaXVDMUN5b2xZcTFnaGJvV2t6S1JST2xzZFJfNHAzaHFwM1dOTk9oQ1N1ZDFZaEc2ZkJTVmlXMXRWVV80cEdiYXhQakg5UEE3eXI3bnM5N2hVSlVXUVJlVzFBNDZaenBDaVNyU3gzT3NJMnJSdXF4N2c2UQ?oc=5",
+    "source": "Future Market Insights",
     "date": "2026-12-22",
     "category": "tech",
     "tag": "tech",
