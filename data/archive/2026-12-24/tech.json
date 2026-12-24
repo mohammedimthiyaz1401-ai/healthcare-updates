@@ -1,10 +1,10 @@
 [
   {
-    "id": "e785d855c6c7",
-    "title": "India's digital health progress in 2026: Did smaller hospitals keep pace with large healthcare chains? - The Economic Times",
-    "description": "Source: The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOUnhoVG9SdHBoYTFJRXpuclQ4TXdzSUQtRWtVZGgtT2NMUzFPOHlIM1VYdjZwMVozQWRpS1lqVlFqUDhqRWRtMDY1Qy1iWmxfOEFNTFR4YzlELTJBUGptaHNNNVl3T1B2MmwxQkphVGc5RnJ4d1ppcE8zWW5ZNFozVUxZd0MtV2NXTGdNamlxVXpRMlVhb0o1anZMOWFCcjZ6Qmc5eG5OcWswM0Y3c25Hck5IeUVXandGUFI4cWdMeGpmWFFOQnhKaUttQU5VVldiMHc3NVA2aVZVMGJQMU1HNDZMdEI2SFhjR3Z1Z1NYeGFUUDMwYkh4bVRTak5LNUQtWFNFRjdsQ2VJOGZi0gGSAkFVX3lxTE9oV0NOSl9GVWt6SkF2WXByTzViQkpkWHZNbk5IamVteURUR1J6cjJIaXNwLV9pSi1LaFZaUVBCNXlRRTd0V01NbW15UmZpSTYxTXRid2NjekRKaFlFak1rdWpuY3BMTFE3cXdmeE0zdXpQUGtZZTk5WkNQbkZ2U3pvRVEyOWpGQ2VidGVVUXEzd3hEVVZrSzZlSkZTOHpEb25ReG1qc09pY1liQklrWjA0TV9DSXJxZGZBUXZUWl9sZW5FNzRtTHRvcG5lNmNpN0xzZ2lDenNOVFFUVGJOU1RpV2p0NTFNWUNhbWJJTUJBQU43czBNUTVmaHBBUXpIRlpNYjV2WWlZbU94TThla1ZpX3c?oc=5",
-    "source": "The Economic Times",
+    "id": "321aacf3e5d5",
+    "title": "Govt. to launch affordable digital health management system for small clinics across India - The Hindu",
+    "description": "Source: The Hindu",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbm53OTdMZjd0TDROZFl2aTJ5bVFzVmhNMEQxNWtqaUJKVlEzNGxLR2FDTExUbTltZGtlcWkyWjBMeWVhTDc4Ql9qemtJRXdIemQ4RVBEVFlRclJjR0YzWm1DRm53ZmVRendVMTZad1I1MF9fUThXWnNXWUprR2FsamFpZmhzVlpwdms4RWxtdkp5NUxTSDFzUjg1SzZ6c1p2Mmd2TmRmek5lcURwNTJzMGJVUHJuOFVGdjNfY3BwdDNwa3o3WjJsUGtadk9MV2VGTXdHZDdSbUt4Rk0xTVZGd1NZbnfSAesBQVVfeXFMT1ZyYUhNZGNabG9uZTJmdmJVOHIzSFRTdDA0Rm5VSXczTnVOMnNOOFlFNWxyZUZGODZpZDFsTVMwVzVJb2NNT216ZjZBREhhbUt0MVpFQWVvS2RnR3hGS21FVnc1cEhQNzFIS2JGSE1kZUdxOEJQM2Y0TWtnWDZnT1FjaGVFZDI3RkN5bEEzLWFreUMyT2dVWEJ1dWFBUFBQRy1YdkNLZHdWOGFEWlVmS1dQUzZzRjZJUHpfWXR5VGRBbFdrdmxuaXNXeEo4enlDby1LT2xlOXh5eE5LNi00VW0tdTlTQlRxVlN0OA?oc=5",
+    "source": "The Hindu",
     "date": "2026-12-24",
     "category": "tech",
     "tag": "tech",
@@ -18,6 +18,19 @@
     "description": "Source: Digital Health News",
     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ1BSbnR1TjNjOEdIZ2tJY3Zoa01rRWppa3RxYnlkX1J6UVI1Z1dCY3FEbUhZTGVQSUZfOGdfclZjWDRxUjI3RWhpblVuV0hwRl9OWVByTUxzb3NGZEltRjV4OGhtamhuYXRackZJT2tjNXhNNzhGcnl0ZjVsRFU4dnRIZVBHUndtS0cybmlQak44a0VqbldFSjRYamxfZk81cDhYU1V5ZGFVVTBGSkFtbVlfanRNRGx0RmR3QTltbWhmU3VBOFAwaGJMWVFwNnVNZ0NsQnU5cDd3ZU8tOVE?oc=5",
     "source": "Digital Health News",
+    "date": "2026-12-24",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
+  },
+  {
+    "id": "e785d855c6c7",
+    "title": "India's digital health progress in 2026: Did smaller hospitals keep pace with large healthcare chains? - The Economic Times",
+    "description": "Source: The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOUnhoVG9SdHBoYTFJRXpuclQ4TXdzSUQtRWtVZGgtT2NMUzFPOHlIM1VYdjZwMVozQWRpS1lqVlFqUDhqRWRtMDY1Qy1iWmxfOEFNTFR4YzlELTJBUGptaHNNNVl3T1B2MmwxQkphVGc5RnJ4d1ppcE8zWW5ZNFozVUxZd0MtV2NXTGdNamlxVXpRMlVhb0o1anZMOWFCcjZ6Qmc5eG5OcWswM0Y3c25Hck5IeUVXandGUFI4cWdMeGpmWFFOQnhKaUttQU5VVldiMHc3NVA2aVZVMGJQMU1HNDZMdEI2SFhjR3Z1Z1NYeGFUUDMwYkh4bVRTak5LNUQtWFNFRjdsQ2VJOGZi0gGSAkFVX3lxTE9oV0NOSl9GVWt6SkF2WXByTzViQkpkWHZNbk5IamVteURUR1J6cjJIaXNwLV9pSi1LaFZaUVBCNXlRRTd0V01NbW15UmZpSTYxTXRid2NjekRKaFlFak1rdWpuY3BMTFE3cXdmeE0zdXpQUGtZZTk5WkNQbkZ2U3pvRVEyOWpGQ2VidGVVUXEzd3hEVVZrSzZlSkZTOHpEb25ReG1qc09pY1liQklrWjA0TV9DSXJxZGZBUXZUWl9sZW5FNzRtTHRvcG5lNmNpN0xzZ2lDenNOVFFUVGJOU1RpV2p0NTFNWUNhbWJJTUJBQU43czBNUTVmaHBBUXpIRlpNYjV2WWlZbU94TThla1ZpX3c?oc=5",
+    "source": "The Economic Times",
     "date": "2026-12-24",
     "category": "tech",
     "tag": "tech",
@@ -208,11 +221,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "b6382fcb9548",
-    "title": "India, France to deepen cooperation, investment in healthcare, MedTech - Medical Buyer",
-    "description": "Source: Medical Buyer",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTk9TX3llSktSLW9pNkZwYWFfUElacVYwa1I0eWlGME9Kb0hqLUVPVVBKdjg5ZWc1NERWRGtWZ1p0T0NsVWR6SG51Y2xQeF9xUWNLM0J6SHJlaDVUV1JQWW1kNV9lMzZGX1JLVGRNWVE1YXBrNjlFazhqallib0JUU0VvZ0NLSWdaMXVQY2dGdHJlX0FIZEdUZXptQQ?oc=5",
-    "source": "Medical Buyer",
+    "id": "6e38f4a72c7f",
+    "title": "India Health 2026: MedTech's Next Growth Test Is Real-World Impact - IQVIA",
+    "description": "Source: IQVIA",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZRGZ0VWw1enBvdU52NFVTcU5Ga00yNlBBUnNfbXB1Z1hXQUxjaHA0TjYwdnJyRTZBWnl0TmlySDF0Vk1YYlpZdVpNX0JUQVdzcDZfR1gxdnRqcEVKckY2azRUMi1lcE82NGZmMEEwSjRTTkFIRVV1QV9WRkM?oc=5",
+    "source": "IQVIA",
     "date": "2026-12-24",
     "category": "tech",
     "tag": "tech",
@@ -338,19 +351,6 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "29180101239d",
-    "title": "India entering era of personalised and precision medicine driven by genomics and AI: Jitendra Singh - DD News",
-    "description": "Source: DD News",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3FYWUVhM0ZuRlRrZFhlTlBWZEdrNnYtV3dSQ3VrRWZGMWlldHoxTjhyRWF0VVFCbjIyUVkxQ1V0djlZUmpGRC0xOGlpenpfMkZNLXNKUHJPZHdtSmVld29kWjFxaFJ5WmtsS085MlRRemNrNS1JMnA0YkNHVXFWRENDSUpJQk1PZFZpeXlMNU5fN1hyaERaUlgxeTNtYXp4MnBGYk53VmRwT2JOYmdmWFN5dWlNM0RhM3Z6cHp3NllHQQ?oc=5",
-    "source": "DD News",
-    "date": "2026-12-24",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Genomics",
-    "priority": "medium",
-    "subcategory": "genomics"
-  },
-  {
     "id": "f5dfc69c58d2",
     "title": "On the Eve of Doctor's Day, Dr. Jitendra Singh illuminates the practice of precision medicine in the future - Press Information Bureau",
     "description": "Source: Press Information Bureau",
@@ -401,6 +401,45 @@
     "tag_label": "Genomics",
     "priority": "medium",
     "subcategory": "genomics"
+  },
+  {
+    "id": "29180101239d",
+    "title": "India entering era of personalised and precision medicine driven by genomics and AI: Jitendra Singh - DD News",
+    "description": "Source: DD News",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3FYWUVhM0ZuRlRrZFhlTlBWZEdrNnYtV3dSQ3VrRWZGMWlldHoxTjhyRWF0VVFCbjIyUVkxQ1V0djlZUmpGRC0xOGlpenpfMkZNLXNKUHJPZHdtSmVld29kWjFxaFJ5WmtsS085MlRRemNrNS1JMnA0YkNHVXFWRENDSUpJQk1PZFZpeXlMNU5fN1hyaERaUlgxeTNtYXp4MnBGYk53VmRwT2JOYmdmWFN5dWlNM0RhM3Z6cHp3NllHQQ?oc=5",
+    "source": "DD News",
+    "date": "2026-12-24",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Genomics",
+    "priority": "medium",
+    "subcategory": "genomics"
+  },
+  {
+    "id": "911a14371074",
+    "title": "Precision medicine | The cure is in your genes - India Today",
+    "description": "Source: India Today",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSk45aHJ1dDhld2lFZTdTU2EzWVdUM1RfTVBSS2xPTlk1cUlPMXlQOENXVnJ0Y2hrZW1ERGRHNnBxOEw2Y0dmaDNTV01oVTlRQm51SXR2Z3Z1WEU4RlNGcVFHejU5SFI5LVpkYWVkclpJUDFsWEVlTDNUUGZjZ1dxN2N1aVE2S0Q4RG9IbkJXRUZxN0dVTS0wRVdBMXE3S0JQcXVlUFB1QWdZYWJYQnNkU0FrQnE4Qk1Lb2owUk1TTnZJR3pwRHhQRkpfRFMtZ29sbGfSAdcBQVVfeXFMT2t2a3M3YzJXV0xrNTNwck91MjhzWDBoQVBuUGlvNHhURzRab3hTd05zVk9RaEgxaFJSakZJZjN0Wk5OaXZBak41Q3ZKSWtKOFZLNFJIbGo1QzhHdTFwVHZfeXZuNUw4NHQ4NTNHTjN3VzlWRGZuX2FjN1hubVJkVXZfNW1YT1o4QnR6bnBRMi1PVFRUWHRpWE5rMjlFLVo3TEdEZFRNMGhxSkJqbWdqWkhiS2tjTi04SVdwV3d3eG9oZElLT3RBeWV3ZVNnYWdaUUpMRkRXRUE?oc=5",
+    "source": "India Today",
+    "date": "2026-12-24",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Genomics",
+    "priority": "medium",
+    "subcategory": "genomics"
+  },
+  {
+    "id": "67066a7418f5",
+    "title": "Apollo Hospitals in Bengaluru completes over 100 robotic-assisted surgeries using da Vinci 5 - TheWire.in",
+    "description": "Source: TheWire.in",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORnNybmx1cDNUSUxmR1ZwVElIQkcxWFZOUlhGUXVvZjY1MDFyOWtJT0o2aTA5Ym91STB2VzhDb3R3ai0wb25IclNta1Z2V1R6VmpRSEV2UURpOGNQSjJWTTNXSXhiSEJoaTVVZi13YlJJclN0QUZmaUVPS3VncDNwUmt5dlFiUFFjdXRFelhpYTFEVlBsMXdLazRmOXJUMG1KTV9URDdRdEpSdDh0blVaRXZJakNHZENEVTNGOHVTUEgwdmNabGhMN1d0U2VBQ1hD0gHQAUFVX3lxTE5Gc3JubHVwM1RJTGZHVnBUSUhCRzFYVk5SWEZRdW9mNjUwMXI5a0lPSjZpMDlib3VJMHZXOENvdHdqLTBvbkhyU21rVnZXVHpWalFIRXZRRGk4Y1BKMlZNM1dJeGJIQmhpNVVmLXdiUklyU3RBRmZpRU9LdWdwM3BSa3l2UWJQUWN1dEV6WGlhMURWUGwxd0trNGY5clQwbUpNX1REN1F0SlJ0OHRuVVpFdklqQ0dkQ0RVM0Y4dVNQSDB2Y1psaEw3V3RTZUFDWEM?oc=5",
+    "source": "TheWire.in",
+    "date": "2026-12-24",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Robotics",
+    "priority": "medium",
+    "subcategory": "robotics"
   },
   {
     "id": "be4c31a20d60",
@@ -455,19 +494,6 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "68e56a21d0aa",
-    "title": "Between October 19 and October 24, 2026, as many as 19 Indian startups from diverse sectors raised over $211 million in funding from investors. These sectors include Logistics, AI, Defencetech, Jewellery, Healthtech, Fashion, Fintech, Spacetech, HRtech, D - Instagram",
-    "description": "Source: Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maERPWk56dWtnc2J1bzVUbzdlNWdDZFFFeXlRLVFnckVEcmNHN1VXaFAzTWdFN1hiLXVJck1BSDdPNl9GWmJRckRzNzl5am15U2c?oc=5",
-    "source": "Instagram",
-    "date": "2026-12-24",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Startup",
-    "priority": "medium",
-    "subcategory": "startup"
-  },
-  {
     "id": "ac6f3b0ff0d3",
     "title": "Healthtech in Asia 2026: The Digital Health Leap - Digital in Asia",
     "description": "Source: Digital in Asia",
@@ -479,6 +505,19 @@
     "tag_label": "Telehealth",
     "priority": "medium",
     "subcategory": "telehealth"
+  },
+  {
+    "id": "68e56a21d0aa",
+    "title": "Between October 19 and October 24, 2026, as many as 19 Indian startups from diverse sectors raised over $211 million in funding from investors. These sectors include Logistics, AI, Defencetech, Jewellery, Healthtech, Fashion, Fintech, Spacetech, HRtech, D - Instagram",
+    "description": "Source: Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maERPWk56dWtnc2J1bzVUbzdlNWdDZFFFeXlRLVFnckVEcmNHN1VXaFAzTWdFN1hiLXVJck1BSDdPNl9GWmJRckRzNzl5am15U2c?oc=5",
+    "source": "Instagram",
+    "date": "2026-12-24",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Startup",
+    "priority": "medium",
+    "subcategory": "startup"
   },
   {
     "id": "52b5190ffc48",
@@ -551,6 +590,19 @@
     "description": "Source: TheWire.in",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWx5LXZlTlZsb3dZWWlYX2w4emdiSFJxSnhqbXROSU5NQzZqM1duOEU0bjVxTmlfRXNWRXBzenFJNzYtWVJMWEoxNy1rUTRIRUZVTTV5djBBZnBQYUxkcWhLVzY5eEN4N0NORkFLMFB6VmhUSWRpRktIOERGU0JrMEN2ejFXQW00NDBVaU8td25QQjZNVEZQQUtB0gGfAUFVX3lxTE9QR0VpMm9BeHEtZGhHbU1GX1c3NVRTampuMWd1MTV2dG42Z05hM0MwTDEwa3pVVkNDQjNHQVNLWlFzUm9zZlRpSUhVU1Jrbk5TVkpKUHA2eGhmZVdBZGprN2s1OUVrMEpyNDIxUWdrSVJkTzA5M2RmbGFLSVM3VWNNVmNHcmItRFI1a3pjakVVYU5KdFk0aENvUVc1YjZiaw?oc=5",
     "source": "TheWire.in",
+    "date": "2026-12-24",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "MedTech",
+    "priority": "medium",
+    "subcategory": "medtech"
+  },
+  {
+    "id": "e206b371e0f3",
+    "title": "Wearable devices help build healthy habits, but cannot replace doctors - India Today",
+    "description": "Source: India Today",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSmRrc3VrekZBRkFzQ2s3N0MzT19iZFBPSzFfODQ5a1dCQmtFWml4SU8tcnRyZk1MQVQ0S0l2dnRVcHhXOExtbFNmNFhnRUdVeWVtTmRFdVdwaU1JMXlmbGVGc3ZFTGo4UTdqSHB4MThMWUVObjlFcjIwY0RYVGtVdGIxUEVvaHJjRmZzV0lfRTZXQ21FdGR5WHg4Z3NJVUxFbW91dm1vbm0zNDhDM1FpRlRQcFlsUmczWTJocV9mdkhDU0NMY3F0aVln0gHPAUFVX3lxTE85R2pJc25uZWhINTZ1dG1HRDFLVzlLbGxEVDFpSVVnTTMtMkVEd2kyMTRMQ052aFd0NU4yekJjdXBSR2hSX01ZQmIteVREX2VCMG80RkxfalFrZG04ODJTR1JGY2prR3A0WWxLc0xLMDhSX2xJV2RUdHEzM1UtaXZtQ1BNb3RzdS1wcVRMWVJGZWRxS3BMNWlQdHNMT1p0TXh6TVUtZ2pFWU5QakV5ZXhwOE1vSkhxT2MyaXhSU19xX05JdzhlN052T2JkaXRzSQ?oc=5",
+    "source": "India Today",
     "date": "2026-12-24",
     "category": "tech",
     "tag": "tech",
