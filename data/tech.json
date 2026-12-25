@@ -104,19 +104,6 @@
     "subcategory": "medtech"
   },
   {
-    "id": "a7b1f7bdb4f2",
-    "title": "Department of Pharmaceuticals Showcases Indian Pharma and MedTech Innovations at IITF 2026 - Press Information Bureau",
-    "description": "Source: Press Information Bureau",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLV2NRdDlFQ2ZKTmtrNTFWc0ZDRzJpM2QtRWYzclV2VldwUWMxN291TmxtY1dDVngzamFnU3RlRVJNUWtHdUIxY1RuVW96LVl3eWRvbEMyZThvYlJrVElDZU9UcnZtZEEz?oc=5",
-    "source": "Press Information Bureau",
-    "date": "2026-12-25",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
     "id": "df2be03bfcda",
     "title": "SSMEDs Latest Invention OptiConto-Pro Honoured with Digital MedTech Solution Award at AMTZ Medical Technology Awards 2026 - TheWire.in",
     "description": "Source: TheWire.in",
@@ -130,11 +117,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "017ea4d04144",
-    "title": "9th Edition of India Medical Device 2026: India's Next MedTech Imperative - IQVIA",
-    "description": "Source: IQVIA",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMEp2eFRrVnphNTFlYnZrNTNiUktWM3hEUExadV9wTXhFVWVTeDc1bkZwdlBlckl1Nm0taGhkWENvUGRmRG9Pc1lCcFhoSGxTRTBzU1dZZFl0OS1JdlpHSUZZa0c0c3pWYVo2bXZRNDlLX1NtZHl1X0JIZzhZaE9qd3pEU2dGVjZ2UFNXUGsyLUVCU1dzUGgxMV9DOVpZdGFWQk1XaFVTR0FRYzlVWXNPVU03dEpLQzVSX09GaXdtTnlkTFRs?oc=5",
-    "source": "IQVIA",
+    "id": "a7b1f7bdb4f2",
+    "title": "Department of Pharmaceuticals Showcases Indian Pharma and MedTech Innovations at IITF 2026 - Press Information Bureau",
+    "description": "Source: Press Information Bureau",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLV2NRdDlFQ2ZKTmtrNTFWc0ZDRzJpM2QtRWYzclV2VldwUWMxN291TmxtY1dDVngzamFnU3RlRVJNUWtHdUIxY1RuVW96LVl3eWRvbEMyZThvYlJrVElDZU9UcnZtZEEz?oc=5",
+    "source": "Press Information Bureau",
     "date": "2026-12-25",
     "category": "tech",
     "tag": "tech",
@@ -195,11 +182,24 @@
     "subcategory": "medtech"
   },
   {
-    "id": "580de742576f",
-    "title": "India Medical Device 2026 to spotlight self-reliance, innovation and global partnerships in MedTech sector - DD News",
-    "description": "Source: DD News",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLV9xZ0JfLU13YXBzTTVqX2l6TlBQbklsdjhpY3VFMXYyTjRYLXBwSkFEYUZVdHdtVWxlcFFpRWVIc1l0aVZlY2swNUJqX183Z2RHMkg3T3lsQXZKYlVESHR1M1pqQWJXT2tYV1B3UEJXWjdhUzAwSHNXOUFia3NsUjNWQmJxTWRKeVVNTVRPNG5rOFl3UVNwWE0xcEtfZ2FES2VUUlBCdDRnVlBJZi1NbHBZc2hFR0tQYm9GVllDTjBoeEwteXh4Z2FoVQ?oc=5",
-    "source": "DD News",
+    "id": "b6382fcb9548",
+    "title": "India, France to deepen cooperation, investment in healthcare, MedTech - Medical Buyer",
+    "description": "Source: Medical Buyer",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTk9TX3llSktSLW9pNkZwYWFfUElacVYwa1I0eWlGME9Kb0hqLUVPVVBKdjg5ZWc1NERWRGtWZ1p0T0NsVWR6SG51Y2xQeF9xUWNLM0J6SHJlaDVUV1JQWW1kNV9lMzZGX1JLVGRNWVE1YXBrNjlFazhqallib0JUU0VvZ0NLSWdaMXVQY2dGdHJlX0FIZEdUZXptQQ?oc=5",
+    "source": "Medical Buyer",
+    "date": "2026-12-25",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "MedTech",
+    "priority": "medium",
+    "subcategory": "medtech"
+  },
+  {
+    "id": "654d08a539f5",
+    "title": "Healthium Medtech Limited signs MoU with Manipal Group of Institutions to strengthen India's future medtech talent and innovation ecosystem - India Technology News",
+    "description": "Source: India Technology News",
+    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMF9RajlfMWJNN2Y1QUt1enhNZjFKS1JfTlZzZktGakw0bS1EOWxkcmtYY0NlU3ZRTzFVOUJNNzZsZmI1RU1fTERwT2sxVFVqZ21WVmlYTmZnNXRnOUsxSmoyVU9Ec09BREZpY3RoQ1JwQXdxQk5XZ2tiRUhTRG5xNjZYRkVSdE9WM0t6VGl5UzhGVkJ3UTNQaHMtRXMwQk1KUHZFMGVud2d4UkN1ZDB5VkQ4NGotR0gxTUNyaS1CcGJGbDJ2Tlk4bGpUMEx3ZXgwZnhCQW9Cb0ZqeXRVaENjMkZxa2FGVlh1ajBDbk9nR3FvckRaRDhRZFRHeDhwZEE?oc=5",
+    "source": "India Technology News",
     "date": "2026-12-25",
     "category": "tech",
     "tag": "tech",
@@ -247,19 +247,6 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "db4abe47954a",
-    "title": "Digital Health Market Size, Share & Trends [2026-2035] - Market Research Future",
-    "description": "Source: Market Research Future",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFhOMU5WSVFkYU9JZ21hWmJ4Ym8ySU1WZXBMRWk4MUdjdy1rWVlNakM1TVNPUDBkelkxZzE0cnlmaU4yQVVLdU84QnlFc1JhRjhja1lYNmUyQjFnMGhXcVpqdjdCck8yUXBiN1FGNWF1SkxYa1h3TmFwUnNaTzlIUA?oc=5",
-    "source": "Market Research Future",
-    "date": "2026-12-25",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Telehealth",
-    "priority": "medium",
-    "subcategory": "telehealth"
-  },
-  {
     "id": "0c16bf0cb52f",
     "title": "Evaluating health equity in Australian telehealth policies: a policy review - Nature",
     "description": "Source: Nature",
@@ -278,6 +265,19 @@
     "description": "Source: Fortune Business Insights",
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeWQ3SWFqc3hNVTRsV1gxWmw1WDA4eF9SY0FrVUQ0YTFUbXJMcW5vUHBlM2twNnkxendCdEtta3lyc1JXd3JqaS0yYjl5bXZlSE1Jak9MN3VwX1VSaUNoWXY4cVZ1a3BFS2pJbnBfQW1oNW9wUUh3TWd0RjZyWUVHcEJzM09xZFliOVU4?oc=5",
     "source": "Fortune Business Insights",
+    "date": "2026-12-25",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
+  },
+  {
+    "id": "db4abe47954a",
+    "title": "Digital Health Market Size, Share & Trends [2026-2035] - Market Research Future",
+    "description": "Source: Market Research Future",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTFhOMU5WSVFkYU9JZ21hWmJ4Ym8ySU1WZXBMRWk4MUdjdy1rWVlNakM1TVNPUDBkelkxZzE0cnlmaU4yQVVLdU84QnlFc1JhRjhja1lYNmUyQjFnMGhXcVpqdjdCck8yUXBiN1FGNWF1SkxYa1h3TmFwUnNaTzlIUA?oc=5",
+    "source": "Market Research Future",
     "date": "2026-12-25",
     "category": "tech",
     "tag": "tech",
@@ -429,6 +429,19 @@
     "subcategory": "telehealth"
   },
   {
+    "id": "6bc6a8dabc7a",
+    "title": "India's HealthTech Year in Review 2026: Startup Launches, Funding, Partnerships & Innovation Bets - Digital Health News",
+    "description": "Source: Digital Health News",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2lpbWVaeDRza3FUdHAtZVdYOEZacFJvQXg1R2IyaGNmdGNIenB1cnR5TVdYM05NMmxUcXRfUFlBeU5MYXRmTVAxZ2xsVmM2QU1TeEVSdHdQTmtoQkprNFpBNl9pY29OTDVSRGZiZm5TdmpjZUxQN21SQTZPTVIzQnJZYURqMTkyODBRZW9ueDFmY1hvX1NPWmdIbW1HcjRSN1RfV1RXTlVDYkFpNDlWTThWMm8xZG1GWVJYOUd2d1FaWEFw?oc=5",
+    "source": "Digital Health News",
+    "date": "2026-12-25",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
+  },
+  {
     "id": "e0e664ed1bf1",
     "title": "Top 30 Healthtech Startups In India 2026 By Funding - Inc42",
     "description": "Source: Inc42",
@@ -455,17 +468,17 @@
     "subcategory": "startup"
   },
   {
-    "id": "6bc6a8dabc7a",
-    "title": "India's HealthTech Year in Review 2026: Startup Launches, Funding, Partnerships & Innovation Bets - Digital Health News",
-    "description": "Source: Digital Health News",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2lpbWVaeDRza3FUdHAtZVdYOEZacFJvQXg1R2IyaGNmdGNIenB1cnR5TVdYM05NMmxUcXRfUFlBeU5MYXRmTVAxZ2xsVmM2QU1TeEVSdHdQTmtoQkprNFpBNl9pY29OTDVSRGZiZm5TdmpjZUxQN21SQTZPTVIzQnJZYURqMTkyODBRZW9ueDFmY1hvX1NPWmdIbW1HcjRSN1RfV1RXTlVDYkFpNDlWTThWMm8xZG1GWVJYOUd2d1FaWEFw?oc=5",
-    "source": "Digital Health News",
+    "id": "17f0f9eb7c73",
+    "title": "List of 2,410 HealthTech SaaS Startups in India & Market Trends (Nov 2026) - Tracxn",
+    "description": "Source: Tracxn",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWNFUUFkYld5LTNtYkJ2OTI1WW1sZVFUbTh4Z25vYzZOSUxqSWhoV3lKTENteURxYlpjY2w4c3EtOU5Zb0NBVjJTUm9seGNtSDhucDRoSWlIb2V3ODBTOG0tLWdmR3YzS3o0Vk9GTkNKS09JcUxlQW4yVFBsT0g1dEhUdlBZVE9Jb2xWOFFOS3pRR1ZTd2tteTlzWHlEN2pmN1ZvVXI3WkdtN0th?oc=5",
+    "source": "Tracxn",
     "date": "2026-12-25",
     "category": "tech",
     "tag": "tech",
-    "tag_label": "Telehealth",
+    "tag_label": "Startup",
     "priority": "medium",
-    "subcategory": "telehealth"
+    "subcategory": "startup"
   },
   {
     "id": "68e56a21d0aa",
@@ -481,17 +494,17 @@
     "subcategory": "startup"
   },
   {
-    "id": "ac6f3b0ff0d3",
-    "title": "Healthtech in Asia 2026: The Digital Health Leap - Digital in Asia",
-    "description": "Source: Digital in Asia",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GOW5Ub2xtYkM2d1lITU1vWUJmSWpjR2EwS1F0ME1wandtNEh2OGRBZVpMc2VuVDUtam1obVhiUWJhYUtxck1kWDFtcGJxOG9MdzJ5WFl1bjJPNzg?oc=5",
-    "source": "Digital in Asia",
+    "id": "b0e01c3f36fa",
+    "title": "Healthtech startup Confido Health raises $12.5 million in funding led by Z47 - The Economic Times",
+    "description": "Source: The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTW00UnI0X0VpdzNtcmw3X1B2ZGx5UURqSThGMkFfSGE3OGpwdjFmNE1qSnZXWlhkTTdZSDN5ZlVlRk5RWDN0V1pyTTZZdjE4RXloWjRxWmRtNkFVdVp4TUN0MS1QTnZWT1Q5VjV4b3M4UGxzeExQek9pMUctNUJ1cWVjU3R3ODQtWG40Ujh3SjA4LW82bEJzTDRPZ2Y5bUc1UVcyeEtMUlZyTGphNzNhXzVCMXluVklNYXhYbFkxLVVyc3JFV0NBempyWGhGaERNNnlrTWlpOFVkc1HSAeABQVVfeXFMTW80Q052MlpjQ3lLWjNudS1ESFlyeE14UXRnQ1RYNnYxb1JkYlpSWDFuM1VMNG5WYzFsdGpsYXRWOUVGMExoY01Na21wOEpKUGwzVXJIN3BHbVlfNUdDN3UyVFk0MWdacTNtOTdIQkMxUUozRDljYzhiaWNUXzNwaGRKejNRQXE0NkRQVVRuOWxCR1VpYy1kRnV0Y2piTmE0T0drUmVvc1dMWGtEZW1mUXUwMVViWU5JUmd6OU5QMksxUDVodUV4dWFtMzV1c2hjcW15WkZWS1V4OEFnYmlvWXU?oc=5",
+    "source": "The Economic Times",
     "date": "2026-12-25",
     "category": "tech",
     "tag": "tech",
-    "tag_label": "Telehealth",
+    "tag_label": "Startup",
     "priority": "medium",
-    "subcategory": "telehealth"
+    "subcategory": "startup"
   },
   {
     "id": "52b5190ffc48",
@@ -499,32 +512,6 @@
     "description": "Source: Inc42",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWNGcm00UnJDS2xqbktFWXg4YldUQVQzS0Zfc0RyTE1JYUQ2VGpYMHJObDRLNEljbks3aXpnb0cxYnM3Snh2NWVLOW9HbUljWFhFNG52RFJvZmNaSDFHeHBRUWQzZU05NEEwVUJvSm1CNFRPWXlGVzBRc3diTW1VeWhn?oc=5",
     "source": "Inc42",
-    "date": "2026-12-25",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Startup",
-    "priority": "medium",
-    "subcategory": "startup"
-  },
-  {
-    "id": "17f0f9eb7c73",
-    "title": "List of 2,410 HealthTech SaaS Startups in India & Market Trends (Nov 2026) - Tracxn",
-    "description": "Source: Tracxn",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUWNFUUFkYld5LTNtYkJ2OTI1WW1sZVFUbTh4Z25vYzZOSUxqSWhoV3lKTENteURxYlpjY2w4c3EtOU5Zb0NBVjJTUm9seGNtSDhucDRoSWlIb2V3ODBTOG0tLWdmR3YzS3o0Vk9GTkNKS09JcUxlQW4yVFBsT0g1dEhUdlBZVE9Jb2xWOFFOS3pRR1ZTd2tteTlzWHlEN2pmN1ZvVXI3WkdtN0th?oc=5",
-    "source": "Tracxn",
-    "date": "2026-12-25",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Startup",
-    "priority": "medium",
-    "subcategory": "startup"
-  },
-  {
-    "id": "b0e01c3f36fa",
-    "title": "Healthtech startup Confido Health raises $12.5 million in funding led by Z47 - The Economic Times",
-    "description": "Source: The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTW00UnI0X0VpdzNtcmw3X1B2ZGx5UURqSThGMkFfSGE3OGpwdjFmNE1qSnZXWlhkTTdZSDN5ZlVlRk5RWDN0V1pyTTZZdjE4RXloWjRxWmRtNkFVdVp4TUN0MS1QTnZWT1Q5VjV4b3M4UGxzeExQek9pMUctNUJ1cWVjU3R3ODQtWG40Ujh3SjA4LW82bEJzTDRPZ2Y5bUc1UVcyeEtMUlZyTGphNzNhXzVCMXluVklNYXhYbFkxLVVyc3JFV0NBempyWGhGaERNNnlrTWlpOFVkc1HSAeABQVVfeXFMTW80Q052MlpjQ3lLWjNudS1ESFlyeE14UXRnQ1RYNnYxb1JkYlpSWDFuM1VMNG5WYzFsdGpsYXRWOUVGMExoY01Na21wOEpKUGwzVXJIN3BHbVlfNUdDN3UyVFk0MWdacTNtOTdIQkMxUUozRDljYzhiaWNUXzNwaGRKejNRQXE0NkRQVVRuOWxCR1VpYy1kRnV0Y2piTmE0T0drUmVvc1dMWGtEZW1mUXUwMVViWU5JUmd6OU5QMksxUDVodUV4dWFtMzV1c2hjcW15WkZWS1V4OEFnYmlvWXU?oc=5",
-    "source": "The Economic Times",
     "date": "2026-12-25",
     "category": "tech",
     "tag": "tech",
