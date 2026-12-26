@@ -91,11 +91,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "fe9ee7dd723c",
-    "title": "Mass Surveillance with Artificial Intelligence — A New Determinant of Health? - NEJM",
-    "description": "Source: NEJM",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xaF80MTZaMFBLdEJxMVUxNW9sMElNMHRiMzJPcjBQMDFyQmdfLUY3dVV1Z3RvZExRaWIzM3FZaElONUljSlZsazhaNWgwRmxFSmZBRzJvcmdXeVN4Mnc?oc=5",
-    "source": "NEJM",
+    "id": "03ccce5e1e13",
+    "title": "AMA: Artificial intelligence can augment physicians but don’t call it doctor - American Medical Association | AMA",
+    "description": "Source: American Medical Association | AMA",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMTJBWEM3b2VHTU85Z1NKeXp2cEJvLWJ1MlVoQ1c1YWtXQ0FMU3FNTUFMSHlMTW5xZUNlaTcycmN6RzdGUUkzVW5qVXl5YTlfM3d6NmVTMmJwTzFvUVNMOGhtMVR0MlV3cnppM3BqWi13aXlfdVpMb0lvbmFMYm5pWTRoajhfR1l0ZkNpYVpxejRDaGg5Z3FvRVpESlRTSFZILS13dEtTWVFpQUVDeVBqUHRXQUNDVkU2QnZ5TkpB?oc=5",
+    "source": "American Medical Association | AMA",
     "date": "2026-12-26",
     "category": "tech",
     "tag": "tech",
@@ -104,17 +104,17 @@
     "subcategory": "ai"
   },
   {
-    "id": "608c95dbbbf6",
-    "title": "BHASHINI Showcases Multilingual AI Applications for Healthcare at Global Digital Health Summit 2026 - Press Information Bureau",
-    "description": "Source: Press Information Bureau",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9abjl4MHRpRVlnYjd5anlZTVRnckRieEJsalhUQ3M2MFZJZ0JfSjFJNk5rd1cwallkVFhjNXRSTTlhU1pJbU5MWDVMMVE4YjAzY2pMY3IySFFHVlRrZlI5TjVZZE4tYU9Ka2ZYeHhqUk9XUzZCamlDQW9B?oc=5",
-    "source": "Press Information Bureau",
+    "id": "74914e8a26f6",
+    "title": "Multimodal artificial intelligence agents in healthcare: a scoping review | npj Digital Medicine - Nature",
+    "description": "Source: Nature",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hdUV4NkJ0aGxYWnBLS285TzBqTkJUcU5zTmdDTzVVOTZIODR2ak1FRTJEc1JCNW9DbF83bHpnZ0swLXAxc2l2a1VDSUk0dXBabm1xajA4SjV4TUpmX3lF?oc=5",
+    "source": "Nature",
     "date": "2026-12-26",
     "category": "tech",
     "tag": "tech",
-    "tag_label": "Telehealth",
+    "tag_label": "AI / ML",
     "priority": "medium",
-    "subcategory": "telehealth"
+    "subcategory": "ai"
   },
   {
     "id": "a7b1f7bdb4f2",
@@ -364,19 +364,6 @@
     "subcategory": "genomics"
   },
   {
-    "id": "f5dfc69c58d2",
-    "title": "On the Eve of Doctor's Day, Dr. Jitendra Singh illuminates the practice of precision medicine in the future - Press Information Bureau",
-    "description": "Source: Press Information Bureau",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9PNWNBMXhYUmZiZW9BU3hPVkRLTTZrNktUdUlvZGJoSkNqS3llSVFnYUMzcV9LMkpFODNLY1BTUG1QNkVHQklhaklNQW16ekxjYV9qZHo3SUpMWDRac0pLY3ctd0ZPbm5Y?oc=5",
-    "source": "Press Information Bureau",
-    "date": "2026-12-26",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Genomics",
-    "priority": "medium",
-    "subcategory": "genomics"
-  },
-  {
     "id": "712788389102",
     "title": "GenomeIndia and the Future of Precision Medicine in India - orfonline.org",
     "description": "Source: orfonline.org",
@@ -429,11 +416,24 @@
     "subcategory": "genomics"
   },
   {
-    "id": "62c6476ce6dd",
-    "title": "Apollo Hospitals in Bengaluru completes over 100 robotic-assisted surgeries using da Vinci 5 - The Week",
-    "description": "Source: The Week",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM2ppRVd1MHBOLVlJNkhWbFJkNFVFaWx0RWk5UjNDaEUtOE5fRW1SM3NoOEhSZWh0R3VaNDBIalJwaVBfUXRuNjlha1diekZBYk0zTHVpRG5Va0FEeGMzX09TVHJHdkhBcDhVd3Y2cGpCN3pzQ05PcnhqVDZ6cVZNX3hJUUtKU3pHQWhBMHBZOWlzcC1KQ1ozQXlaanBTUlZyOGhsX09WdEdDT1pXYVFsZjJTQVo4VFpuSGFmZVFzTDRmWXEtOVJkVW9ta0JFa1ZTT1pUS0lJeHJ3VjlWLUNxUEpYVUIxV0dU0gHuAUFVX3lxTE9qMmhJWkM5Vnp4SHRsZy1lSVUxUFc3S2wwU2lKZFRqUHdLdlVreWlhbk1NMUd4blV6Z1pSejU3OXhSMWUxLU1CNUtQUU1TVWZ2WlhNam5DczhLeVE1WTM0cE9Kb2o1cjJfbzNtQ2VkY0h5a1VLMmota2FiYWVmN3daTzc0ejhqREt5cFV1aVlSNkgzeWIwaVFndlAydXViYXBZMlpQQkw1RWRWeHJXbGsyTzktaFloZ0ZHU2pwUzZidEZjSl9tSHItZHJRQ2pYZ2pNNjNVdmxRaEUtT2lyeXZLTzIyTjh3R21vTWhsdVE?oc=5",
-    "source": "The Week",
+    "id": "7483f4bae31a",
+    "title": "India’s Healthcare Research Focus Shifting to Prevention Through Futuristic Strategies at molecular and genetic levels: Dr Jitendra Singh - Press Information Bureau",
+    "description": "Source: Press Information Bureau",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeENjUlJhS0pMQ1Y4czBnOTlRNk4wMHRjcmUycmFEZGZsNmY3SC1KMld0UUE4SS01TkNHVUlYREJrQkhIamFndGk3M3k1bkoyUVlZeVVvbHBvVjcta0dCWDJSSGsySEx1?oc=5",
+    "source": "Press Information Bureau",
+    "date": "2026-12-26",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Genomics",
+    "priority": "medium",
+    "subcategory": "genomics"
+  },
+  {
+    "id": "67066a7418f5",
+    "title": "Apollo Hospitals in Bengaluru completes over 100 robotic-assisted surgeries using da Vinci 5 - TheWire.in",
+    "description": "Source: TheWire.in",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSDg1RGFEWXdRbWRCQkM2OGhMQmhkbVc0SHJ5ZmNVQkRIakJDTEJOemtBZktWbmhucEhTR0w2MVdVUDZtUHJHMGNZZTR5R3Fic1U0SnRrSkE3Ym1lSjdGaVFodC05T3I1Y20zekotVTdHWUU3TTlpdE9DSjRWTWVkbm80c0FhUTJaYVNyQUFDTGU0Mmpxc3ZwT1h2NUdST25pSXJmY1o2U2NzSkVOcG5neTI5QVpPVk94WWRjbTBGTHZsUzFCNnY2M0V1ONIB0AFBVV95cUxORnNybmx1cDNUSUxmR1ZwVElIQkcxWFZOUlhGUXVvZjY1MDFyOWtJT0o2aTA5Ym91STB2VzhDb3R3ai0wb25IclNta1Z2V1R6VmpRSEV2UURpOGNQSjJWTTNXSXhiSEJoaTVVZi13YlJJclN0QUZmaUVPS3VncDNwUmt5dlFiUFFjdXRFelhpYTFEVlBsMXdLazRmOXJUMG1KTV9URDdRdEpSdDh0blVaRXZJakNHZENEVTNGOHVTUEgwdmNabGhMN1d0U2VBQ1hD?oc=5",
+    "source": "TheWire.in",
     "date": "2026-12-26",
     "category": "tech",
     "tag": "tech",
@@ -585,6 +585,19 @@
     "subcategory": "medtech"
   },
   {
+    "id": "bb4f08971fd9",
+    "title": "Wearable Medical Device Market Size & Global Trends 2035 - Market Research Future",
+    "description": "Source: Market Research Future",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWVI5cVFkUHpmeVg4eE4telRPRS01a2xuMmt4YnlZdnZGQ3p0U2lWdU5vTElvVFdsUUtodUktM3oxR0NldWxJX1p4azlaU01mRk82T0FKRjRXOXZxUThGQTFDN2ZQcVYyNTBpQlIzdkpxdUZSbUtFeXg3X2Q5d3MxVHFreVVsQQ?oc=5",
+    "source": "Market Research Future",
+    "date": "2026-12-26",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "MedTech",
+    "priority": "medium",
+    "subcategory": "medtech"
+  },
+  {
     "id": "27636c93f4b8",
     "title": "Wearable Healthcare Devices Market Size, Share, Trends 2036 - Future Market Insights",
     "description": "Source: Future Market Insights",
@@ -603,19 +616,6 @@
     "description": "Source: TheWire.in",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWx5LXZlTlZsb3dZWWlYX2w4emdiSFJxSnhqbXROSU5NQzZqM1duOEU0bjVxTmlfRXNWRXBzenFJNzYtWVJMWEoxNy1rUTRIRUZVTTV5djBBZnBQYUxkcWhLVzY5eEN4N0NORkFLMFB6VmhUSWRpRktIOERGU0JrMEN2ejFXQW00NDBVaU8td25QQjZNVEZQQUtB0gGfAUFVX3lxTE9QR0VpMm9BeHEtZGhHbU1GX1c3NVRTampuMWd1MTV2dG42Z05hM0MwTDEwa3pVVkNDQjNHQVNLWlFzUm9zZlRpSUhVU1Jrbk5TVkpKUHA2eGhmZVdBZGprN2s1OUVrMEpyNDIxUWdrSVJkTzA5M2RmbGFLSVM3VWNNVmNHcmItRFI1a3pjakVVYU5KdFk0aENvUVc1YjZiaw?oc=5",
     "source": "TheWire.in",
-    "date": "2026-12-26",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
-    "id": "e206b371e0f3",
-    "title": "Wearable devices help build healthy habits, but cannot replace doctors - India Today",
-    "description": "Source: India Today",
-    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSmRrc3VrekZBRkFzQ2s3N0MzT19iZFBPSzFfODQ5a1dCQmtFWml4SU8tcnRyZk1MQVQ0S0l2dnRVcHhXOExtbFNmNFhnRUdVeWVtTmRFdVdwaU1JMXlmbGVGc3ZFTGo4UTdqSHB4MThMWUVObjlFcjIwY0RYVGtVdGIxUEVvaHJjRmZzV0lfRTZXQ21FdGR5WHg4Z3NJVUxFbW91dm1vbm0zNDhDM1FpRlRQcFlsUmczWTJocV9mdkhDU0NMY3F0aVln0gHPAUFVX3lxTE85R2pJc25uZWhINTZ1dG1HRDFLVzlLbGxEVDFpSVVnTTMtMkVEd2kyMTRMQ052aFd0NU4yekJjdXBSR2hSX01ZQmIteVREX2VCMG80RkxfalFrZG04ODJTR1JGY2prR3A0WWxLc0xLMDhSX2xJV2RUdHEzM1UtaXZtQ1BNb3RzdS1wcVRMWVJGZWRxS3BMNWlQdHNMT1p0TXh6TVUtZ2pFWU5QakV5ZXhwOE1vSkhxT2MyaXhSU19xX05JdzhlN052T2JkaXRzSQ?oc=5",
-    "source": "India Today",
     "date": "2026-12-26",
     "category": "tech",
     "tag": "tech",
