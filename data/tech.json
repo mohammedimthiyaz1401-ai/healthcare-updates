@@ -91,6 +91,19 @@
     "subcategory": "medtech"
   },
   {
+    "id": "fe9ee7dd723c",
+    "title": "Mass Surveillance with Artificial Intelligence — A New Determinant of Health? - NEJM",
+    "description": "Source: NEJM",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8xaF80MTZaMFBLdEJxMVUxNW9sMElNMHRiMzJPcjBQMDFyQmdfLUY3dVV1Z3RvZExRaWIzM3FZaElONUljSlZsazhaNWgwRmxFSmZBRzJvcmdXeVN4Mnc?oc=5",
+    "source": "NEJM",
+    "date": "2026-12-26",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "AI / ML",
+    "priority": "medium",
+    "subcategory": "ai"
+  },
+  {
     "id": "608c95dbbbf6",
     "title": "BHASHINI Showcases Multilingual AI Applications for Healthcare at Global Digital Health Summit 2026 - Press Information Bureau",
     "description": "Source: Press Information Bureau",
@@ -104,17 +117,17 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "74914e8a26f6",
-    "title": "Multimodal artificial intelligence agents in healthcare: a scoping review | npj Digital Medicine - Nature",
-    "description": "Source: Nature",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hdUV4NkJ0aGxYWnBLS285TzBqTkJUcU5zTmdDTzVVOTZIODR2ak1FRTJEc1JCNW9DbF83bHpnZ0swLXAxc2l2a1VDSUk0dXBabm1xajA4SjV4TUpmX3lF?oc=5",
-    "source": "Nature",
+    "id": "a7b1f7bdb4f2",
+    "title": "Department of Pharmaceuticals Showcases Indian Pharma and MedTech Innovations at IITF 2026 - Press Information Bureau",
+    "description": "Source: Press Information Bureau",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLV2NRdDlFQ2ZKTmtrNTFWc0ZDRzJpM2QtRWYzclV2VldwUWMxN291TmxtY1dDVngzamFnU3RlRVJNUWtHdUIxY1RuVW96LVl3eWRvbEMyZThvYlJrVElDZU9UcnZtZEEz?oc=5",
+    "source": "Press Information Bureau",
     "date": "2026-12-26",
     "category": "tech",
     "tag": "tech",
-    "tag_label": "AI / ML",
+    "tag_label": "MedTech",
     "priority": "medium",
-    "subcategory": "ai"
+    "subcategory": "medtech"
   },
   {
     "id": "df2be03bfcda",
@@ -130,11 +143,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "a7b1f7bdb4f2",
-    "title": "Department of Pharmaceuticals Showcases Indian Pharma and MedTech Innovations at IITF 2026 - Press Information Bureau",
-    "description": "Source: Press Information Bureau",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLV2NRdDlFQ2ZKTmtrNTFWc0ZDRzJpM2QtRWYzclV2VldwUWMxN291TmxtY1dDVngzamFnU3RlRVJNUWtHdUIxY1RuVW96LVl3eWRvbEMyZThvYlJrVElDZU9UcnZtZEEz?oc=5",
-    "source": "Press Information Bureau",
+    "id": "017ea4d04144",
+    "title": "9th Edition of India Medical Device 2026: India's Next MedTech Imperative - IQVIA",
+    "description": "Source: IQVIA",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMEp2eFRrVnphNTFlYnZrNTNiUktWM3hEUExadV9wTXhFVWVTeDc1bkZwdlBlckl1Nm0taGhkWENvUGRmRG9Pc1lCcFhoSGxTRTBzU1dZZFl0OS1JdlpHSUZZa0c0c3pWYVo2bXZRNDlLX1NtZHl1X0JIZzhZaE9qd3pEU2dGVjZ2UFNXUGsyLUVCU1dzUGgxMV9DOVpZdGFWQk1XaFVTR0FRYzlVWXNPVU03dEpLQzVSX09GaXdtTnlkTFRs?oc=5",
+    "source": "IQVIA",
     "date": "2026-12-26",
     "category": "tech",
     "tag": "tech",
@@ -195,24 +208,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "b6382fcb9548",
-    "title": "India, France to deepen cooperation, investment in healthcare, MedTech - Medical Buyer",
-    "description": "Source: Medical Buyer",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTk9TX3llSktSLW9pNkZwYWFfUElacVYwa1I0eWlGME9Kb0hqLUVPVVBKdjg5ZWc1NERWRGtWZ1p0T0NsVWR6SG51Y2xQeF9xUWNLM0J6SHJlaDVUV1JQWW1kNV9lMzZGX1JLVGRNWVE1YXBrNjlFazhqallib0JUU0VvZ0NLSWdaMXVQY2dGdHJlX0FIZEdUZXptQQ?oc=5",
-    "source": "Medical Buyer",
-    "date": "2026-12-26",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
-    "id": "654d08a539f5",
-    "title": "Healthium Medtech Limited signs MoU with Manipal Group of Institutions to strengthen India's future medtech talent and innovation ecosystem - India Technology News",
-    "description": "Source: India Technology News",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOMF9RajlfMWJNN2Y1QUt1enhNZjFKS1JfTlZzZktGakw0bS1EOWxkcmtYY0NlU3ZRTzFVOUJNNzZsZmI1RU1fTERwT2sxVFVqZ21WVmlYTmZnNXRnOUsxSmoyVU9Ec09BREZpY3RoQ1JwQXdxQk5XZ2tiRUhTRG5xNjZYRkVSdE9WM0t6VGl5UzhGVkJ3UTNQaHMtRXMwQk1KUHZFMGVud2d4UkN1ZDB5VkQ4NGotR0gxTUNyaS1CcGJGbDJ2Tlk4bGpUMEx3ZXgwZnhCQW9Cb0ZqeXRVaENjMkZxa2FGVlh1ajBDbk9nR3FvckRaRDhRZFRHeDhwZEE?oc=5",
-    "source": "India Technology News",
+    "id": "580de742576f",
+    "title": "India Medical Device 2026 to spotlight self-reliance, innovation and global partnerships in MedTech sector - DD News",
+    "description": "Source: DD News",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLV9xZ0JfLU13YXBzTTVqX2l6TlBQbklsdjhpY3VFMXYyTjRYLXBwSkFEYUZVdHdtVWxlcFFpRWVIc1l0aVZlY2swNUJqX183Z2RHMkg3T3lsQXZKYlVESHR1M1pqQWJXT2tYV1B3UEJXWjdhUzAwSHNXOUFia3NsUjNWQmJxTWRKeVVNTVRPNG5rOFl3UVNwWE0xcEtfZ2FES2VUUlBCdDRnVlBJZi1NbHBZc2hFR0tQYm9GVllDTjBoeEwteXh4Z2FoVQ?oc=5",
+    "source": "DD News",
     "date": "2026-12-26",
     "category": "tech",
     "tag": "tech",
@@ -494,19 +494,6 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "68e56a21d0aa",
-    "title": "Between October 19 and October 24, 2026, as many as 19 Indian startups from diverse sectors raised over $211 million in funding from investors. These sectors include Logistics, AI, Defencetech, Jewellery, Healthtech, Fashion, Fintech, Spacetech, HRtech, D - Instagram",
-    "description": "Source: Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maERPWk56dWtnc2J1bzVUbzdlNWdDZFFFeXlRLVFnckVEcmNHN1VXaFAzTWdFN1hiLXVJck1BSDdPNl9GWmJRckRzNzl5am15U2c?oc=5",
-    "source": "Instagram",
-    "date": "2026-12-26",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Startup",
-    "priority": "medium",
-    "subcategory": "startup"
-  },
-  {
     "id": "ac6f3b0ff0d3",
     "title": "Healthtech in Asia 2026: The Digital Health Leap - Digital in Asia",
     "description": "Source: Digital in Asia",
@@ -518,6 +505,19 @@
     "tag_label": "Telehealth",
     "priority": "medium",
     "subcategory": "telehealth"
+  },
+  {
+    "id": "68e56a21d0aa",
+    "title": "Between October 19 and October 24, 2026, as many as 19 Indian startups from diverse sectors raised over $211 million in funding from investors. These sectors include Logistics, AI, Defencetech, Jewellery, Healthtech, Fashion, Fintech, Spacetech, HRtech, D - Instagram",
+    "description": "Source: Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maERPWk56dWtnc2J1bzVUbzdlNWdDZFFFeXlRLVFnckVEcmNHN1VXaFAzTWdFN1hiLXVJck1BSDdPNl9GWmJRckRzNzl5am15U2c?oc=5",
+    "source": "Instagram",
+    "date": "2026-12-26",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Startup",
+    "priority": "medium",
+    "subcategory": "startup"
   },
   {
     "id": "52b5190ffc48",
