@@ -26,6 +26,19 @@
     "subcategory": "telehealth"
   },
   {
+    "id": "9ba96f7f6580",
+    "title": "Indian healthcare in 2026: Smarter diagnosis, precision medicine and the challenge of affordable care - Firstpost",
+    "description": "Source: Firstpost",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcjUyWEU1cldUSjFFUzdJQ0lselZGTnlpT1BGbGo0UUlpclR3cDNXZk91MmQwaDNrSTFPYUZOcjVsYlFKbkF0Z2RUUGZPUHJFbTYydHIybDctU2hwLW5hS1FFY0hTZGpPNjhReC1Bbm5SaFJKNC1LN0FiMjdVY1hyMjN4Rnc4M240TllNNmJyZTl6ZHY3dWgzVEs1OEJiWHplQ3p5a0dMTVdTWkZ0Y19uT3Q4dkRTbW9CMEJubWNyZHpPWHpaMTNka2JtdjFCYy1JT2gxRTJHUk5SMnhfS296eXlKb09fUzcwZVHSAe8BQVVfeXFMTWJRTFJ5MGdDWWE3UjNvUkR1UnBXY2htRk0yNERCejNoNUJsUTBOeEpET0pzQW93dmtWSFdoQ1VzcEFqRFFCQWd1dldFcmgzQlFFTWk1Z0hRRWRPT0RJZ0F4VFNzcXVMWnJhOVJTUHhBYXBzekczd195XzRUdGQ1YzQ5SzNWN0YzaFMzbXl4M0NmcElGa25nMVloVTVjcG1Mekw2eGtPdy1jNnpoa010RWxlY21DVjdQVEVCTVFxenZmNENKZ18zTGxrUzI2UHNmVHJlUGZIQUM2WEl0Y2YtckItUEVDRmdkTDZBYmZBeXc?oc=5",
+    "source": "Firstpost",
+    "date": "2026-12-27",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Genomics",
+    "priority": "medium",
+    "subcategory": "genomics"
+  },
+  {
     "id": "be00d44f2f76",
     "title": "Governments across Europe and Central Asia unanimously adopt new vision for AI in health care - World Health Organization (WHO)",
     "description": "Source: World Health Organization (WHO)",
@@ -377,6 +390,19 @@
     "subcategory": "genomics"
   },
   {
+    "id": "7483f4bae31a",
+    "title": "India’s Healthcare Research Focus Shifting to Prevention Through Futuristic Strategies at molecular and genetic levels: Dr Jitendra Singh - Press Information Bureau",
+    "description": "Source: Press Information Bureau",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeENjUlJhS0pMQ1Y4czBnOTlRNk4wMHRjcmUycmFEZGZsNmY3SC1KMld0UUE4SS01TkNHVUlYREJrQkhIamFndGk3M3k1bkoyUVlZeVVvbHBvVjcta0dCWDJSSGsySEx1?oc=5",
+    "source": "Press Information Bureau",
+    "date": "2026-12-27",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Genomics",
+    "priority": "medium",
+    "subcategory": "genomics"
+  },
+  {
     "id": "754da5a01ba6",
     "title": "India Emerging As Global Research Hub For Diabetes, Genomes, Precision Medicine: Dr Jitendra - Daily Excelsior",
     "description": "Source: Daily Excelsior",
@@ -416,30 +442,17 @@
     "subcategory": "genomics"
   },
   {
-    "id": "67066a7418f5",
-    "title": "Apollo Hospitals in Bengaluru completes over 100 robotic-assisted surgeries using da Vinci 5 - TheWire.in",
-    "description": "Source: TheWire.in",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSDg1RGFEWXdRbWRCQkM2OGhMQmhkbVc0SHJ5ZmNVQkRIakJDTEJOemtBZktWbmhucEhTR0w2MVdVUDZtUHJHMGNZZTR5R3Fic1U0SnRrSkE3Ym1lSjdGaVFodC05T3I1Y20zekotVTdHWUU3TTlpdE9DSjRWTWVkbm80c0FhUTJaYVNyQUFDTGU0Mmpxc3ZwT1h2NUdST25pSXJmY1o2U2NzSkVOcG5neTI5QVpPVk94WWRjbTBGTHZsUzFCNnY2M0V1ONIB0AFBVV95cUxORnNybmx1cDNUSUxmR1ZwVElIQkcxWFZOUlhGUXVvZjY1MDFyOWtJT0o2aTA5Ym91STB2VzhDb3R3ai0wb25IclNta1Z2V1R6VmpRSEV2UURpOGNQSjJWTTNXSXhiSEJoaTVVZi13YlJJclN0QUZmaUVPS3VncDNwUmt5dlFiUFFjdXRFelhpYTFEVlBsMXdLazRmOXJUMG1KTV9URDdRdEpSdDh0blVaRXZJakNHZENEVTNGOHVTUEgwdmNabGhMN1d0U2VBQ1hD?oc=5",
-    "source": "TheWire.in",
+    "id": "62c6476ce6dd",
+    "title": "Apollo Hospitals in Bengaluru completes over 100 robotic-assisted surgeries using da Vinci 5 - The Week",
+    "description": "Source: The Week",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM2ppRVd1MHBOLVlJNkhWbFJkNFVFaWx0RWk5UjNDaEUtOE5fRW1SM3NoOEhSZWh0R3VaNDBIalJwaVBfUXRuNjlha1diekZBYk0zTHVpRG5Va0FEeGMzX09TVHJHdkhBcDhVd3Y2cGpCN3pzQ05PcnhqVDZ6cVZNX3hJUUtKU3pHQWhBMHBZOWlzcC1KQ1ozQXlaanBTUlZyOGhsX09WdEdDT1pXYVFsZjJTQVo4VFpuSGFmZVFzTDRmWXEtOVJkVW9ta0JFa1ZTT1pUS0lJeHJ3VjlWLUNxUEpYVUIxV0dU0gHuAUFVX3lxTE9qMmhJWkM5Vnp4SHRsZy1lSVUxUFc3S2wwU2lKZFRqUHdLdlVreWlhbk1NMUd4blV6Z1pSejU3OXhSMWUxLU1CNUtQUU1TVWZ2WlhNam5DczhLeVE1WTM0cE9Kb2o1cjJfbzNtQ2VkY0h5a1VLMmota2FiYWVmN3daTzc0ejhqREt5cFV1aVlSNkgzeWIwaVFndlAydXViYXBZMlpQQkw1RWRWeHJXbGsyTzktaFloZ0ZHU2pwUzZidEZjSl9tSHItZHJRQ2pYZ2pNNjNVdmxRaEUtT2lyeXZLTzIyTjh3R21vTWhsdVE?oc=5",
+    "source": "The Week",
     "date": "2026-12-27",
     "category": "tech",
     "tag": "tech",
     "tag_label": "Robotics",
     "priority": "medium",
     "subcategory": "robotics"
-  },
-  {
-    "id": "be4c31a20d60",
-    "title": "India's HealthTech Funding Report 2026: Investments, Valuations & Emerging Bets - Digital Health News",
-    "description": "Source: Digital Health News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTNseklzUkhieWlTWXM2Q0M3Z0ZYeklIZ054REM4VTRFd19ESlBkSzFsLU9sQ1VZRWdsWkpqbWlZSU9ici04UDFYWEljbmRZVy0weG9yRHdKMnRGeWNiMGFhWnZ2Zk9hejBRekI1WW9Bczd2VVBueTIxSjlvOWRKYXVEZE5Dc0RHcXBVdHcwTDA1Q3BEYTZTd2NHYUxwWjJDc09mT0dNMzFubTlKOHc?oc=5",
-    "source": "Digital Health News",
-    "date": "2026-12-27",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Telehealth",
-    "priority": "medium",
-    "subcategory": "telehealth"
   },
   {
     "id": "e0e664ed1bf1",
@@ -455,24 +468,24 @@
     "subcategory": "startup"
   },
   {
+    "id": "be4c31a20d60",
+    "title": "India's HealthTech Funding Report 2026: Investments, Valuations & Emerging Bets - Digital Health News",
+    "description": "Source: Digital Health News",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTNseklzUkhieWlTWXM2Q0M3Z0ZYeklIZ054REM4VTRFd19ESlBkSzFsLU9sQ1VZRWdsWkpqbWlZSU9ici04UDFYWEljbmRZVy0weG9yRHdKMnRGeWNiMGFhWnZ2Zk9hejBRekI1WW9Bczd2VVBueTIxSjlvOWRKYXVEZE5Dc0RHcXBVdHcwTDA1Q3BEYTZTd2NHYUxwWjJDc09mT0dNMzFubTlKOHc?oc=5",
+    "source": "Digital Health News",
+    "date": "2026-12-27",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Telehealth",
+    "priority": "medium",
+    "subcategory": "telehealth"
+  },
+  {
     "id": "cf27a52234a2",
     "title": "Healthtech startup BioStack raises $9.5M in seed funding round led by Peak XV, others - YourStory.com",
     "description": "Source: YourStory.com",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORUJhQzV5UGZKMHlXSkYtMDdWUDNjS2dEdXJJamdTY0FSTjUwTlh6R3ZTdXUwTDE1U3JNeHlYOHlBTGVyZW9QMlE1clFYeXBtRkhHVXhZRTlTWGNfSnNULXRVN0d4dDdMbVd3eVBjMUp0LUxBcFR0SDEteGJtc3FoSmNSc2luX192SnBrQlcwenFvd0Q2U2NR?oc=5",
     "source": "YourStory.com",
-    "date": "2026-12-27",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Startup",
-    "priority": "medium",
-    "subcategory": "startup"
-  },
-  {
-    "id": "68e56a21d0aa",
-    "title": "Between October 19 and October 24, 2026, as many as 19 Indian startups from diverse sectors raised over $211 million in funding from investors. These sectors include Logistics, AI, Defencetech, Jewellery, Healthtech, Fashion, Fintech, Spacetech, HRtech, D - Instagram",
-    "description": "Source: Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maERPWk56dWtnc2J1bzVUbzdlNWdDZFFFeXlRLVFnckVEcmNHN1VXaFAzTWdFN1hiLXVJck1BSDdPNl9GWmJRckRzNzl5am15U2c?oc=5",
-    "source": "Instagram",
     "date": "2026-12-27",
     "category": "tech",
     "tag": "tech",
@@ -492,6 +505,19 @@
     "tag_label": "Telehealth",
     "priority": "medium",
     "subcategory": "telehealth"
+  },
+  {
+    "id": "68e56a21d0aa",
+    "title": "Between October 19 and October 24, 2026, as many as 19 Indian startups from diverse sectors raised over $211 million in funding from investors. These sectors include Logistics, AI, Defencetech, Jewellery, Healthtech, Fashion, Fintech, Spacetech, HRtech, D - Instagram",
+    "description": "Source: Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maERPWk56dWtnc2J1bzVUbzdlNWdDZFFFeXlRLVFnckVEcmNHN1VXaFAzTWdFN1hiLXVJck1BSDdPNl9GWmJRckRzNzl5am15U2c?oc=5",
+    "source": "Instagram",
+    "date": "2026-12-27",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Startup",
+    "priority": "medium",
+    "subcategory": "startup"
   },
   {
     "id": "52b5190ffc48",
@@ -559,11 +585,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "bb4f08971fd9",
-    "title": "Wearable Medical Device Market Size & Global Trends 2035 - Market Research Future",
-    "description": "Source: Market Research Future",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWVI5cVFkUHpmeVg4eE4telRPRS01a2xuMmt4YnlZdnZGQ3p0U2lWdU5vTElvVFdsUUtodUktM3oxR0NldWxJX1p4azlaU01mRk82T0FKRjRXOXZxUThGQTFDN2ZQcVYyNTBpQlIzdkpxdUZSbUtFeXg3X2Q5d3MxVHFreVVsQQ?oc=5",
-    "source": "Market Research Future",
+    "id": "27636c93f4b8",
+    "title": "Wearable Healthcare Devices Market Size, Share, Trends 2036 - Future Market Insights",
+    "description": "Source: Future Market Insights",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX1lNV1dBUnNKZkVkaXVDMUN5b2xZcTFnaGJvV2t6S1JST2xzZFJfNHAzaHFwM1dOTk9oQ1N1ZDFZaEc2ZkJTVmlXMXRWVV80cEdiYXhQakg5UEE3eXI3bnM5N2hVSlVXUVJlVzFBNDZaenBDaVNyU3gzT3NJMnJSdXF4N2c2UQ?oc=5",
+    "source": "Future Market Insights",
     "date": "2026-12-27",
     "category": "tech",
     "tag": "tech",
@@ -572,11 +598,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "27636c93f4b8",
-    "title": "Wearable Healthcare Devices Market Size, Share, Trends 2036 - Future Market Insights",
-    "description": "Source: Future Market Insights",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX1lNV1dBUnNKZkVkaXVDMUN5b2xZcTFnaGJvV2t6S1JST2xzZFJfNHAzaHFwM1dOTk9oQ1N1ZDFZaEc2ZkJTVmlXMXRWVV80cEdiYXhQakg5UEE3eXI3bnM5N2hVSlVXUVJlVzFBNDZaenBDaVNyU3gzT3NJMnJSdXF4N2c2UQ?oc=5",
-    "source": "Future Market Insights",
+    "id": "bb4f08971fd9",
+    "title": "Wearable Medical Device Market Size & Global Trends 2035 - Market Research Future",
+    "description": "Source: Market Research Future",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWVI5cVFkUHpmeVg4eE4telRPRS01a2xuMmt4YnlZdnZGQ3p0U2lWdU5vTElvVFdsUUtodUktM3oxR0NldWxJX1p4azlaU01mRk82T0FKRjRXOXZxUThGQTFDN2ZQcVYyNTBpQlIzdkpxdUZSbUtFeXg3X2Q5d3MxVHFreVVsQQ?oc=5",
+    "source": "Market Research Future",
     "date": "2026-12-27",
     "category": "tech",
     "tag": "tech",
