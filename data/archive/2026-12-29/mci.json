@@ -1,0 +1,50 @@
+[
+  {
+    "id": "nmc_overview",
+    "title": "National Medical Commission (NMC) - Replaced MCI in 2020",
+    "description": "NMC is the regulatory body for medical education and practice in India. Replaced the Medical Council of India through the NMC Act, 2019. Key functions: medical education regulation, doctor registration, ethical standards.",
+    "url": "https://www.nmc.org.in/",
+    "source": "NMC India",
+    "date": "2026-12-29",
+    "category": "mci",
+    "tag": "mci",
+    "tag_label": "NMC",
+    "priority": "medium"
+  },
+  {
+    "id": "nmc_registration",
+    "title": "NMC Doctor Registration - Online Registration Portal",
+    "description": "All medical practitioners must register with NMC. Online registration available at nmc.org.in. Includes primary registration, additional qualification, and state medical council registration.",
+    "url": "https://www.nmc.org.in/",
+    "source": "NMC India",
+    "date": "2026-12-29",
+    "category": "mci",
+    "tag": "mci",
+    "tag_label": "NMC",
+    "priority": "medium"
+  },
+  {
+    "id": "nmc_ethics",
+    "title": "NMC Ethics Committee - Professional Standards & Medical Ethics",
+    "description": "NMC Ethics Committee handles complaints against medical practitioners, sets ethical standards for medical profession in India.",
+    "url": "https://www.nmc.org.in/",
+    "source": "NMC India",
+    "date": "2026-12-29",
+    "category": "mci",
+    "tag": "mci",
+    "tag_label": "NMC",
+    "priority": "low"
+  },
+  {
+    "id": "mci_old_regulations",
+    "title": "MCI Legacy - Graduate Medical Education Regulations",
+    "description": "Previous MCI regulations still partially in effect. Covers MBBS curriculum, PG medical education standards, medical college recognition requirements.",
+    "url": "https://www.mciindia.org/",
+    "source": "MCI Portal",
+    "date": "2026-12-29",
+    "category": "mci",
+    "tag": "mci",
+    "tag_label": "MCI",
+    "priority": "low"
+  }
+]

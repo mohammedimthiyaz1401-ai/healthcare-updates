@@ -1,0 +1,62 @@
+[
+  {
+    "id": "9a823112fbcd",
+    "title": "Kerala BJP faces intense backlash over FB post ‘celebrating' Jayakumar’s passing",
+    "description": "BJP leader posts a video of him bursting crackers after news broke of Jayakumar’s hospitalisation. Political condemnation of the post prompts Keralam Chief Minister to order a police investigation and the BJP to suspend him from the party’s primary membership. Leaders across the political aisle, inc",
+    "url": "https://www.thehindu.com/news/national/kerala/kerala-bjp-faces-intense-backlash-over-fb-post-celebratingjayakumars-passing/article71864878.ece",
+    "source": "The Hindu Health",
+    "date": "2026-12-29",
+    "category": "regulations",
+    "tag": "regulation",
+    "tag_label": "Regulation",
+    "priority": "medium"
+  },
+  {
+    "id": "reg_clinical_establishments",
+    "title": "Clinical Establishments (Registration & Regulation) Act, 2010",
+    "description": "Mandatory registration of all clinical establishments. Standards for infrastructure, staffing, and patient care. Applicable across India including Telangana.",
+    "url": "https://clinical establishments.gov.in/",
+    "source": "MoHFW India",
+    "date": "2026-12-29",
+    "category": "regulations",
+    "tag": "regulation",
+    "tag_label": "Regulation",
+    "priority": "medium"
+  },
+  {
+    "id": "reg_mbp_act",
+    "title": "Medical Termination of Pregnancy (Amendment) Act, 2021",
+    "description": "Expanded access to safe abortion services. Increased gestation limit from 20 to 24 weeks for special categories. Made provision for medical termination.",
+    "url": "https://www.nmc.org.in/",
+    "source": "NMC India",
+    "date": "2026-12-29",
+    "category": "regulations",
+    "tag": "regulation",
+    "tag_label": "Regulation",
+    "priority": "medium"
+  },
+  {
+    "id": "reg_pharma_act",
+    "title": "Drugs and Cosmetics Act, 1940 - Recent Amendments",
+    "description": "Governs import, manufacture, distribution, and sale of drugs and cosmetics in India. Regular amendments for new drug approvals and safety.",
+    "url": "https://cdsco.gov.in/",
+    "source": "CDSCO India",
+    "date": "2026-12-29",
+    "category": "regulations",
+    "tag": "regulation",
+    "tag_label": "Regulation",
+    "priority": "low"
+  },
+  {
+    "id": "reg_ndps",
+    "title": "Narcotic Drugs and Psychotropic Substances Act, 1985",
+    "description": "Regulates controlled substances. Important for hospitals and pharmacies handling narcotic drugs for medical purposes.",
+    "url": "https://www.narcoticsindia.nic.in/",
+    "source": "Govt of India",
+    "date": "2026-12-29",
+    "category": "regulations",
+    "tag": "regulation",
+    "tag_label": "Regulation",
+    "priority": "low"
+  }
+]
