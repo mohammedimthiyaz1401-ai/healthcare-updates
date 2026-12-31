@@ -1,5 +1,18 @@
 [
   {
+    "id": "da7e4744329e",
+    "title": "Dalal Street's 2026 story: An 11-year winning run ends as investors look to recovery",
+    "description": "Indian equities ended 2026 lower for the first time in eleven years, despite a year-end rebound. Sensex and Nifty declined amid geopolitical tensions, higher crude prices, foreign investor outflows, inflation and artificial intelligence concerns. Pharmaceuticals and healthcare gained, while informat",
+    "url": "https://timesofindia.indiatimes.com/business/india-business/sensex-nifty-end-2026-in-red-after-first-annual-fall-in-11-years-what-drove-markets-and-what-lies-ahead/articleshow/137200339.cms",
+    "source": "Times Health",
+    "date": "2026-12-31",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "AI / ML",
+    "priority": "medium",
+    "subcategory": "ai"
+  },
+  {
     "id": "46a127556503",
     "title": "Ayushman Bharat Expansion to Bengal, HPV Vaccination Drive Among Health Ministry's 2026 Achievements - Digital Health News",
     "description": "Source: Digital Health News",
@@ -11,19 +24,6 @@
     "tag_label": "Telehealth",
     "priority": "medium",
     "subcategory": "telehealth"
-  },
-  {
-    "id": "bd25afd65534",
-    "title": "Union Minister J P Nadda releases Knowledge Paper on ‘AI in MedTech: Revolutionizing Healthcare Through Artificial Intelligence’ - Press Information Bureau",
-    "description": "Source: Press Information Bureau",
-    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWQlcwUXFLMEE4c1lMcWRXVk1ORDBIMVhRcHZaem9Mb0E1WDFYUHJ1RmhIZFN3YXVORnNDWElOODFaX0I2M0tFVFpKSk9FNnpPMFd4TlZrYTctbHJLX2hReEpudTlaeHhyalNBNWpqUWRBcUg3YnZGWTNn?oc=5",
-    "source": "Press Information Bureau",
-    "date": "2026-12-31",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
   },
   {
     "id": "be00d44f2f76",
@@ -39,43 +39,17 @@
     "subcategory": "ai"
   },
   {
-    "id": "55f0b40fd9a1",
-    "title": "Patient factors in medical artificial intelligence: a systematic review - Nature",
-    "description": "Source: Nature",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wUk5zMnlsbERDdW9TMGJzYUQ5LTVHcmdzTnFzNlFXODBBODJKVkNVN05VTVZTQk9jeXhJano3amI1VHZuVzdtcXJTMGZRUWxGTXZZR0Q4UE1qMDllMzFN?oc=5",
-    "source": "Nature",
+    "id": "608c95dbbbf6",
+    "title": "BHASHINI Showcases Multilingual AI Applications for Healthcare at Global Digital Health Summit 2026 - Press Information Bureau",
+    "description": "Source: Press Information Bureau",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9abjl4MHRpRVlnYjd5anlZTVRnckRieEJsalhUQ3M2MFZJZ0JfSjFJNk5rd1cwallkVFhjNXRSTTlhU1pJbU5MWDVMMVE4YjAzY2pMY3IySFFHVlRrZlI5TjVZZE4tYU9Ka2ZYeHhqUk9XUzZCamlDQW9B?oc=5",
+    "source": "Press Information Bureau",
     "date": "2026-12-31",
     "category": "tech",
     "tag": "tech",
-    "tag_label": "AI / ML",
+    "tag_label": "Telehealth",
     "priority": "medium",
-    "subcategory": "ai"
-  },
-  {
-    "id": "dc09198c2b85",
-    "title": "Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study - The Lancet",
-    "description": "Source: The Lancet",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaDFvOXRqQTVxSzR5eGhzaXBtbTBESllpZ2JBckl4WmZqNHZJdmg0VkljZ2txdnhRSmR4cnladUhIdlBaT2VXYVRXVXlmMWpjcDZDcjhCaXRWck9jc3pnZ3BRR3FsMUNiYXRsSGU0dzgzTUxpTUlfTmxjanN5Mkc0UGdBWkZVLWJNNXJB?oc=5",
-    "source": "The Lancet",
-    "date": "2026-12-31",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "AI / ML",
-    "priority": "medium",
-    "subcategory": "ai"
-  },
-  {
-    "id": "734ff1483db7",
-    "title": "Artificial intelligence and liability in health systems across the WHO European region: policy brief - Frontiers",
-    "description": "Source: Frontiers",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanBUeTB1WEVSLTRVWDhfUUlFQTBZMGE1YVRxWXVSdjhuaWlyX1lQRE1MYWRfaUxIZjEzaWl1TFZJR2ctSDVlMW10dDZFMF84T1RZMHY3d3NJU2RER19MNGlNeFRMdE11LU12R2RVN3g3enBGbEI2SUtKcllCYnA0QTZCMlRpZW01V3FMLXlSN0pyaWVmcnc0?oc=5",
-    "source": "Frontiers",
-    "date": "2026-12-31",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "AI / ML",
-    "priority": "medium",
-    "subcategory": "ai"
+    "subcategory": "telehealth"
   },
   {
     "id": "a7b1f7bdb4f2",
@@ -83,19 +57,6 @@
     "description": "Source: Press Information Bureau",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBLV2NRdDlFQ2ZKTmtrNTFWc0ZDRzJpM2QtRWYzclV2VldwUWMxN291TmxtY1dDVngzamFnU3RlRVJNUWtHdUIxY1RuVW96LVl3eWRvbEMyZThvYlJrVElDZU9UcnZtZEEz?oc=5",
     "source": "Press Information Bureau",
-    "date": "2026-12-31",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
-    "id": "017ea4d04144",
-    "title": "9th Edition of India Medical Device 2026: India's Next MedTech Imperative - IQVIA",
-    "description": "Source: IQVIA",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMEp2eFRrVnphNTFlYnZrNTNiUktWM3hEUExadV9wTXhFVWVTeDc1bkZwdlBlckl1Nm0taGhkWENvUGRmRG9Pc1lCcFhoSGxTRTBzU1dZZFl0OS1JdlpHSUZZa0c0c3pWYVo2bXZRNDlLX1NtZHl1X0JIZzhZaE9qd3pEU2dGVjZ2UFNXUGsyLUVCU1dzUGgxMV9DOVpZdGFWQk1XaFVTR0FRYzlVWXNPVU03dEpLQzVSX09GaXdtTnlkTFRs?oc=5",
-    "source": "IQVIA",
     "date": "2026-12-31",
     "category": "tech",
     "tag": "tech",
@@ -130,11 +91,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "4fdf6d2dbee8",
-    "title": "WHIF 2026 Opens at AMTZ with Global MedTech Expo - Machine Maker",
-    "description": "Source: Machine Maker",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWpKUDZCZFlTTmdmUjZMLXc2RllIQkpjT01Wb0tUQzhFQmI3LUpfZmUxLXFBeDk1QS1aN2MzdnJyRy1iRjdmcnBPdV9QbUZ1cFlyTW9VZ0xYd185MFNjbkNmNmJ6RENQbkVLZDd3YTVYVk9qWnluSmVoYnZycXJGUmVrbzZiZXZzMXc?oc=5",
-    "source": "Machine Maker",
+    "id": "017ea4d04144",
+    "title": "9th Edition of India Medical Device 2026: India's Next MedTech Imperative - IQVIA",
+    "description": "Source: IQVIA",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMEp2eFRrVnphNTFlYnZrNTNiUktWM3hEUExadV9wTXhFVWVTeDc1bkZwdlBlckl1Nm0taGhkWENvUGRmRG9Pc1lCcFhoSGxTRTBzU1dZZFl0OS1JdlpHSUZZa0c0c3pWYVo2bXZRNDlLX1NtZHl1X0JIZzhZaE9qd3pEU2dGVjZ2UFNXUGsyLUVCU1dzUGgxMV9DOVpZdGFWQk1XaFVTR0FRYzlVWXNPVU03dEpLQzVSX09GaXdtTnlkTFRs?oc=5",
+    "source": "IQVIA",
     "date": "2026-12-31",
     "category": "tech",
     "tag": "tech",
@@ -156,11 +117,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "e2c7d6f0428c",
-    "title": "Fourth edition of WHIF 2026 ushers landmark world forum at AMTZ Medtech Zone, Vizag - Pharmabiz.com",
-    "description": "Source: Pharmabiz.com",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xbGhSTHliZEZ4bXpYRmNfTUJHTWRmWjRHNTFoa2pScWFvT3p3clhTaFc2dFRvLUgxZGNRRnVwM2MwdU1DWDh6UTEybTBBT2s1NXF6b1pjeEpZYmRtNlk5bnlKZEtDejhSRVdR?oc=5",
-    "source": "Pharmabiz.com",
+    "id": "4fdf6d2dbee8",
+    "title": "WHIF 2026 Opens at AMTZ with Global MedTech Expo - Machine Maker",
+    "description": "Source: Machine Maker",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSWpKUDZCZFlTTmdmUjZMLXc2RllIQkpjT01Wb0tUQzhFQmI3LUpfZmUxLXFBeDk1QS1aN2MzdnJyRy1iRjdmcnBPdV9QbUZ1cFlyTW9VZ0xYd185MFNjbkNmNmJ6RENQbkVLZDd3YTVYVk9qWnluSmVoYnZycXJGUmVrbzZiZXZzMXc?oc=5",
+    "source": "Machine Maker",
     "date": "2026-12-31",
     "category": "tech",
     "tag": "tech",
@@ -169,11 +130,11 @@
     "subcategory": "medtech"
   },
   {
-    "id": "580de742576f",
-    "title": "India Medical Device 2026 to spotlight self-reliance, innovation and global partnerships in MedTech sector - DD News",
-    "description": "Source: DD News",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLV9xZ0JfLU13YXBzTTVqX2l6TlBQbklsdjhpY3VFMXYyTjRYLXBwSkFEYUZVdHdtVWxlcFFpRWVIc1l0aVZlY2swNUJqX183Z2RHMkg3T3lsQXZKYlVESHR1M1pqQWJXT2tYV1B3UEJXWjdhUzAwSHNXOUFia3NsUjNWQmJxTWRKeVVNTVRPNG5rOFl3UVNwWE0xcEtfZ2FES2VUUlBCdDRnVlBJZi1NbHBZc2hFR0tQYm9GVllDTjBoeEwteXh4Z2FoVQ?oc=5",
-    "source": "DD News",
+    "id": "b6382fcb9548",
+    "title": "India, France to deepen cooperation, investment in healthcare, MedTech - Medical Buyer",
+    "description": "Source: Medical Buyer",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTk9TX3llSktSLW9pNkZwYWFfUElacVYwa1I0eWlGME9Kb0hqLUVPVVBKdjg5ZWc1NERWRGtWZ1p0T0NsVWR6SG51Y2xQeF9xUWNLM0J6SHJlaDVUV1JQWW1kNV9lMzZGX1JLVGRNWVE1YXBrNjlFazhqallib0JUU0VvZ0NLSWdaMXVQY2dGdHJlX0FIZEdUZXptQQ?oc=5",
+    "source": "Medical Buyer",
     "date": "2026-12-31",
     "category": "tech",
     "tag": "tech",
@@ -182,10 +143,10 @@
     "subcategory": "medtech"
   },
   {
-    "id": "cb0084409522",
-    "title": "Union Minister J. P. Nadda to address India Medical Device 2026 - Press Information Bureau",
+    "id": "a92138627211",
+    "title": "Union Minister J P Nadda releases Knowledge Paper on ‘AI in MedTech: Revolutionizing Healthcare Through Artificial Intelligence’ - Press Information Bureau",
     "description": "Source: Press Information Bureau",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZLVhGQkZETjNqYXA3emNRUEMxcmxzUUJneHJsalFvYTdNNllrbk1kSGNFdGU0RmNOc0E3WEhQczN3MmJqYWgtM2pWZVczWHhGZlpnLWxZMW1xTUc3ZkUyTVBtU25kSTJw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBWQlcwUXFLMEE4c1lMcWRXVk1ORDBIMVhRcHZaem9Mb0E1WDFYUHJ1RmhIZFN3YXVORnNDWElOODFaX0I2M0tFVFpKSk9FNnpPMFd4TlZrYTctbHJLX2hReEpudTlaeHhyalNBNWpqUWRBcUg3YnZGWTNn?oc=5",
     "source": "Press Information Bureau",
     "date": "2026-12-31",
     "category": "tech",
@@ -299,11 +260,11 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "52462abe539f",
-    "title": "Telehealth Market Forecast & Telemedicine Market Size by 2031 - Telehealth.org",
-    "description": "Source: Telehealth.org",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYk5SQ1BEd1BOamI4ZHFlRW5aYlpsaUI2QjBLOHhibFVlWDA1akU1ZldYWnQzTEtBWlEtMEpnRmNTWV9ud0tyRUFfWGJ4N2FCYlVUaklYNGg3R0R5NTlRMFkzOGduYVRQTXZ5YTBubm1KbnZoVlNQSThZcVNlelhodF85M3Bkd0h0T01PME1wVFFzT0tqZTNOdXdsUXpyRE1wbU9McDJzMkdXN1FJYS1sZWVB?oc=5",
-    "source": "Telehealth.org",
+    "id": "4c6467f20d23",
+    "title": "LegitScript Healthcare Merchant Certification Now Recognized by Google for Telemedicine Providers in Spain - Business Wire",
+    "description": "Source: Business Wire",
+    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZll1QWUxeko3MVJHemctb3l3M0FfNDFMd2g4UzFvMXkwNlNsOWZWV0hyTXMxLVVxVmUyQ3IxRDlvNUFXU0J2VkxDWHVoTGhJajF6ckllelRWRzg5cVdsUmdVRXM3Z0hUeXNIbWVfSnQ2QnYxTy1MMzNkbmRlb2Q5QVRLMDlfWkVNeHI2TTJ6cWgtbUFVdmNzVDRSSE9sYlJncmpDT3MyaGtLUTRLSkRZWjE0eXVYSkFxb3ltMUY0TXRsUXpfRHVza0w1bU9vaEdxemlLZGl0WHc4ZW9wNHQ5RHJfWEJ2QkR0QmFZMWxkSk12T0lRaXc?oc=5",
+    "source": "Business Wire",
     "date": "2026-12-31",
     "category": "tech",
     "tag": "tech",
@@ -403,11 +364,11 @@
     "subcategory": "genomics"
   },
   {
-    "id": "ac6c29b8bf89",
-    "title": "Articulus Surgical Unveils Pulsar, its Indigenous Modular Surgical Robotic System at ASICON 2026 - DNA India",
-    "description": "Source: DNA India",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX3hXbWttZ0hjR3daOUNYVXVMeTlVZUJnMTU1a2xVcHhvdHZWU0lIWUJaWjVMWXJqVTZTaVFBdjBFVU9UOEUtcVRZYlhxOEhZYlB2b2hSMlU3WHJvX3daWnJya2RnZEc4d2pzeFV0OEllNExCaWdGbmVFN29tbTZ4d3gwSGgwcjZPNU5UYWRqb09zbkZDa2ltcXU5dGlSUnRUVDVVS3pGTG9tV1dKWGNSZ01hb1JoVHQwMUVkQ19NU1hrQlBaSVktVXNXY1V1dDAxUXpPdnBfMHR6YXZT0gHiAUFVX3lxTFAzQm1ocXEyX2ZGN0liZTJnZ3lTQzQ4dnhlVUxfdjBvN1lQNnJVOVRHLXg1dmN3VVF5a3BDeHpiNHc1MmNhTkE4SFRkeVhRZnY1NWJZdFZfcjVfTE04R0lkYk04NUZMdTdKVk40Q1FoTHZULTJQM0J2VHdqeTZLTWp5Q3FKemgzTWNTdG5LTlFpandOX2FkRVNrT25HREVJXzlMSmRDNFlUU0puMHFhVXg4aU5seXZQaXRqenlWd2pDaExCQlVLOXptY1NRdTdwT1ExZTdmelZ0eHQzVTZ3dWRZbHc?oc=5",
-    "source": "DNA India",
+    "id": "3050bb55dce0",
+    "title": "Articulus Surgical Unveils Pulsar, its Indigenous Modular Surgical Robotic System at ASICON 2026 - Business Standard",
+    "description": "Source: Business Standard",
+    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZkY3dkR0Qm5pLWQxdFRyRXpvRFcyc1lYLXBzRDhZcnh0NzA5bmUyQTVhZVdyaGZEM2hzWlMyYUpxV1BUR2ZGTS1IOTBDVi1yS3ZfUkRUV1JNWGtRaUpLT1VidHR3endNTzNfUmtTd1d3eTZYLTlXYmk4Qm10Sjh1VTU4QndYbG1VZXZJdnJ2U2dJOWgzU0s5MElpVGItVktZTmU4c1JTVFlqdUZHdER4ZEE3TmdBUnl1dUY2UDl0amttTElXNzEzSXV0TW1SSkFhS3JiV3FnYnJMLURtSlYxVTVIMlVXYllweUVuYS14c2laWFVYUFpVYzhSUlQ1d1VOWnA5RWo2UdIBjAJBVV95cUxPQ2MyNnFUQjB5ODVrMWNFV2ZJZGNGQjNEa2Fpb2hJekZZRkpPejRVa1lJWDNMaWV5Y243WmJkdmJwQkI4US1WUEFjTnhsSUNhWTZmdDNzUTc4ajdjQ2FSMEwzcUVXR044dzhUelE0dlNMTlZ2UHNLU1RCTzlRa0I3SmZXUkJPYlUydENPanFUVmNRRVdnSnBlZXpPT2hSTUMwcFBqNjEzWUlLLVRYOHJGWmxzSkJLMDd1eGJHUjJNUmlnNDUyd19nY1ZoWDJPVmgzOTRvLUh0TFRZRUFBb19Ba0lxd21tUjRrMnlEb2Q5WmxnM2RyQldiWVFJSUxvM3JZUXgxVVI1Vk03bHA2?oc=5",
+    "source": "Business Standard",
     "date": "2026-12-31",
     "category": "tech",
     "tag": "tech",
@@ -416,11 +377,11 @@
     "subcategory": "robotics"
   },
   {
-    "id": "3050bb55dce0",
-    "title": "Articulus Surgical Unveils Pulsar, its Indigenous Modular Surgical Robotic System at ASICON 2026 - Business Standard",
-    "description": "Source: Business Standard",
-    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOZkY3dkR0Qm5pLWQxdFRyRXpvRFcyc1lYLXBzRDhZcnh0NzA5bmUyQTVhZVdyaGZEM2hzWlMyYUpxV1BUR2ZGTS1IOTBDVi1yS3ZfUkRUV1JNWGtRaUpLT1VidHR3endNTzNfUmtTd1d3eTZYLTlXYmk4Qm10Sjh1VTU4QndYbG1VZXZJdnJ2U2dJOWgzU0s5MElpVGItVktZTmU4c1JTVFlqdUZHdER4ZEE3TmdBUnl1dUY2UDl0amttTElXNzEzSXV0TW1SSkFhS3JiV3FnYnJMLURtSlYxVTVIMlVXYllweUVuYS14c2laWFVYUFpVYzhSUlQ1d1VOWnA5RWo2UdIBjAJBVV95cUxPQ2MyNnFUQjB5ODVrMWNFV2ZJZGNGQjNEa2Fpb2hJekZZRkpPejRVa1lJWDNMaWV5Y243WmJkdmJwQkI4US1WUEFjTnhsSUNhWTZmdDNzUTc4ajdjQ2FSMEwzcUVXR044dzhUelE0dlNMTlZ2UHNLU1RCTzlRa0I3SmZXUkJPYlUydENPanFUVmNRRVdnSnBlZXpPT2hSTUMwcFBqNjEzWUlLLVRYOHJGWmxzSkJLMDd1eGJHUjJNUmlnNDUyd19nY1ZoWDJPVmgzOTRvLUh0TFRZRUFBb19Ba0lxd21tUjRrMnlEb2Q5WmxnM2RyQldiWVFJSUxvM3JZUXgxVVI1Vk03bHA2?oc=5",
-    "source": "Business Standard",
+    "id": "ac6c29b8bf89",
+    "title": "Articulus Surgical Unveils Pulsar, its Indigenous Modular Surgical Robotic System at ASICON 2026 - DNA India",
+    "description": "Source: DNA India",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX3hXbWttZ0hjR3daOUNYVXVMeTlVZUJnMTU1a2xVcHhvdHZWU0lIWUJaWjVMWXJqVTZTaVFBdjBFVU9UOEUtcVRZYlhxOEhZYlB2b2hSMlU3WHJvX3daWnJya2RnZEc4d2pzeFV0OEllNExCaWdGbmVFN29tbTZ4d3gwSGgwcjZPNU5UYWRqb09zbkZDa2ltcXU5dGlSUnRUVDVVS3pGTG9tV1dKWGNSZ01hb1JoVHQwMUVkQ19NU1hrQlBaSVktVXNXY1V1dDAxUXpPdnBfMHR6YXZT0gHiAUFVX3lxTFAzQm1ocXEyX2ZGN0liZTJnZ3lTQzQ4dnhlVUxfdjBvN1lQNnJVOVRHLXg1dmN3VVF5a3BDeHpiNHc1MmNhTkE4SFRkeVhRZnY1NWJZdFZfcjVfTE04R0lkYk04NUZMdTdKVk40Q1FoTHZULTJQM0J2VHdqeTZLTWp5Q3FKemgzTWNTdG5LTlFpandOX2FkRVNrT25HREVJXzlMSmRDNFlUU0puMHFhVXg4aU5seXZQaXRqenlWd2pDaExCQlVLOXptY1NRdTdwT1ExZTdmelZ0eHQzVTZ3dWRZbHc?oc=5",
+    "source": "DNA India",
     "date": "2026-12-31",
     "category": "tech",
     "tag": "tech",
@@ -455,19 +416,6 @@
     "subcategory": "robotics"
   },
   {
-    "id": "dedfe48daafa",
-    "title": "India Accelerates Surgical Robotics Adoption as Intuitive Surgical and SS Innovations Plan Major Investments - The Indian Practitioner",
-    "description": "Source: The Indian Practitioner",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSnhkeWpvTzNtU1BhUWNTYnp4ZjBwN0JoUHFxdjRWWXdXTWU3QWNOcUttYWhpOUtzRmlKdkxONHhJdjU0QWNfbi1KbzhnVEYwQ09WTGpEOWphdG1iZ3Qxd25YX1piNXV5bW81S2s5QjNzMnM5ZDk5dGlUQUtyX2pvUy11dUQ2VldEWEhHRVRuelhRRzE1cG82Y1cwS0EtcFRTX2U1Wkx0S1M5Nk44RjVZVVpkNlJoQ1BCb2l1NFRLN2t6Ynhjc2k5dHJfcjFDNWVfMndTekxWYmwtRTA?oc=5",
-    "source": "The Indian Practitioner",
-    "date": "2026-12-31",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Robotics",
-    "priority": "medium",
-    "subcategory": "robotics"
-  },
-  {
     "id": "62c6476ce6dd",
     "title": "Apollo Hospitals in Bengaluru completes over 100 robotic-assisted surgeries using da Vinci 5 - The Week",
     "description": "Source: The Week",
@@ -481,10 +429,23 @@
     "subcategory": "robotics"
   },
   {
-    "id": "6bc6a8dabc7a",
-    "title": "India's HealthTech Year in Review 2026: Startup Launches, Funding, Partnerships & Innovation Bets - Digital Health News",
+    "id": "dedfe48daafa",
+    "title": "India Accelerates Surgical Robotics Adoption as Intuitive Surgical and SS Innovations Plan Major Investments - The Indian Practitioner",
+    "description": "Source: The Indian Practitioner",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSnhkeWpvTzNtU1BhUWNTYnp4ZjBwN0JoUHFxdjRWWXdXTWU3QWNOcUttYWhpOUtzRmlKdkxONHhJdjU0QWNfbi1KbzhnVEYwQ09WTGpEOWphdG1iZ3Qxd25YX1piNXV5bW81S2s5QjNzMnM5ZDk5dGlUQUtyX2pvUy11dUQ2VldEWEhHRVRuelhRRzE1cG82Y1cwS0EtcFRTX2U1Wkx0S1M5Nk44RjVZVVpkNlJoQ1BCb2l1NFRLN2t6Ynhjc2k5dHJfcjFDNWVfMndTekxWYmwtRTA?oc=5",
+    "source": "The Indian Practitioner",
+    "date": "2026-12-31",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Robotics",
+    "priority": "medium",
+    "subcategory": "robotics"
+  },
+  {
+    "id": "be4c31a20d60",
+    "title": "India's HealthTech Funding Report 2026: Investments, Valuations & Emerging Bets - Digital Health News",
     "description": "Source: Digital Health News",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2lpbWVaeDRza3FUdHAtZVdYOEZacFJvQXg1R2IyaGNmdGNIenB1cnR5TVdYM05NMmxUcXRfUFlBeU5MYXRmTVAxZ2xsVmM2QU1TeEVSdHdQTmtoQkprNFpBNl9pY29OTDVSRGZiZm5TdmpjZUxQN21SQTZPTVIzQnJZYURqMTkyODBRZW9ueDFmY1hvX1NPWmdIbW1HcjRSN1RfV1RXTlVDYkFpNDlWTThWMm8xZG1GWVJYOUd2d1FaWEFw?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTNseklzUkhieWlTWXM2Q0M3Z0ZYeklIZ054REM4VTRFd19ESlBkSzFsLU9sQ1VZRWdsWkpqbWlZSU9ici04UDFYWEljbmRZVy0weG9yRHdKMnRGeWNiMGFhWnZ2Zk9hejBRekI1WW9Bczd2VVBueTIxSjlvOWRKYXVEZE5Dc0RHcXBVdHcwTDA1Q3BEYTZTd2NHYUxwWjJDc09mT0dNMzFubTlKOHc?oc=5",
     "source": "Digital Health News",
     "date": "2026-12-31",
     "category": "tech",
@@ -520,11 +481,11 @@
     "subcategory": "startup"
   },
   {
-    "id": "be4c31a20d60",
-    "title": "India's HealthTech Funding Report 2026: Investments, Valuations & Emerging Bets - Digital Health News",
-    "description": "Source: Digital Health News",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTTNseklzUkhieWlTWXM2Q0M3Z0ZYeklIZ054REM4VTRFd19ESlBkSzFsLU9sQ1VZRWdsWkpqbWlZSU9ici04UDFYWEljbmRZVy0weG9yRHdKMnRGeWNiMGFhWnZ2Zk9hejBRekI1WW9Bczd2VVBueTIxSjlvOWRKYXVEZE5Dc0RHcXBVdHcwTDA1Q3BEYTZTd2NHYUxwWjJDc09mT0dNMzFubTlKOHc?oc=5",
-    "source": "Digital Health News",
+    "id": "ac6f3b0ff0d3",
+    "title": "Healthtech in Asia 2026: The Digital Health Leap - Digital in Asia",
+    "description": "Source: Digital in Asia",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GOW5Ub2xtYkM2d1lITU1vWUJmSWpjR2EwS1F0ME1wandtNEh2OGRBZVpMc2VuVDUtam1obVhiUWJhYUtxck1kWDFtcGJxOG9MdzJ5WFl1bjJPNzg?oc=5",
+    "source": "Digital in Asia",
     "date": "2026-12-31",
     "category": "tech",
     "tag": "tech",
@@ -533,11 +494,11 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "68e56a21d0aa",
-    "title": "Between October 19 and October 24, 2026, as many as 19 Indian startups from diverse sectors raised over $211 million in funding from investors. These sectors include Logistics, AI, Defencetech, Jewellery, Healthtech, Fashion, Fintech, Spacetech, HRtech, D - Instagram",
-    "description": "Source: Instagram",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maERPWk56dWtnc2J1bzVUbzdlNWdDZFFFeXlRLVFnckVEcmNHN1VXaFAzTWdFN1hiLXVJck1BSDdPNl9GWmJRckRzNzl5am15U2c?oc=5",
-    "source": "Instagram",
+    "id": "52b5190ffc48",
+    "title": "Top 30 Funded Healthtech Startups In Bengaluru (2026) - Inc42",
+    "description": "Source: Inc42",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbWNGcm00UnJDS2xqbktFWXg4YldUQVQzS0Zfc0RyTE1JYUQ2VGpYMHJObDRLNEljbks3aXpnb0cxYnM3Snh2NWVLOW9HbUljWFhFNG52RFJvZmNaSDFHeHBRUWQzZU05NEEwVUJvSm1CNFRPWXlGVzBRc3diTW1VeWhn?oc=5",
+    "source": "Inc42",
     "date": "2026-12-31",
     "category": "tech",
     "tag": "tech",
@@ -546,17 +507,17 @@
     "subcategory": "startup"
   },
   {
-    "id": "b0e01c3f36fa",
-    "title": "Healthtech startup Confido Health raises $12.5 million in funding led by Z47 - The Economic Times",
-    "description": "Source: The Economic Times",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTW00UnI0X0VpdzNtcmw3X1B2ZGx5UURqSThGMkFfSGE3OGpwdjFmNE1qSnZXWlhkTTdZSDN5ZlVlRk5RWDN0V1pyTTZZdjE4RXloWjRxWmRtNkFVdVp4TUN0MS1QTnZWT1Q5VjV4b3M4UGxzeExQek9pMUctNUJ1cWVjU3R3ODQtWG40Ujh3SjA4LW82bEJzTDRPZ2Y5bUc1UVcyeEtMUlZyTGphNzNhXzVCMXluVklNYXhYbFkxLVVyc3JFV0NBempyWGhGaERNNnlrTWlpOFVkc1HSAeABQVVfeXFMTW80Q052MlpjQ3lLWjNudS1ESFlyeE14UXRnQ1RYNnYxb1JkYlpSWDFuM1VMNG5WYzFsdGpsYXRWOUVGMExoY01Na21wOEpKUGwzVXJIN3BHbVlfNUdDN3UyVFk0MWdacTNtOTdIQkMxUUozRDljYzhiaWNUXzNwaGRKejNRQXE0NkRQVVRuOWxCR1VpYy1kRnV0Y2piTmE0T0drUmVvc1dMWGtEZW1mUXUwMVViWU5JUmd6OU5QMksxUDVodUV4dWFtMzV1c2hjcW15WkZWS1V4OEFnYmlvWXU?oc=5",
-    "source": "The Economic Times",
+    "id": "6bc6a8dabc7a",
+    "title": "India's HealthTech Year in Review 2026: Startup Launches, Funding, Partnerships & Innovation Bets - Digital Health News",
+    "description": "Source: Digital Health News",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOX2lpbWVaeDRza3FUdHAtZVdYOEZacFJvQXg1R2IyaGNmdGNIenB1cnR5TVdYM05NMmxUcXRfUFlBeU5MYXRmTVAxZ2xsVmM2QU1TeEVSdHdQTmtoQkprNFpBNl9pY29OTDVSRGZiZm5TdmpjZUxQN21SQTZPTVIzQnJZYURqMTkyODBRZW9ueDFmY1hvX1NPWmdIbW1HcjRSN1RfV1RXTlVDYkFpNDlWTThWMm8xZG1GWVJYOUd2d1FaWEFw?oc=5",
+    "source": "Digital Health News",
     "date": "2026-12-31",
     "category": "tech",
     "tag": "tech",
-    "tag_label": "Startup",
+    "tag_label": "Telehealth",
     "priority": "medium",
-    "subcategory": "startup"
+    "subcategory": "telehealth"
   },
   {
     "id": "f8661a7cb74b",
