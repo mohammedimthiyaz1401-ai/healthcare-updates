@@ -24,18 +24,6 @@
     "priority": "high"
   },
   {
-    "id": "80689cc26c27",
-    "title": "NMC moves to allow for-profit medical colleges; MCI had made similar proposal in 2017 - The Times of India",
-    "description": "Source: The Times of India",
-    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZWJ4cndJYVJDWnFiYWQ1X3NuVmIzRFh6dmUyUU9TMV9pVzNuUTRHSFREWklSMGtoNk9WM2hhV1ZJU2RLcno4YTRJYTVRbzBac1ZGNVRHV0NMMEFfZk1sdjhHekpabWNLQ3ZPSHpvSTdxRW80YklSZEIzcER6NkdGNVZvbllMS2RqTkt6SWhxY21KekZWdFNnWlpiNG51SWsyRllJcGFSd21lcmV1M0lXRWR1RDhxLUpNdS1LTGxwaTMtdmNwWDByRGVhMNIB0AFBVV95cUxNTnFSM1B1OTFBT1QzZVZMdjhwcGYtT29yaW40V1R0VnYydDVWNzBSOEFvVl9CWHpVQnNJdEdKbEs4WEUzblBBVi1iZ3hkVWhkWXhIRmFZUFY1a1NpcjhtbkdEcEpOckZGdm9UdzFCNFl6S2Jxekd6ZHFkejJiTFJNWHRwQUIzMVJlUE00eVllTW1GWmVlOV9yTUFRY1JKWklVLWJPMUp2T256OHhVWFZQOEtOc0xuSGhFR1ZMem9SdzZ5Tks2VmllSGtWN3pPSE40?oc=5",
-    "source": "The Times of India",
-    "date": "2026-12-31",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "high"
-  },
-  {
     "id": "c8dc24c2fcc3",
     "title": "No more ‘half-baked doctors’: NMC scraps 2-year PG medical diplomas; seats will go to MD, MS - Careers360",
     "description": "Source: Careers360",
@@ -65,6 +53,18 @@
     "description": "Source: Education Times",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOUW9fRUZZVTZDMDJPeU90Q1UxTm9xdk9uc29TOW9Yal9Nb0k3Rmk2MHpwdUFWNnhQMUQxNVBMMGE5SGtHWGVVelRJVnF5TGVBMGx3ZWJwU0NTRWpMWTJTMXdSU2w4am1vcVZIOGFFZlFLRTF1T1puMFBOYWtGYjBxZ0k3TTFkLVFQZEdKSHg5OGRXaGpfSFM0OVY1MFc2Y3BpeVF6ZWdNT2dmVWR6cjJfZWFkcUIxRXFXc3lOUTBaMDl4WC1FT0stSkFWRGdMTXFUWEY0eG5mY2RnajVrT2lsTF9uOXU4Zk1oWkYtbEVn?oc=5",
     "source": "Education Times",
+    "date": "2026-12-31",
+    "category": "mci",
+    "tag": "mci",
+    "tag_label": "NMC",
+    "priority": "high"
+  },
+  {
+    "id": "80689cc26c27",
+    "title": "NMC moves to allow for-profit medical colleges; MCI had made similar proposal in 2017 - The Times of India",
+    "description": "Source: The Times of India",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZWJ4cndJYVJDWnFiYWQ1X3NuVmIzRFh6dmUyUU9TMV9pVzNuUTRHSFREWklSMGtoNk9WM2hhV1ZJU2RLcno4YTRJYTVRbzBac1ZGNVRHV0NMMEFfZk1sdjhHekpabWNLQ3ZPSHpvSTdxRW80YklSZEIzcER6NkdGNVZvbllMS2RqTkt6SWhxY21KekZWdFNnWlpiNG51SWsyRllJcGFSd21lcmV1M0lXRWR1RDhxLUpNdS1LTGxwaTMtdmNwWDByRGVhMNIB0AFBVV95cUxNTnFSM1B1OTFBT1QzZVZMdjhwcGYtT29yaW40V1R0VnYydDVWNzBSOEFvVl9CWHpVQnNJdEdKbEs4WEUzblBBVi1iZ3hkVWhkWXhIRmFZUFY1a1NpcjhtbkdEcEpOckZGdm9UdzFCNFl6S2Jxekd6ZHFkejJiTFJNWHRwQUIzMVJlUE00eVllTW1GWmVlOV9yTUFRY1JKWklVLWJPMUp2T256OHhVWFZQOEtOc0xuSGhFR1ZMem9SdzZ5Tks2VmllSGtWN3pPSE40?oc=5",
+    "source": "The Times of India",
     "date": "2026-12-31",
     "category": "mci",
     "tag": "mci",
@@ -108,42 +108,6 @@
     "priority": "high"
   },
   {
-    "id": "0dcc651ca457",
-    "title": "NMC Proposal on Faculty Age 75: What Doctors Must Know - OC Academy",
-    "description": "Source: OC Academy",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOXdnZkgyN29rQ1FIYThKRlNDcTB5Z2hVdkMxcml6aERLYXFER3E4dXNNc2RFalZfQ0V0TnJiSlVJN2R1UDRqclZoR0lvaDJoQ3pMRElFWWs5SEZWVFJUTUVFU0JOXzJkOVVsNTd4Uy1zQnBmdzNoYmtZSFJyQ3NxRQ?oc=5",
-    "source": "OC Academy",
-    "date": "2026-12-31",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "high"
-  },
-  {
-    "id": "a2cf866eab5a",
-    "title": "NMC directs medical colleges to ensure inclusive, accessible learning for persons with benchmark disabilities - The New Indian Express",
-    "description": "Source: The New Indian Express",
-    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQ3ZuNEdwaTI0RnZ2MnJQbjFfbk03QUdWSHljby1hZ0dLQUVNM2VELXJpOHh6eVFrblhOWm1ZZzNMaU51dERMVy1qV19iYmFFNUdtMU1QZFZoN3c5Vl9GYkNzRlMzSUNmWUZKcTZmeHdGV0piU0swTDJINU4xd25ISGZmenppQ3M4WHZhU3FlQ0RkcjF6c1FiekxoQXNpaWE0T2JJSEJFRmJpZGhtMmRHUWFTZnplSnBDNW8zd0FRM2xqdVl3OFJKZXlaVjVmc1pFRTllbFpjcmh3Rzk2OUNNRjllVEROcVJYU3RLeExGejHSAf4BQVVfeXFMT1VwZHdZUEVHdjJSWFhiNkIzTkpTc2JyWVNzSnZzVE0zd3M5REFGVGtWZFNQZVI4SDkwODB6UEVQWUhjY09sRElDWkhSVU02TVN3SzdJRTczd1ZGbXJ6VzdlR1dCR1JWZXNJQk1qNTVFdjV6Q0RpcU9xZ0o3Y3ZqN0ZiY3pHcWJqMUppZXljVng5UVNybl9GRmlpbzduQUpuSGJMZ3h2ZFBFUXRyZnJkSGxyeHBLUU9KaW1CWl9mUzBuOWxqQ0tlWlZhUjRCWEtUUEh2ZDJJNldISjZKZkxNTGY4Umx5dkg5enAwNkRZcTBqR3RiMUpwamV3WVVKVXc?oc=5",
-    "source": "The New Indian Express",
-    "date": "2026-12-31",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "high"
-  },
-  {
-    "id": "d6d6846e5669",
-    "title": "NMC proposes easing licensing rules for foreign medical graduates; DGHS approves stipend parity at five i - The Times of India",
-    "description": "Source: The Times of India",
-    "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQMUdCTExRQzd3RW1WVkxJVEdoVWlxdVZCZF9acWdxczhKQlRkT05ZaU1GN1VGRlRPMDFjOWxlWWE1dmEtcDcyMUR5bXdhUi1HVUJKWDE0Wm5taGotMFRPRzZPcFJWeUh3OUFoRWpJOTZ6Tmp0NjJDalc4Ql9peGlwMUMxa19zSS1UVm5RMmZ6d2F0cjhoVllvdS1hMC1TWXNmaXVOQ3ZPbzQ2T2plUjN0NUN2NWZpZ28wVmxsS2ZfWmJjS3lWTnBRaWh2ZUpzQlgxYVp5WVdIbXBWSUMzNm5UdUdxaUxWWm9EVHM1Z1VqM3MyTTNoOTZMbDM3MHRfemdyOE5kR1h0ZHpDRGRBWG9rVnNpTTN5OTBuLXfSAZ8CQVVfeXFMTUcyQ28xaG8xU3J6U3RYTHVpVU0xUGQ2NjhXNE9XWnZ0MTk3RzFYOVBqX3BpdFgzdDdyRTVMcThhalRKaTlxU1VxUWNla200S3lOaTdyemUyQVc2WmI3R2ktcnlzNUs1Ri1CeVdndV91OHVOTlVNc2RRU1BmVmVxVEJva3JpOVBsN1poVF9wcElGVGczYW9XRk5uLUdJYW1JbGVkYm5DOTZleXY3eGFwMVljNkpiNWdoSTNGcjNhQkdVT2NNNkFQZnFFTE9PMTBOWVRhem01LVdaeWJmZEFkMzJYZUY5YUhXUkNVZlBmRjVTSVVtM3E0V1RLZW5qMXZxbGFrX3otZE1raVFKb1JzN21vdGhXUzNiVTdlNy1ib2M?oc=5",
-    "source": "The Times of India",
-    "date": "2026-12-31",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "high"
-  },
-  {
     "id": "9a97e7380a6b",
     "title": "National Medical Commission proposes centralising powers to chairman, secretary over autonomous bodies - The New Indian Express",
     "description": "Source: The New Indian Express",
@@ -168,6 +132,18 @@
     "priority": "medium"
   },
   {
+    "id": "705d1134a3a0",
+    "title": "Nagaland Medical Council publishes list of registered allopa - Eastern Mirror",
+    "description": "Source: Eastern Mirror",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcWVwVVB1dFJJZXkwelhhcFZnM21mSmk4czFvRzAwSmt1Njllazk2Z2gxSF9MaHNucUJBSDk2OVpWN1JmT1JzSzJVWGRkY01QTVltcFNVelpTMmtockk3QlpQbkZQNUZpR29uNkVUdmFiSDJjbC1RZzBLcVZXajhmQm5HbVhNRy05akVMbThyLXFXelJvamhOZzF1aEhoNTllMUVzYTA4NWFGeF95eXI2czB0RDBPLTIzbmlxWEJNQnNxQQ?oc=5",
+    "source": "Eastern Mirror",
+    "date": "2026-12-31",
+    "category": "mci",
+    "tag": "mci",
+    "tag_label": "NMC",
+    "priority": "medium"
+  },
+  {
     "id": "f1a86b071ace",
     "title": "Who is eligible to appear in NEET PG 2026? Check complete criteria - Medical Dialogues",
     "description": "Source: Medical Dialogues",
@@ -185,66 +161,6 @@
     "description": "Source: ETV Bharat",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNVB2Tm1FWXV0bjlVOXZNckxaYU50T0o2d1pfeld5b01oNTA4LUltakxuSXlvR1pDTVV6bDA4ZERhSnVqQjNmUldwTEdnZG5VRjBXXzJRQnZUZ1MtNk5zaFlFUzJQakxhc2lPdUJ6RTdaX0NHSGxmaUZFSWJqRU02NmtuaERKWWtaRkExNkJweEx4SEozckI3VTkzWExxT2VGZHRqMEVBMGpNa05FdGE1ak5IXzFvc3dRVEd4cGhEbFhHUS1zTndQcnFpTzh4ZVBqV2tyVlZNR0hTWDVmTnFtNU9qT3FTV18y0gHuAUFVX3lxTE53b01lUFVWQjJWaEZMMjBIeVNpMmZDUU5udFlCV1Y5RUEyVlM1eGIyU0E5MzZqY1JxTG1PYTN2cEgtVzRmVXJEZHlqdkRqNndxVEhpUnhPQjBlRHlMMzNDOFBETmRncWd0Y3BfM2FkQVhCa1ZYLXVudmV6M2tpc3JwUmxNTDF6aW5BVnRVTVJBRmtjSjdMQnVnaDF3OVVMVk53S3ZPVm1Ha09WUnJzeE51RXZtZHJOUGM3Mzl2S2EyeXFjcjdiUXdtbm9kYmRIQ1hvb1NHRDRXSlQzY0dCS2pvS0pUbzQ3dkxUbWR2SFE?oc=5",
     "source": "ETV Bharat",
-    "date": "2026-12-31",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "medium"
-  },
-  {
-    "id": "e135fb880f0a",
-    "title": "MCC NEET PG 2026 Round 3 Counselling Registration Starts; Apply for MD, MS Admission @mcc.nic.in - Shiksha.com",
-    "description": "Source: Shiksha.com",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNHhJT084V0VHVGRnbklnaDFBVElVdXYtQUR1Sy0zeXN6eDZPZ29UY3d6Wm9hbDNzRDFGa1FHSnpKQkczeEhzVUtPZWxEUHpmZkJYSVdDVVVPdWFreHNqZUFyUzdrOVVpNGhQZnpKTktCMV9kZ25pYUtLRmo5TkN6SzFRWHpTdjVrUWM3YURHcXdIbXc3d0pBWFFta3lINFZGTU1JWldlWFpVODhKU19BN0ZfTkM4T3FMQlhaWmRUNDRyWlNxUmQ3bG5TQnhuYjJVaS1DTjN1T0NWb2dHWUdLYXl5ekxWUDc2eXF0RzRWWnNON2M?oc=5",
-    "source": "Shiksha.com",
-    "date": "2026-12-31",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "medium"
-  },
-  {
-    "id": "edb932246514",
-    "title": "NEET PG Counselling 2026: NTRUHS invites applications for management quota seats, Rs 3 lakh security... - Medical Dialogues",
-    "description": "Source: Medical Dialogues",
-    "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNVzUyWmhQal9uSFI3UURXQ2o3emVoNkFxdVRlZ2dYZFBUWVdCRGZpMXJmWU9wcUpoQU1OZzNWdWFsQVJpR3Y1dzRHR3VlRk94UXV3RDhZT1IwS3doSzRBUTIwU3l6b3B3MUlhcnZJVXl2LWZSUTM5WXc0NXZMQ050YlpmaHEzdFhvem9kS1RLcnpueDhHenZneV9JWFRWbUVJcElKWlc2X0VITkNHeVNZOE54VjFiaExvR0hHS2lqd29JWENUY21FM1dRbjU5b1lJNUsyMkhiUjlERmsxLUlQTmpRUmdpc2UwaXJ1cWNjTHd4aFVjMGpYOFk3aWFlakpFd3dkdHpnNkFWSEoxQzM1dlNPWEdXcE8xMHRqcFFUSF_SAaYCQVVfeXFMUHdNdUpGYWNjdkM1bnBQbWFIWnN3V2VraG5IanBFVzNMV3pIS0J5MzFCcEdyNUZUZGV5YnhwUDRZalhDcFo1cElJTmFqQzlaRHVDVHpiaHpNT2RKaFVZX0lnWnpCTXE4Ynk3X0lkdjdOREl3MndqeWd5dXU2bEhGLUhtYlN4ZGdBN1ZwdE55QTNwalF2WndQX3dfclVCS0piU3FHZVQ4b0N3M0EtWjBpOEtVSU5KNUEyZm1SNlJEVFc3VTVpeFVCYXRZclp6OUNkQU1UejFmOGF0T191VWZNM3pXXzRBZExwMGg4ZThnVkRydW5HMEtWY1VMbE1JdFdFUmJxaWsyY3lsa0lacWMyYm1aTl94RndaMkpHUlpyX1RtbVJucEhn?oc=5",
-    "source": "Medical Dialogues",
-    "date": "2026-12-31",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "medium"
-  },
-  {
-    "id": "0496dd35e5dc",
-    "title": "Delhi HC directs Centre to consider additional seat holdings in NEET-PG 2026 counselling before Round 3 - https://www.indiagazette.com/",
-    "description": "Source: https://www.indiagazette.com/",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbUJmZFNtZHg4eUJTRDkzM01zRjctX0RpUVZBZk91MmF0dWhGaWlJWTF0LWFDcWVHel9sX0tVclAtdFZRUjItVzFhUVhEX2huZEFwVWxEckIzNnpNVUk5dGg3TzFuV0lpSFFKbURmZEJoSVIwbEtVQ25Zam0tM3kwY3dsX1Y1RDR0UFpBS1hQcUZnMGR6Mmk0a01JX1NqMndmNHNDRFNWV0RrZGFFZE13OW5SZ2xqUHZXSU41UmpBbUFVZWo2a1hFTGhkLUpXbUx4Y2xWQkZoSnY4NjRnOXZVVw?oc=5",
-    "source": "https://www.indiagazette.com/",
-    "date": "2026-12-31",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "medium"
-  },
-  {
-    "id": "00d45f05dfdd",
-    "title": "Maharashtra NEET PG Counselling 2026: Institutional-level round scrapped, all admissions online - Careers360",
-    "description": "Source: Careers360",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZk5pM2Z6QUE5RUpBR1daYlFZY2FxYW5QYkh6UENZVmJwXzdfM3JiTTF6VlY4eVlPMkRBZ2NQenJBbWJaUTNxLVQ0WVQ0cEdmaXhjeU1GU293UExUMEJwa0VralExT21xTU1mR2REelMxVy1DOE15QVhhX1BSYjNyX0FXVVdJM3RSRTZLMm0tRHhhR0RJbXVSck80YUVscGQwRjROQXNYcXl0VWFNVzI4MTM2d2ZLM3hqNDg5ZHI2WllYcG9JVWZkYVZmT21sVzdsb3B3OdIB2gFBVV95cUxOcUhyMWkzNUVnNDZERnFIWWRWMUdPYzVWQzJPb19uZlBKQUVybThUTWVhR2xLaXFLLTZiMGhRNjBuNHExVHhIdmlmUnlpLXBIMTc2cXFsWVo1b0hfeTFCMnFmMG03VDVpMDdUVlQxdzV4U0dKSzh6NkpmUktvRW5PMWhfRWZ4QlM1Sl9hMWo3YWpWQy0yNVVNQXJfcWhsbkFtOUp2dXJpdDF3OGRxTVZUdlI1XzdWNGZHMExSbTVLQ3Fqd3F4eDZDN3hRMnpkQjEtVkdla2JHLVpBQQ?oc=5",
-    "source": "Careers360",
-    "date": "2026-12-31",
-    "category": "mci",
-    "tag": "mci",
-    "tag_label": "NMC",
-    "priority": "medium"
-  },
-  {
-    "id": "083faf437648",
-    "title": "NEET Counselling 2026: 5 Seat Allotment Rules Every Aspirant Must Know - Jagran Josh",
-    "description": "Source: Jagran Josh",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ01fMEFDMEZEdVg4T1lsS0psc1ZzaVJkTUJUMUZKMVpWTjdNak45cHM0b0huU21sdFM4LUprODJnR2JOS19NTlFLME4wWVQ3bjNKeV9XZ2tLTkJvbXpRR2dGN3JtS1NaMVpqZlBYVWQxMV9rWm1tTFhaOGd6ZGZIVGdQUkRSdE9sME45U3pOWXE1NFVjUGpnR252VFZBZHR2OWZaUnFKUks5SU1UVEhBN2dMMW9pMm9ZbEHSAcABQVVfeXFMTkt0WFo4eGNjTjU1dF9fVmVFZmlqaVRuUWpsNTJ5bHlKcDNNeXZ5ZXh6TllHa3pHdW5MNUtCYUFtOGpkMHdTU08xV2RKNkJqSHRHZkl2dTlUb3dLX01iYnZBeG96RXJ6aTZXeWFOa1VJdHRMUmhaSkJKNUlxeUx5N1dDa2ZQdEtaRE44X3JtakFxRDc2aFZVOWstNm1uTHh1MG9ZeFhrcnJ6TU1sZjViSTUxcVR3X0Z1by1wZmpTMGxT?oc=5",
-    "source": "Jagran Josh",
     "date": "2026-12-31",
     "category": "mci",
     "tag": "mci",
