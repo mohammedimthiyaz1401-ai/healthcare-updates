@@ -1,29 +1,5 @@
 [
   {
-    "id": "b58831570759",
-    "title": "12 test positive for scrub typhus in Odisha's Malkangiri",
-    "description": "Chief District Medical and Public Health Officer Manas Ranjan Panda said blood samples from 126 patients suffering from fever were tested last month, of which 12 tested positive.",
-    "url": "https://www.thehindu.com/sci-tech/health/12-test-positive-for-scrub-typhus-in-odishas-malkangiri/article71879883.ece",
-    "source": "The Hindu Health",
-    "date": "2027-01-01",
-    "category": "central",
-    "tag": "central",
-    "tag_label": "National",
-    "priority": "medium"
-  },
-  {
-    "id": "2e2a325ecfd3",
-    "title": "IMA threatens nationwide strike over Maharashtra move to register CCMP-trained Homeopaths - The Times of India",
-    "description": "Source: The Times of India",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPUGhhMi0wTUcxY211QjJjT21aTDhLMUwwUXpJS3dWOTNoRHNTRUpEbkRwQzRmd1hDRlE0c25CUkhMVW5IMGZOQzRkVmhlQlNfb3B3WmhKSUtoLXpaTmZzampnRWhmLXVYUmJYejAxLWhfTFFYZ2xoeXVPaVBsX2RCbnhmZWhjZE41SWhoZG5wTDZSc1EyQU4wRTh2bGpvVjllZmVOSEs5MHRQY29qUXBYTnQ5Rlo0SjVXclJvSkw0eEdJQXI4cDVYWjBFYW54a3lPckJib0JmMXhyOEF6U2lDWlVpMmtsM3dVN2xXdmhn0gHzAUFVX3lxTE9wZFNkZm1Ib0Z2ZWdMa25lblZtRXNvRWh6WXdCQ2hyTVV3WmtUTHlkZTJWRnRNU2NLUlhGb1NraDB4d0trT2x4ZDY3QU9Cb2JWcjRmWnlMVF9YaFVOWnNIMmdyV2pnX3A5TjhYcjdiT1BNRmhENGpGMXJSdmFrdzZlUEVnM0lkODNMdnhyUWw3bzItRkw4TGh6ajZic2RlY21BVUFrdWxuSmJjTGp1Q2llN3JPbDRFdFNNbzhtU0NuWVVOY1h0aXhsY2JWckRReFROUzVpR1JvTTJ2d3VBRHZtc2VWZWJRd2RlRlNiTk44b0I3VQ?oc=5",
-    "source": "The Times of India",
-    "date": "2027-01-01",
-    "category": "central",
-    "tag": "central",
-    "tag_label": "National",
-    "priority": "medium"
-  },
-  {
     "id": "34a5f2089051",
     "title": "Medical breakthroughs and mounting health burdens: How India navigated healthcare in 2026 - The South First",
     "description": "Source: The South First",
@@ -60,6 +36,18 @@
     "priority": "medium"
   },
   {
+    "id": "aa86c07e8f5b",
+    "title": "Medical and Wellness Tourism in India - www.pib.gov.in",
+    "description": "Source: www.pib.gov.in",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wZ2FBY2k2a0I4c1IzTS10WDR6M1J1YjY3ZEJSWmRMQWlYOUdWcDR5ZWdDRTVUbjgxOW9mdElTaEdhMGkyNUktUXVIRk1Jay0yeER6eV9kUEp0bUNNQnh0am9XNzBtV0hw?oc=5",
+    "source": "www.pib.gov.in",
+    "date": "2027-01-01",
+    "category": "central",
+    "tag": "central",
+    "tag_label": "National",
+    "priority": "medium"
+  },
+  {
     "id": "ac181c233cc6",
     "title": "Life Sciences And Healthcare Newsletter | July 2026 - Legal 500",
     "description": "Source: Legal 500",
@@ -72,11 +60,35 @@
     "priority": "medium"
   },
   {
+    "id": "3e146fb06eb1",
+    "title": "GDHS 2026 to focus on AI implementation across healthcare - expresshealthcare.in",
+    "description": "Source: expresshealthcare.in",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkF5NzBpRE9pLUNhNldQNnAydXljZ241bm9WX3ZtOTRDMW5wdXBiZ3laNGdONnZPelhSdjUzWUd3ajZYbmk5cWl6YlVsellxNUYxYTh5SE5pOTRZbm50RFlLX3c4RlR5aDBwZGFhY29DMEw4Z1g3TVlad3hvOTB1SmhicVQtMFFOTnFlZExNeU1ySmw1T1BTMzRSdWRqUXp5TG55ZkZB?oc=5",
+    "source": "expresshealthcare.in",
+    "date": "2027-01-01",
+    "category": "central",
+    "tag": "central",
+    "tag_label": "National",
+    "priority": "medium"
+  },
+  {
     "id": "2b06b40a22f2",
     "title": "Life Sciences And Healthcare Newsletter | July 2026 - Legal 500",
     "description": "Source: Legal 500",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONWFTenBYY0xxcjBlLUF2bTN4Njg0N18wNU1EUDhHdVNFT2wxdm5vZ2VaRGdaenlkcWt1RTJzXzBYcTZYaGNKYWxycEY0S2FqQnFmZUVXLUZfN0lwUl84TmpuMWI3TjJ2RUNCLWtBUW8zcEFxQklUWEpwY0hRWHFfeExaSVZNZE5qZ1dZS1k2TGFsOElwMThkRVM1YVBIUGpjekJXU3FqdFNCOF8xVGQyeEh6MzVIOW8xZVNwaWtjNXc5bVpldTE4NE1DcHBuUQ?oc=5",
     "source": "Legal 500",
+    "date": "2027-01-01",
+    "category": "central",
+    "tag": "central",
+    "tag_label": "National",
+    "priority": "medium"
+  },
+  {
+    "id": "638ed7c4a2a7",
+    "title": "BCI bars unapproved law colleges from admitting students for 2026-27, says no further extension will be granted - ANI News",
+    "description": "Source: ANI News",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOQUZMZzRHYjVleWdUN0gySlpzV1p6MWVBNWN5SkRGMk5qT0l1a0ctQ0FpMmRfb1pIaTZDWFBpMHU2TTlKbzEwOGNXdHItNS1xUzJucU5uckZBWkFMME9RRS1sN2pmeGNLLXEyQktVRDJ4LWk2UGRFdXFoby1CODA4d09iejdISTZqNHhKWHNnMlgyQVE3U19RU1RmMTRmUXBnRkF3M2NDaWZnV0VHLTgxQU5SVjJGaTFQMUhvSlhHTW84TnFJZXB0YllyYTJQR2RDZ3dDeXFEVldCTVA2UGlCaVg0VEFlM09nSzhydk4xMGpCOHJqSm51a1ZCUFltRTU5MVI5UTVR?oc=5",
+    "source": "ANI News",
     "date": "2027-01-01",
     "category": "central",
     "tag": "central",
@@ -312,11 +324,11 @@
     "priority": "medium"
   },
   {
-    "id": "d32a9b83170e",
-    "title": "Would You Let A Robot Operate On You? AI Is Raising Difficult Questions For Indian Patients - News18",
-    "description": "Source: News18",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZ0w1ano2dmx5S09aQzZnY2dPWmktekxqaVhQVzNnOWNnUUNiNHB1THpqUVlMS3lnRm12bG0wRUIwOTJtcl9hTkZQd0FHTFZVOU8yNlV1UDRJaGtRem9EYVBYTzdIV2VHSC1JbVZyTUJFMmRqQVVFNnlmYXpWOWZQcnRnSEpHV2RaMndaRHc0bms2WGlWcTY0UXlsd2FIZm1sTEN2dkc3T1RSRkVTNWx6NVhkQW41eFVEc1ZXZ3BjMm1UWGhRMlRielVXTWM2c1I5eGNSNFZGLXlhbUlaTUdVM0J30gHnAUFVX3lxTE16dGtpLXBaYjdJd1ZzOTE3cy0yN3IxV09jV01Ga3UxVGlmdlB1Yl9faFZueVdCenAzdDRvVjlMWC1xZXBOenZpVGU4bEpoVjdBa2lSVzEwLWNNcnkwVVd4YkZyQVBTNTdZVTNjMG9jaXhHbDBia0dvNkY1YnNKWUdSaV90SkFtLU55SEdUOUxodFM2Uk5kZWd2cDRGaUIzZ1UtSEpFc1pZUzM4Rzg0SGgxRHhIcW0tZHY5dVJ6RE83Z2Nnd0NPVmZHSmdLUG5EamxkUWkzXzdUMnZudEoxdWVHMFNPNHNRYw?oc=5",
-    "source": "News18",
+    "id": "af5a8555ba21",
+    "title": "India’s robotic surgical systems market to grow at 13% CAGR amid rising demand - ET HealthWorld",
+    "description": "Source: ET HealthWorld",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeHRDWlo5QlV6RVFZUFByYVJUdDhNM1VIODRLX1hhUzFLb0MxOVgtNTRsdy1FYTdhVENIZWlxZmRQMzlMRV9oa2xaUXdhcDhvMUJVV1BIZWNhcE12SDM1TTVFWW1DeVZrbG5VdExOMXJubklLLXZ5cW1LUi1rZ2FwdFYxMWdEMUVXU1hvOWNYODJfUmppWWpTQUo2YWJWYkJuLXh4U2J3a1VfV18xbk1EVk05WmN0eHJnbV9DbFYtVm5XYWNPYUs5NkpEWlNOeFhuLU04N2sxNzk1M1ZQ0gHiAUFVX3lxTE1YNmRrcXJ6SVlQaHVuem9MMEpCWHFVT3lPVDVOOFc1cjViZ3dMYUlkT0t2LVNQeVNaaV9nbUNGVnY4RHlYc1RMd2xwaTFlcHpnWDBrVGpTTmFWUXh0ajVtMUtkYlh2dko1UWdEWWp0QnVtLTlHMGoyaFY4VnVnRmhIMjNON0dsV29nakhsa1RleFh3R0gtU1JydFBIQ3RYUnEyZ1BVTHh0aHF1UERoeTZidWp4RldLeEstSzc0SXVUZTZqdGpqSHdCVWh1T3VqU3JaU0FxWkhSSTNxbHBOYzRtYWc?oc=5",
+    "source": "ET HealthWorld",
     "date": "2027-01-01",
     "category": "central",
     "tag": "central",
@@ -324,11 +336,11 @@
     "priority": "medium"
   },
   {
-    "id": "bc8fc17bdb34",
-    "title": "Beyond Knee Replacement: How Robotic Technology Is Changing the Way We Approach Joint Surgery - ANI News",
-    "description": "Source: ANI News",
-    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTm82STdKZkRHOWxjdVdlSnBqVUhxOXl2OVVWME1UNHprVHNjZkVuR0xhNXctSVY3ZzROa2JPTnpycXgtMFNMSk96eDJFdlBpWWJxY045aWxVYlNjU0FpRTlrOEF6OUNOS2oxVDBZYVctU1l1clBZRG13cjVvQzA0NUI0YWc0WnBkUHlnUTFlVkJGU01yVFlHeE1jeXBsZUw5SnNqMFZZOEZ0YjduUGlWUnFlM3Y2a3gyUjJCMXF0WnZmYnhsSDk3bk9aZnV2N3p2Q0d4eGJ5QnplcTkx?oc=5",
-    "source": "ANI News",
+    "id": "f95e010a211d",
+    "title": "India’s Indigenous Robotic System Advances Beating Heart Cardiac Surgery - BW Healthcare World",
+    "description": "Source: BW Healthcare World",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY1h3Z0RSUHpHY0stNkRnWVFxbHJGaUVORVZFY3Noc1hEaHBQMEdfY1BFVVc5SndKMnRXTWlWWnJobTFJUWhWdUdhZUdSMVhNUjVrNHZHUFRrWnNORU9jWjJhU2R4dWJjMDlTUVVTdXVhQ2lRREtEY1ZvcW82bTA3S2FrbnpTaGRGQndsTEUzT3pFR25YSFIxZ1cyeC1mWnNoR1cxSGlEckNEbkJSazN1SXRjcnpoMy1sNFF1RXB3?oc=5",
+    "source": "BW Healthcare World",
     "date": "2027-01-01",
     "category": "central",
     "tag": "central",
