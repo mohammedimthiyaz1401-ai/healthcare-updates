@@ -1,18 +1,5 @@
 [
   {
-    "id": "321aacf3e5d5",
-    "title": "Govt. to launch affordable digital health management system for small clinics across India - The Hindu",
-    "description": "Source: The Hindu",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbm53OTdMZjd0TDROZFl2aTJ5bVFzVmhNMEQxNWtqaUJKVlEzNGxLR2FDTExUbTltZGtlcWkyWjBMeWVhTDc4Ql9qemtJRXdIemQ4RVBEVFlRclJjR0YzWm1DRm53ZmVRendVMTZad1I1MF9fUThXWnNXWUprR2FsamFpZmhzVlpwdms4RWxtdkp5NUxTSDFzUjg1SzZ6c1p2Mmd2TmRmek5lcURwNTJzMGJVUHJuOFVGdjNfY3BwdDNwa3o3WjJsUGtadk9MV2VGTXdHZDdSbUt4Rk0xTVZGd1NZbnfSAesBQVVfeXFMT1ZyYUhNZGNabG9uZTJmdmJVOHIzSFRTdDA0Rm5VSXczTnVOMnNOOFlFNWxyZUZGODZpZDFsTVMwVzVJb2NNT216ZjZBREhhbUt0MVpFQWVvS2RnR3hGS21FVnc1cEhQNzFIS2JGSE1kZUdxOEJQM2Y0TWtnWDZnT1FjaGVFZDI3RkN5bEEzLWFreUMyT2dVWEJ1dWFBUFBQRy1YdkNLZHdWOGFEWlVmS1dQUzZzRjZJUHpfWXR5VGRBbFdrdmxuaXNXeEo4enlDby1LT2xlOXh5eE5LNi00VW0tdTlTQlRxVlN0OA?oc=5",
-    "source": "The Hindu",
-    "date": "2027-01-01",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Telehealth",
-    "priority": "medium",
-    "subcategory": "telehealth"
-  },
-  {
     "id": "46a127556503",
     "title": "Ayushman Bharat Expansion to Bengal, HPV Vaccination Drive Among Health Ministry's 2026 Achievements - Digital Health News",
     "description": "Source: Digital Health News",
@@ -52,17 +39,17 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "dc09198c2b85",
-    "title": "Pharmaceutical advertising and drug recommendations by consumer-facing artificial intelligence: a controlled study - The Lancet",
-    "description": "Source: The Lancet",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaDFvOXRqQTVxSzR5eGhzaXBtbTBESllpZ2JBckl4WmZqNHZJdmg0VkljZ2txdnhRSmR4cnladUhIdlBaT2VXYVRXVXlmMWpjcDZDcjhCaXRWck9jc3pnZ3BRR3FsMUNiYXRsSGU0dzgzTUxpTUlfTmxjanN5Mkc0UGdBWkZVLWJNNXJB?oc=5",
-    "source": "The Lancet",
+    "id": "c0eb7433407b",
+    "title": "India's Medtech Sector Builds Global Ambitions In 2026 - BW Healthcare World",
+    "description": "Source: BW Healthcare World",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQenA3bkxwSFZQQk8yTzlwRVJxdEJ3TU4wOXp5RzBfREt6dXdjNGhKX1dmcS1pWUE2dUZqdVI0WDNXVEc5ZE1XdWFITkRxU3lncVN1RFZ1c0JUQmk3NzRXeVlFNkJCNmFtc1poS2FwdUowQ0NwazFFem5IZTEtbHRvU3J0cnQ2X0JFYkJpeDBGZWJIS1pUV3JYRkNsUF9ERS1FYjY0RU5B?oc=5",
+    "source": "BW Healthcare World",
     "date": "2027-01-01",
     "category": "tech",
     "tag": "tech",
-    "tag_label": "AI / ML",
+    "tag_label": "MedTech",
     "priority": "medium",
-    "subcategory": "ai"
+    "subcategory": "medtech"
   },
   {
     "id": "a7b1f7bdb4f2",
@@ -161,19 +148,6 @@
     "description": "Source: DD News",
     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLV9xZ0JfLU13YXBzTTVqX2l6TlBQbklsdjhpY3VFMXYyTjRYLXBwSkFEYUZVdHdtVWxlcFFpRWVIc1l0aVZlY2swNUJqX183Z2RHMkg3T3lsQXZKYlVESHR1M1pqQWJXT2tYV1B3UEJXWjdhUzAwSHNXOUFia3NsUjNWQmJxTWRKeVVNTVRPNG5rOFl3UVNwWE0xcEtfZ2FES2VUUlBCdDRnVlBJZi1NbHBZc2hFR0tQYm9GVllDTjBoeEwteXh4Z2FoVQ?oc=5",
     "source": "DD News",
-    "date": "2027-01-01",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "MedTech",
-    "priority": "medium",
-    "subcategory": "medtech"
-  },
-  {
-    "id": "b6382fcb9548",
-    "title": "India, France to deepen cooperation, investment in healthcare, MedTech - Medical Buyer",
-    "description": "Source: Medical Buyer",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTk9TX3llSktSLW9pNkZwYWFfUElacVYwa1I0eWlGME9Kb0hqLUVPVVBKdjg5ZWc1NERWRGtWZ1p0T0NsVWR6SG51Y2xQeF9xUWNLM0J6SHJlaDVUV1JQWW1kNV9lMzZGX1JLVGRNWVE1YXBrNjlFazhqallib0JUU0VvZ0NLSWdaMXVQY2dGdHJlX0FIZEdUZXptQQ?oc=5",
-    "source": "Medical Buyer",
     "date": "2027-01-01",
     "category": "tech",
     "tag": "tech",
@@ -286,11 +260,11 @@
     "subcategory": "telehealth"
   },
   {
-    "id": "4c6467f20d23",
-    "title": "LegitScript Healthcare Merchant Certification Now Recognized by Google for Telemedicine Providers in Spain - Business Wire",
-    "description": "Source: Business Wire",
-    "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZll1QWUxeko3MVJHemctb3l3M0FfNDFMd2g4UzFvMXkwNlNsOWZWV0hyTXMxLVVxVmUyQ3IxRDlvNUFXU0J2VkxDWHVoTGhJajF6ckllelRWRzg5cVdsUmdVRXM3Z0hUeXNIbWVfSnQ2QnYxTy1MMzNkbmRlb2Q5QVRLMDlfWkVNeHI2TTJ6cWgtbUFVdmNzVDRSSE9sYlJncmpDT3MyaGtLUTRLSkRZWjE0eXVYSkFxb3ltMUY0TXRsUXpfRHVza0w1bU9vaEdxemlLZGl0WHc4ZW9wNHQ5RHJfWEJ2QkR0QmFZMWxkSk12T0lRaXc?oc=5",
-    "source": "Business Wire",
+    "id": "52462abe539f",
+    "title": "Telehealth Market Forecast & Telemedicine Market Size by 2031 - Telehealth.org",
+    "description": "Source: Telehealth.org",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYk5SQ1BEd1BOamI4ZHFlRW5aYlpsaUI2QjBLOHhibFVlWDA1akU1ZldYWnQzTEtBWlEtMEpnRmNTWV9ud0tyRUFfWGJ4N2FCYlVUaklYNGg3R0R5NTlRMFkzOGduYVRQTXZ5YTBubm1KbnZoVlNQSThZcVNlelhodF85M3Bkd0h0T01PME1wVFFzT0tqZTNOdXdsUXpyRE1wbU9McDJzMkdXN1FJYS1sZWVB?oc=5",
+    "source": "Telehealth.org",
     "date": "2027-01-01",
     "category": "tech",
     "tag": "tech",
@@ -338,19 +312,6 @@
     "subcategory": "genomics"
   },
   {
-    "id": "f26e7145936e",
-    "title": "Genetic Engineering Emerges as a Promising Career Frontier in India: CRISPR, Gene Therapy, AI and Genomics to Shape the Future Job Market - IBG News",
-    "description": "Source: IBG News",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQM05Pb3lwbGdqWUJ5Z2lOU2N0YlZGOEJ1SGFJX0tFb19FcjFsbU5hMmJaUVhkLUMzdnljS2NhV1dWcmZMbnhVMmduYnJBdlhnOVllb21vTXE4YzdGTXhfZGtlUzBwLWl3S0ZIQ1NQMjRHWml0Q0xDeDVFdmNNNlJxMHJVSFpSV3p3S2czOGdROFk5X2Z3aDlIY0g1YURQR0ZhdFowT3d5S2ctUjc2QllWbHNyZFJXcUxPd1hGQ01mUmgyZUx0ai1STmJIOVpoTXdpN2twNTg5TDNscE1XXzJCYVlLcndqQndWa0JtVndDVC1SdzR3aUJLY093?oc=5",
-    "source": "IBG News",
-    "date": "2027-01-01",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Genomics",
-    "priority": "medium",
-    "subcategory": "genomics"
-  },
-  {
     "id": "29180101239d",
     "title": "India entering era of personalised and precision medicine driven by genomics and AI: Jitendra Singh - DD News",
     "description": "Source: DD News",
@@ -377,11 +338,24 @@
     "subcategory": "genomics"
   },
   {
-    "id": "7483f4bae31a",
-    "title": "India’s Healthcare Research Focus Shifting to Prevention Through Futuristic Strategies at molecular and genetic levels: Dr Jitendra Singh - Press Information Bureau",
-    "description": "Source: Press Information Bureau",
+    "id": "72db163b754d",
+    "title": "India’s Healthcare Research Focus Shifting to Prevention Through Futuristic Strategies at molecular and genetic levels: Dr Jitendra Singh - www.pib.gov.in",
+    "description": "Source: www.pib.gov.in",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDeENjUlJhS0pMQ1Y4czBnOTlRNk4wMHRjcmUycmFEZGZsNmY3SC1KMld0UUE4SS01TkNHVUlYREJrQkhIamFndGk3M3k1bkoyUVlZeVVvbHBvVjcta0dCWDJSSGsySEx1?oc=5",
-    "source": "Press Information Bureau",
+    "source": "www.pib.gov.in",
+    "date": "2027-01-01",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Genomics",
+    "priority": "medium",
+    "subcategory": "genomics"
+  },
+  {
+    "id": "12f507511ea9",
+    "title": "Govt Advances Personalised Medicine Through Genomics and Precision Therapies - The Indian Practitioner",
+    "description": "Source: The Indian Practitioner",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUVpwdHVpbDN2MDYyTUp5LTAyajZ3UkhXVThsQnFycUpUX1o4RDBRZW1XRWVzTHBkWF9NYW9PZmQwaGRoMmhUUTVZeGw0WFhJZkpwN3Z6NFR6UXRmcjc3V0pFVS1rX2M4UWwwbkhZanhHRjBSdWtlTjFDcjJ4N3lEWWFqQmFrdmN1Q093VVJlelFSS1VzeWhBLTc1aWswdjdOZ2VzaFQ3WGkxN1Y3akdmUw?oc=5",
+    "source": "The Indian Practitioner",
     "date": "2027-01-01",
     "category": "tech",
     "tag": "tech",
@@ -442,6 +416,19 @@
     "subcategory": "robotics"
   },
   {
+    "id": "701fd255b6c2",
+    "title": "Apollo Hospitals in Bengaluru completes over 100 robotic-assisted surgeries using da Vinci 5 - indiagazette.com",
+    "description": "Source: indiagazette.com",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONkMwVlNUOHVwOHUzV2M5SmlzVWxUa0lWZUdvNGhyTFZaN0NLc181ZGpxTDU4VUZqd2VlTGVMNjE1bldGYnRwTE93X2ZQeE9yaEJyaVdGaU5ldnY5MlJLT0RReUpiLVZvdzRQVHBIWW1FVHlLZnlEbXFQTW93QmZNMHdidWJlRWVwOW9waGxIeWo5VE9adXlPMVNMNTJHWXJLRkY1LWxnNWMxcGh1Z201cS1FMy1iMEszc09GanV5emJTOE1TeEJKVG5PS0lZdzF5WUE?oc=5",
+    "source": "indiagazette.com",
+    "date": "2027-01-01",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Robotics",
+    "priority": "medium",
+    "subcategory": "robotics"
+  },
+  {
     "id": "dedfe48daafa",
     "title": "India Accelerates Surgical Robotics Adoption as Intuitive Surgical and SS Innovations Plan Major Investments - The Indian Practitioner",
     "description": "Source: The Indian Practitioner",
@@ -455,24 +442,24 @@
     "subcategory": "robotics"
   },
   {
-    "id": "62c6476ce6dd",
-    "title": "Apollo Hospitals in Bengaluru completes over 100 robotic-assisted surgeries using da Vinci 5 - The Week",
-    "description": "Source: The Week",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQM2ppRVd1MHBOLVlJNkhWbFJkNFVFaWx0RWk5UjNDaEUtOE5fRW1SM3NoOEhSZWh0R3VaNDBIalJwaVBfUXRuNjlha1diekZBYk0zTHVpRG5Va0FEeGMzX09TVHJHdkhBcDhVd3Y2cGpCN3pzQ05PcnhqVDZ6cVZNX3hJUUtKU3pHQWhBMHBZOWlzcC1KQ1ozQXlaanBTUlZyOGhsX09WdEdDT1pXYVFsZjJTQVo4VFpuSGFmZVFzTDRmWXEtOVJkVW9ta0JFa1ZTT1pUS0lJeHJ3VjlWLUNxUEpYVUIxV0dU0gHuAUFVX3lxTE9qMmhJWkM5Vnp4SHRsZy1lSVUxUFc3S2wwU2lKZFRqUHdLdlVreWlhbk1NMUd4blV6Z1pSejU3OXhSMWUxLU1CNUtQUU1TVWZ2WlhNam5DczhLeVE1WTM0cE9Kb2o1cjJfbzNtQ2VkY0h5a1VLMmota2FiYWVmN3daTzc0ejhqREt5cFV1aVlSNkgzeWIwaVFndlAydXViYXBZMlpQQkw1RWRWeHJXbGsyTzktaFloZ0ZHU2pwUzZidEZjSl9tSHItZHJRQ2pYZ2pNNjNVdmxRaEUtT2lyeXZLTzIyTjh3R21vTWhsdVE?oc=5",
-    "source": "The Week",
-    "date": "2027-01-01",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Robotics",
-    "priority": "medium",
-    "subcategory": "robotics"
-  },
-  {
     "id": "e0e664ed1bf1",
     "title": "Top 30 Healthtech Startups In India 2026 By Funding - Inc42",
     "description": "Source: Inc42",
     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSEtSbmpRencwbTc5X19BZzBkX2cyczRLTEwtWGNhSWJ0cmJJMTROQkN6S0NBTF92NEtVR0dLMWY3Q2hMZGhiSExkRlhLOEg2Z25MLU9IYUYxSXNyQ3p4THk5Y1FjS0VGcEJGRWRZVGREeUFaNTZnMENqVDRreGFER293?oc=5",
     "source": "Inc42",
+    "date": "2027-01-01",
+    "category": "tech",
+    "tag": "tech",
+    "tag_label": "Startup",
+    "priority": "medium",
+    "subcategory": "startup"
+  },
+  {
+    "id": "68e56a21d0aa",
+    "title": "Between October 19 and October 24, 2026, as many as 19 Indian startups from diverse sectors raised over $211 million in funding from investors. These sectors include Logistics, AI, Defencetech, Jewellery, Healthtech, Fashion, Fintech, Spacetech, HRtech, D - Instagram",
+    "description": "Source: Instagram",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9maERPWk56dWtnc2J1bzVUbzdlNWdDZFFFeXlRLVFnckVEcmNHN1VXaFAzTWdFN1hiLXVJck1BSDdPNl9GWmJRckRzNzl5am15U2c?oc=5",
+    "source": "Instagram",
     "date": "2027-01-01",
     "category": "tech",
     "tag": "tech",
@@ -505,19 +492,6 @@
     "tag_label": "Startup",
     "priority": "medium",
     "subcategory": "startup"
-  },
-  {
-    "id": "ac6f3b0ff0d3",
-    "title": "Healthtech in Asia 2026: The Digital Health Leap - Digital in Asia",
-    "description": "Source: Digital in Asia",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GOW5Ub2xtYkM2d1lITU1vWUJmSWpjR2EwS1F0ME1wandtNEh2OGRBZVpMc2VuVDUtam1obVhiUWJhYUtxck1kWDFtcGJxOG9MdzJ5WFl1bjJPNzg?oc=5",
-    "source": "Digital in Asia",
-    "date": "2027-01-01",
-    "category": "tech",
-    "tag": "tech",
-    "tag_label": "Telehealth",
-    "priority": "medium",
-    "subcategory": "telehealth"
   },
   {
     "id": "52b5190ffc48",
