@@ -1,17 +1,5 @@
 [
   {
-    "id": "a36a45eeeea5",
-    "title": "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
-    "description": "CM Devendra Fadnavis also directs digitisation of patient-related systems, audit of medical equipment and reforms in medicine procurement",
-    "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-to-set-up-medicine-warehouses-with-cold-chain-facilities-in-20-districts-including-mumbai/article71880870.ece",
-    "source": "The Hindu Health",
-    "date": "2027-01-02",
-    "category": "central",
-    "tag": "central",
-    "tag_label": "National",
-    "priority": "medium"
-  },
-  {
     "id": "34a5f2089051",
     "title": "Medical breakthroughs and mounting health burdens: How India navigated healthcare in 2026 - The South First",
     "description": "Source: The South First",
@@ -48,35 +36,11 @@
     "priority": "medium"
   },
   {
-    "id": "aa86c07e8f5b",
-    "title": "Medical and Wellness Tourism in India - www.pib.gov.in",
-    "description": "Source: www.pib.gov.in",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9wZ2FBY2k2a0I4c1IzTS10WDR6M1J1YjY3ZEJSWmRMQWlYOUdWcDR5ZWdDRTVUbjgxOW9mdElTaEdhMGkyNUktUXVIRk1Jay0yeER6eV9kUEp0bUNNQnh0am9XNzBtV0hw?oc=5",
-    "source": "www.pib.gov.in",
-    "date": "2027-01-02",
-    "category": "central",
-    "tag": "central",
-    "tag_label": "National",
-    "priority": "medium"
-  },
-  {
     "id": "ac181c233cc6",
     "title": "Life Sciences And Healthcare Newsletter | July 2026 - Legal 500",
     "description": "Source: Legal 500",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxONWFTenBYY0xxcjBlLUF2bTN4Njg0N18wNU1EUDhHdVNFT2wxdm5vZ2VaRGdaenlkcWt1RTJzXzBYcTZYaGNKYWxycEY0S2FqQnFmZUVXLUZfN0lwUl84TmpuMWI3TjJ2RUNCLWtBUW8zcEFxQklUWEpwY0hRWHFfeExaSVZNZE5qZ1dZS1k2TGFsOElwMThkRVM1YVBIUGpjekJXU3FqdFNCOF8xVGQyeEh6MzVIOW8xZVNwaWtjNXc5bVpldTE4NE1DcHBuUQ?oc=5",
     "source": "Legal 500",
-    "date": "2027-01-02",
-    "category": "central",
-    "tag": "central",
-    "tag_label": "National",
-    "priority": "medium"
-  },
-  {
-    "id": "3e146fb06eb1",
-    "title": "GDHS 2026 to focus on AI implementation across healthcare - expresshealthcare.in",
-    "description": "Source: expresshealthcare.in",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTkF5NzBpRE9pLUNhNldQNnAydXljZ241bm9WX3ZtOTRDMW5wdXBiZ3laNGdONnZPelhSdjUzWUd3ajZYbmk5cWl6YlVsellxNUYxYTh5SE5pOTRZbm50RFlLX3c4RlR5aDBwZGFhY29DMEw4Z1g3TVlad3hvOTB1SmhicVQtMFFOTnFlZExNeU1ySmw1T1BTMzRSdWRqUXp5TG55ZkZB?oc=5",
-    "source": "expresshealthcare.in",
     "date": "2027-01-02",
     "category": "central",
     "tag": "central",
@@ -113,6 +77,18 @@
     "description": "Source: www.pib.gov.in",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBWNmNycE15RC1sdW13empROTJORDlaQ2kyRk1oOThFal9lSWxmdFlYYnIwV1FoakJWOE9xRWxUaW1DbUs2dV9TbXVNUm56ZkVXQV9JYWdXdExSQ2hGT0YxRjFrN0xJd2tD?oc=5",
     "source": "www.pib.gov.in",
+    "date": "2027-01-02",
+    "category": "central",
+    "tag": "central",
+    "tag_label": "National",
+    "priority": "medium"
+  },
+  {
+    "id": "91b7d8d88fbe",
+    "title": "Affordable and Accessible Healthcare for All - Press Information Bureau",
+    "description": "Source: Press Information Bureau",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBEUjdYWUw0UXoySFdqSm5RLS1sb2h6YlpYa3V6eTFjZEJpOHBxbk1KeVdNTm5kUEZ3ZV95ZFV5VmlXOXZHeHBrYnM2YW96aWVEckxOZ0wtaUs1eEhPelpCQkdxTXRqdi1l?oc=5",
+    "source": "Press Information Bureau",
     "date": "2027-01-02",
     "category": "central",
     "tag": "central",
@@ -240,30 +216,6 @@
     "priority": "medium"
   },
   {
-    "id": "fbea1f3a6e12",
-    "title": "Monitoring Medical AI in the Real World - Harvard Medical School",
-    "description": "Source: Harvard Medical School",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UV3VicnItTDIwdmZ3TmFzbEVudW5HRkh4bE5QTVpDUkZlaE1zMVY4alI0WHZWR0RqS2xmc0VGUHZvTkR6TlJnSkpCWENQTjY4MDUwMlo3YWp1MHVleU5aRVRWVzR1SVJRenlOMjlB?oc=5",
-    "source": "Harvard Medical School",
-    "date": "2027-01-02",
-    "category": "central",
-    "tag": "central",
-    "tag_label": "National",
-    "priority": "medium"
-  },
-  {
-    "id": "5be3a9b225f1",
-    "title": "STAT readers’ hottest takes on medicine in 2026 - STAT",
-    "description": "Source: STAT",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUlndXl5eXZpT1cwZl9hUDlhVldDVFdIRVdoR0Z2QzBySExxRHVyM1gwNVo4Q29DWlJuZ2NXaG84VU1yay03M1BOdGllSEZrd0Y3MDFZUEZTNDEyQjZxYXpPOUh2SW5TYjFMay1yVGpvc1ZVQVRXRHJ4SEp3WnI1Ug?oc=5",
-    "source": "STAT",
-    "date": "2027-01-02",
-    "category": "central",
-    "tag": "central",
-    "tag_label": "National",
-    "priority": "medium"
-  },
-  {
     "id": "6041f97d1f71",
     "title": "Introducing MedGemma 2: Our most capable open model for health AI developers - Google Research",
     "description": "Source: Google Research",
@@ -276,11 +228,11 @@
     "priority": "medium"
   },
   {
-    "id": "615171d2aec6",
-    "title": "How remote healthcare has transformed the industry - Invest India",
-    "description": "Source: Invest India",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTFdIekRFczhnV2E0ZUpYOTV5TG12QUFrcVc2a1hZT0JqSG1FYlFCenU1MEZiUFZKRFQ4NjFqVk5WTVYyMm9YWVlSLTBOSlk0R1dJSHIyaHgtdUQtV0x1ZmtLc1VJMEdOYkJFRU85TDJLaEFmSl91N2NZWklsMFRUYzN3UGJaeXA2SThHLXgxcFpwdHFBV29aaThn?oc=5",
-    "source": "Invest India",
+    "id": "0e276c7fe421",
+    "title": "The 2026 Healthcare AI ROI Scorecard - Bain & Company",
+    "description": "Source: Bain & Company",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NbjlXY2FNTTFPd1Vwa3ZaSVVYX2JMV0JhZUhQRnpvTGdjbGM3MU1XVnlFVFJ1YlY2RFpHRWRjUW9wR2g4ZGdVTy12NHIyNG8yMEEtTzkteDVsdVN3cEYtdUplQ0d6T19VTkM1MlJvdFh2YTJqbEE?oc=5",
+    "source": "Bain & Company",
     "date": "2027-01-02",
     "category": "central",
     "tag": "central",
@@ -396,18 +348,6 @@
     "priority": "medium"
   },
   {
-    "id": "e181138e38eb",
-    "title": "India pharma sector funding falls 90.4% to $15.3 million in November 2026 - Express Pharma",
-    "description": "Source: Express Pharma",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTk5rWVlfR1cwc0ptMDhSVFhMQlVtTDBncldrb0gxbnh6MU1pdFduRllad28xSTdKMEZzVV9nSjBkY25oV3dGMGY3dWRIYUJBd0RuWEpzblpFekpsUGNyUjRoRFc4dlZ6bHVwLVhTVVo0TGdudlF2dVkxVWxmUFF0cDZETG01dFlQT2RIdGZQV2lUa1NSYkNWVTVtZ1NTRWpSN0U4?oc=5",
-    "source": "Express Pharma",
-    "date": "2027-01-02",
-    "category": "central",
-    "tag": "central",
-    "tag_label": "National",
-    "priority": "medium"
-  },
-  {
     "id": "d292eb7ae70d",
     "title": "After Testing Over 20, These Are The 8 Best Fitness Trackers I Recommend - Forbes",
     "description": "Source: Forbes",
@@ -492,11 +432,11 @@
     "priority": "medium"
   },
   {
-    "id": "2ddb0c485511",
-    "title": "From Ayushman Bharat to Free Medicines: How India's Healthcare System Expanded Through Major Govt Schemes in 12 Years - Indian Masterminds",
-    "description": "Source: Indian Masterminds",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV3J5YnNNTFhUSUFSZ2hOVmNYeHZhWGwyOGRXNTRwRDdOVmdOci0xcDRsX0ZWZzFQOGYzRWhEUENFWWVnWjUxWGt1VVhzNnAwVGt4cHNab3E4YXNKMmVjVDRnTURFNDR0NGlaTDNta0xuTlk4eGhwQUswZUdiSjFBeGFxUllfQTdWQ2VQQ1F6VmgtM3BJMWNXN05UNmZhMFdweEg5OWNmaU1VOGwzWEVQM0pBWVhOS3VKYWltM2RYNnlJX096c3c?oc=5",
-    "source": "Indian Masterminds",
+    "id": "edbf3d6a925b",
+    "title": "India’s healthcare push: 45.5 crore Ayushman Cards, 1.86 lakh Arogya Mandirs - DD News",
+    "description": "Source: DD News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaVVUNFVQaWh4OHNZUXpXd1gwRGViR2JDRzZSSDU3TkMwSjFwak1jTWZzUGxzUGFRV0VjMnJFUl9HUU5SMEpOTmdQWkRpbzVoaVdoeEFMWTNoZjZTZUZvVVo4TW9PZnVPRllLa0RBYldQNVh1eWEwNHduX1lILWFNbTRwU09NYkFYWG9pdTh5ZnFIekY5VWIzcGNKMk9NdGIy?oc=5",
+    "source": "DD News",
     "date": "2027-01-02",
     "category": "central",
     "tag": "central",
@@ -504,11 +444,11 @@
     "priority": "medium"
   },
   {
-    "id": "c40822a13fda",
-    "title": "India’s healthcare push: 45.5 crore Ayushman Cards, 1.86 lakh Arogya Mandirs - DD India",
-    "description": "Source: DD India",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdmVGTndGdHlkUlJQanBwQ3JMdDBhQUJiWDh3WnVNUVBLejN2QzlSWnVRV1RyYUE1R29jUWNJV3I1dFplSDZ5dThfWjNrRElqVkVWS0Y0cS1qaVJUR2ZESDBNWVgxbDR3ZjlZRGpySkxXSVNQbG5lT2NZbFljZnB3czZCUENXdWx4V1l5TmpUUHFvQ1V0aFJoX3lPX2JrS1hscVRjbTQ3QQ?oc=5",
-    "source": "DD India",
+    "id": "2ddb0c485511",
+    "title": "From Ayushman Bharat to Free Medicines: How India's Healthcare System Expanded Through Major Govt Schemes in 12 Years - Indian Masterminds",
+    "description": "Source: Indian Masterminds",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV3J5YnNNTFhUSUFSZ2hOVmNYeHZhWGwyOGRXNTRwRDdOVmdOci0xcDRsX0ZWZzFQOGYzRWhEUENFWWVnWjUxWGt1VVhzNnAwVGt4cHNab3E4YXNKMmVjVDRnTURFNDR0NGlaTDNta0xuTlk4eGhwQUswZUdiSjFBeGFxUllfQTdWQ2VQQ1F6VmgtM3BJMWNXN05UNmZhMFdweEg5OWNmaU1VOGwzWEVQM0pBWVhOS3VKYWltM2RYNnlJX096c3c?oc=5",
+    "source": "Indian Masterminds",
     "date": "2027-01-02",
     "category": "central",
     "tag": "central",
